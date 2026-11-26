@@ -1,0 +1,1782 @@
+departement,type,nb_chambres,carrelage,etat,premier_occupant,agence,anciennete,loyer,cause1,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,4.0,20000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),2.0,partiel,assez bon,False,False,1.0,55000.0,,stable
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,4.0,20000.0,autre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,11.0,25000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,1.0,15000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),0.0,aucun,mauvais,False,False,9.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,5.0,30000.0,cout de construction élevé,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,3.0,120000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,12.0,18500.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,7.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,3.0,10000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,9.0,18000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,True,False,1.0,18000.0,,stable
+Dakar,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,3.0,50000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),2.0,aucun,mauvais,True,False,6.0,40000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,1.0,150000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,complet/marbre,mauvais,False,False,2.0,55000.0,cherté de la vie,hausse
+Dakar,R+1 / autre,4.0,complet/marbre,,False,True,3.0,400000.0,autre,hausse
+Dakar,Chambre(s),3.0,complet/marbre,assez bon,False,False,11.0,100000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,partiel,assez bon,False,False,3.0,20000.0,cherté de la vie,hausse
+Dakar,studio/appart,4.0,complet/marbre,assez bon,False,False,2.0,180000.0,demande supérieure à l'offre,hausse
+Dakar,maison basse,8.0,complet/marbre,assez bon,False,False,2.0,250000.0,cherté de la vie,hausse
+Dakar,R+1 / autre,3.0,complet/marbre,assez bon,False,False,6.0,300000.0,,stable
+Dakar,studio/appart,4.0,complet/marbre,assez bon,False,False,2.0,280000.0,cherté de la vie,hausse
+Dakar,Chambre(s),4.0,complet/marbre,assez bon,False,False,9.0,90000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,3.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,7.0,45000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,5.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,aucun,assez bon,False,False,11.0,30000.0,cherté de la vie,hausse
+Dakar,Chambre(s),3.0,aucun,mauvais,False,False,18.0,50000.0,cherté de la vie,hausse
+Dakar,studio/appart,4.0,complet/marbre,,False,True,2.0,275000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,True,1.0,100000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,30000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),4.0,complet/marbre,bon état ou +,False,False,1.0,70000.0,cherté de la vie,hausse
+Rufisque,maison basse,2.0,partiel,bon état ou +,False,False,1.0,60000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,5.0,20000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,3.0,50000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),6.0,complet/marbre,bon état ou +,False,False,9.0,110000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,25000.0,abus de propriétaire,hausse
+Rufisque,maison basse,2.0,partiel,bon état ou +,False,False,21.0,21700.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,60000.0,cherté de la vie,baisse
+Rufisque,maison basse,2.0,partiel,assez bon,False,False,2.0,50000.0,cherté de la vie,hausse
+Rufisque,maison basse,4.0,complet/marbre,bon état ou +,False,False,7.0,38500.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,60000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,20000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,4.0,5000.0,,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,19.0,7000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,True,False,19.0,10000.0,,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,14.0,6000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,11.0,5000.0,,stable
+Rufisque,maison basse,4.0,complet/marbre,assez bon,False,False,14.0,60000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,1.0,10000.0,demande supérieure à l'offre,hausse
+Dakar,maison basse,1.0,complet/marbre,bon état ou +,False,False,5.0,50000.0,demande supérieure à l'offre,hausse
+Rufisque,maison basse,4.0,complet/marbre,assez bon,False,False,1.0,80000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,4.0,complet/marbre,bon état ou +,False,False,3.0,90000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,14.0,55000.0,cherté de la vie,baisse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,2.0,15000.0,taux d'interet du crédit élevé,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,3.0,55000.0,coût des terrains élevés,hausse
+Rufisque,maison basse,3.0,complet/marbre,bon état ou +,True,False,11.0,60000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,False,False,2.0,70000.0,cherté de la vie,hausse
+Rufisque,maison basse,4.0,complet/marbre,bon état ou +,False,False,12.0,75000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,False,False,6.0,75000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,False,False,9.0,80000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,partiel,bon état ou +,False,False,4.0,40000.0,,stable
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,2.0,30000.0,cherté de la vie,hausse
+Rufisque,maison basse,5.0,complet/marbre,bon état ou +,True,False,7.0,100000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,3.0,aucun,bon état ou +,False,False,9.0,70000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,4.0,complet/marbre,,False,False,7.0,70000.0,coût des terrains élevés,hausse
+Rufisque,maison basse,4.0,partiel,assez bon,False,False,13.0,40000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,mauvais,False,False,2.0,29000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,30000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,75000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,partiel,assez bon,False,False,2.0,50000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,4.0,30000.0,cherté de la vie,hausse
+Rufisque,maison basse,3.0,complet/marbre,assez bon,False,False,1.0,70000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,8.0,15000.0,cout de construction élevé,hausse
+Rufisque,maison basse,2.0,partiel,assez bon,False,False,4.0,60000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,9.0,15000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,True,False,8.0,30000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,8.0,17500.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,partiel,assez bon,True,False,12.0,25000.0,,stable
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,11.0,20000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,1.0,30000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,15.0,15000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),2.0,aucun,assez bon,False,False,20.0,30000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,1.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,aucun,mauvais,False,False,17.0,47000.0,fortes spéculations des intermédiaires,hausse
+Dakar,studio/appart,8.0,complet/marbre,bon état ou +,False,True,10.0,175000.0,cherté de la vie,hausse
+Dakar,studio/appart,1.0,complet/marbre,,False,False,4.0,75000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,,True,True,3.0,150000.0,autre,hausse
+Dakar,Chambre(s),3.0,complet/marbre,bon état ou +,False,False,2.0,250000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,5.0,complet/marbre,bon état ou +,True,True,4.0,400000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,True,False,2.0,150000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,4.0,80000.0,,stable
+Dakar,R+1 / autre,2.0,complet/marbre,bon état ou +,True,False,2.0,100000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,True,False,2.0,150000.0,cherté de la vie,hausse
+Dakar,studio/appart,6.0,complet/marbre,assez bon,False,False,3.0,200000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,True,False,2.0,175000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),1.0,partiel,assez bon,False,False,8.0,35000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,True,False,1.0,115000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,True,4.0,100000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,3.0,260000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,True,False,2.0,200000.0,cout de construction élevé,hausse
+Dakar,studio/appart,1.0,aucun,assez bon,False,False,8.0,50000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,True,3.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,11.0,20000.0,cherté de la vie,hausse
+Dakar,studio/appart,1.0,complet/marbre,mauvais,False,False,3.0,100000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),2.0,complet/marbre,mauvais,False,False,2.0,50000.0,cherté de la vie,hausse
+Dakar,R+1 / autre,3.0,partiel,mauvais,False,False,1.0,85000.0,cherté de la vie,hausse
+Dakar,maison basse,3.0,complet/marbre,bon état ou +,False,False,5.0,200000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,partiel,assez bon,False,False,2.0,162900.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,4.0,160000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,True,False,1.0,150000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,1.0,10000.0,demande supérieure à l'offre,hausse
+Rufisque,maison basse,2.0,aucun,mauvais,False,False,8.0,25000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,3.0,25000.0,demande supérieure à l'offre,hausse
+Rufisque,maison basse,2.0,partiel,assez bon,False,False,3.0,60000.0,cherté de la vie,hausse
+Rufisque,studio/appart,1.0,complet/marbre,assez bon,False,False,1.0,45000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,aucun,mauvais,False,False,4.0,22000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,6.0,10000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,complet/marbre,mauvais,False,False,3.0,65000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,True,9.0,40000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,True,3.0,40000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,partiel,bon état ou +,True,False,7.0,35000.0,,stable
+Dakar,studio/appart,4.0,complet/marbre,assez bon,False,False,3.0,200000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),3.0,partiel,assez bon,False,False,7.0,90000.0,autre,hausse
+Dakar,Chambre(s),1.0,partiel,mauvais,True,False,11.0,50000.0,abus de propriétaire,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,9.0,175000.0,autre,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,9.0,8000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,13000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,10.0,11500.0,autre,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,16.0,4000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,True,False,3.0,50000.0,autre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),3.0,aucun,bon état ou +,False,False,7.0,30000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,10000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,10000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,12500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,True,False,7.0,10000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,7500.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),2.0,partiel,bon état ou +,False,False,4.0,22500.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,2.0,25000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,2.0,12500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),3.0,aucun,assez bon,True,False,19.0,22500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,partiel,assez bon,False,False,1.0,7500.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,19.0,20000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,5.0,250000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,aucun,assez bon,True,False,12.0,60000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,10.0,17500.0,abus de propriétaire,hausse
+Dakar,R+1 / autre,2.0,complet/marbre,assez bon,False,False,2.0,150000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,70000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,True,False,7.0,70000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,5.0,60000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,True,False,23.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,3.0,25500.0,cout de construction élevé,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,7.0,12500.0,,stable
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,4.0,25000.0,,stable
+Dakar,Chambre(s),1.0,aucun,assez bon,True,False,3.0,25000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,partiel,bon état ou +,True,False,41.0,10000.0,,stable
+Dakar,Chambre(s),1.0,aucun,assez bon,True,False,41.0,10000.0,,stable
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,2.0,40000.0,,baisse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,8.0,15000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,7.0,125000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,3.0,10000.0,autre,hausse
+Dakar,studio/appart,1.0,complet/marbre,bon état ou +,False,True,3.0,125000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,3.0,55000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),4.0,aucun,assez bon,False,False,9.0,20000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,6.0,15000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,3.0,partiel,bon état ou +,True,False,4.0,175000.0,cherté de la vie,baisse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,True,True,1.0,100000.0,cherté de la vie,hausse
+Dakar,maison basse,4.0,complet/marbre,assez bon,False,True,6.0,200000.0,fortes spéculations des intermédiaires,hausse
+Dakar,studio/appart,3.0,partiel,assez bon,False,True,3.0,165000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,8.0,50000.0,demande supérieure à l'offre,hausse
+Dakar,maison basse,5.0,complet/marbre,assez bon,True,False,3.0,125000.0,cherté de la vie,hausse
+Dakar,studio/appart,4.0,complet/marbre,assez bon,False,True,2.0,225000.0,,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,True,True,8.0,150000.0,abus de propriétaire,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,2.0,150000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,2.0,55000.0,taux d'interet du crédit élevé,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,True,1.0,180000.0,autre,hausse
+Dakar,R+1 / autre,4.0,complet/marbre,bon état ou +,True,False,2.0,400000.0,autre,hausse
+Dakar,studio/appart,1.0,complet/marbre,bon état ou +,False,True,2.0,90000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,30000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,2.0,150000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,4.0,25000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,aucun,mauvais,False,False,11.0,12000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,7.0,5000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,3.0,partiel,assez bon,False,False,2.0,60000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,cout de construction élevé,hausse
+Rufisque,studio/appart,2.0,aucun,assez bon,False,False,2.0,45000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,2.0,10000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,2.0,partiel,assez bon,False,False,7.0,40000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,3.0,10000.0,cherté de la vie,hausse
+Rufisque,maison basse,4.0,aucun,assez bon,False,False,9.0,70000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,2.0,10000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,6.0,24000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,12000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,1.0,10000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,2.0,15000.0,abus de propriétaire,hausse
+Rufisque,maison basse,2.0,aucun,assez bon,False,False,8.0,50000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,2.0,15000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,3.0,complet/marbre,bon état ou +,True,True,1.0,90000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,20000.0,cherté de la vie,hausse
+Rufisque,studio/appart,1.0,complet/marbre,assez bon,False,False,2.0,40000.0,,stable
+Rufisque,studio/appart,1.0,aucun,assez bon,False,False,3.0,22000.0,,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,7.0,20000.0,cherté de la vie,hausse
+Rufisque,maison basse,3.0,partiel,assez bon,False,False,10.0,50000.0,,hausse
+Rufisque,Chambre(s),1.0,partiel,assez bon,False,False,4.0,15000.0,cherté de la vie,hausse
+Rufisque,maison basse,3.0,complet/marbre,bon état ou +,False,False,9.0,80000.0,,stable
+Rufisque,Chambre(s),1.0,partiel,assez bon,False,False,14.0,5000.0,,stable
+Rufisque,Chambre(s),1.0,partiel,bon état ou +,False,False,1.0,10000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,complet/marbre,mauvais,False,False,2.0,60000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,1.0,aucun,assez bon,False,False,8.0,25000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,4.0,partiel,bon état ou +,False,False,2.0,70000.0,coût des terrains élevés,hausse
+Rufisque,maison basse,4.0,complet/marbre,mauvais,False,False,3.0,65000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,7.0,8000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,6.0,8000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),2.0,partiel,mauvais,False,False,3.0,30000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,6.0,15000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,2.0,partiel,bon état ou +,False,False,3.0,40000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,8.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),0.0,complet/marbre,bon état ou +,False,False,1.0,35000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,partiel,mauvais,False,False,1.0,20000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,partiel,bon état ou +,False,False,1.0,30000.0,cout de construction élevé,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,2.0,27500.0,coût des terrains élevés,hausse
+Dakar,maison basse,4.0,complet/marbre,assez bon,False,False,5.0,125000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,2.0,30000.0,cherté de la vie,hausse
+Dakar,maison basse,5.0,complet/marbre,assez bon,False,False,9.0,120000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,30000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,True,1.0,85000.0,cout de construction élevé,hausse
+Dakar,Chambre(s),2.0,aucun,mauvais,False,False,3.0,30000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,11.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,35000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,2.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),4.0,complet/marbre,assez bon,True,False,11.0,100000.0,cherté de la vie,hausse
+Dakar,Chambre(s),5.0,complet/marbre,assez bon,False,True,11.0,130000.0,cherté de la vie,hausse
+Dakar,Chambre(s),4.0,complet/marbre,assez bon,True,False,12.0,100000.0,cherté de la vie,hausse
+Dakar,Chambre(s),3.0,complet/marbre,bon état ou +,False,False,3.0,150000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),4.0,complet/marbre,assez bon,True,False,11.0,120000.0,cherté de la vie,hausse
+Dakar,maison basse,4.0,complet/marbre,bon état ou +,False,True,4.0,110000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,True,False,7.0,90000.0,cherté de la vie,hausse
+Dakar,Chambre(s),3.0,complet/marbre,assez bon,False,False,8.0,100000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,2.0,90000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,5.0,100000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,partiel,assez bon,False,False,4.0,70000.0,cherté de la vie,hausse
+Dakar,Chambre(s),3.0,complet/marbre,assez bon,False,False,3.0,70000.0,cherté de la vie,hausse
+Dakar,maison basse,4.0,complet/marbre,assez bon,False,False,6.0,90000.0,abus de propriétaire,hausse
+Rufisque,maison basse,5.0,complet/marbre,bon état ou +,True,False,1.0,150000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,4.0,30000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,3.0,13000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),3.0,complet/marbre,bon état ou +,False,False,1.0,75000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,11.0,10000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),4.0,aucun,assez bon,True,False,2.0,35000.0,abus de propriétaire,hausse
+Rufisque,maison basse,5.0,complet/marbre,assez bon,False,False,2.0,70000.0,,stable
+Rufisque,maison basse,3.0,complet/marbre,assez bon,False,False,3.0,50000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,13.0,7000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,20000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,21.0,7000.0,cherté de la vie,hausse
+Rufisque,studio/appart,4.0,partiel,,False,False,7.0,50000.0,,stable
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,2.0,25000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,11.0,10000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,7.0,9000.0,coût des terrains élevés,hausse
+Rufisque,maison basse,2.0,complet/marbre,bon état ou +,False,False,4.0,70000.0,,stable
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,80000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,False,True,12.0,150000.0,,stable
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,70000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,maison basse,1.0,aucun,assez bon,False,False,2.0,35000.0,abus de propriétaire,hausse
+Rufisque,maison basse,4.0,partiel,assez bon,False,True,4.0,85000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,studio/appart,2.0,complet/marbre,bon état ou +,False,False,1.0,60000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,complet/marbre,mauvais,False,False,7.0,40000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,1.0,16000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,22500.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,1.0,20000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),2.0,aucun,mauvais,False,False,2.0,40000.0,cherté de la vie,hausse
+Rufisque,studio/appart,4.0,complet/marbre,assez bon,False,False,1.0,85000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,3.0,34000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,assez bon,False,False,1.0,50000.0,abus de propriétaire,hausse
+Rufisque,maison basse,3.0,aucun,mauvais,False,False,7.0,60000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,17500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),3.0,aucun,assez bon,False,False,2.0,30000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),3.0,complet/marbre,assez bon,False,False,1.0,90000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),3.0,aucun,assez bon,False,False,24.0,25500.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,cherté de la vie,hausse
+Rufisque,maison basse,3.0,partiel,assez bon,True,False,6.0,65000.0,cherté de la vie,hausse
+Rufisque,maison basse,4.0,aucun,assez bon,False,False,3.0,50000.0,coût des terrains élevés,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,False,False,27.0,50000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,True,False,8.0,10000.0,abus de propriétaire,hausse
+Rufisque,maison basse,6.0,aucun,assez bon,False,False,2.0,75000.0,abus de propriétaire,hausse
+Rufisque,maison basse,3.0,complet/marbre,assez bon,True,False,4.0,100000.0,cherté de la vie,hausse
+Rufisque,R+1 / autre,5.0,complet/marbre,mauvais,False,False,5.0,80000.0,abus de propriétaire,hausse
+Rufisque,maison basse,2.0,complet/marbre,assez bon,False,False,1.0,45000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,partiel,assez bon,False,False,2.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,partiel,assez bon,True,False,12.0,20000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,8.0,25000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,True,False,4.0,15000.0,,stable
+Rufisque,Chambre(s),2.0,complet/marbre,assez bon,False,False,4.0,20000.0,coût des terrains élevés,hausse
+Rufisque,studio/appart,1.0,complet/marbre,assez bon,False,False,4.0,40000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,3.0,17000.0,,stable
+Rufisque,maison basse,7.0,complet/marbre,assez bon,True,False,9.0,100000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,70000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,8.0,10000.0,,stable
+Rufisque,maison basse,1.0,aucun,bon état ou +,True,False,1.0,45000.0,cherté de la vie,hausse
+Rufisque,maison basse,3.0,complet/marbre,mauvais,False,False,2.0,95000.0,,stable
+Rufisque,maison basse,2.0,complet/marbre,bon état ou +,True,False,4.0,60000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,True,False,1.0,70000.0,cout de construction élevé,hausse
+Rufisque,R+1 / autre,4.0,complet/marbre,bon état ou +,True,False,4.0,100000.0,cherté de la vie,hausse
+Rufisque,maison basse,2.0,aucun,bon état ou +,True,False,2.0,40000.0,coût des terrains élevés,hausse
+Rufisque,maison basse,4.0,partiel,assez bon,False,False,3.0,80000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,3.0,10000.0,,stable
+Rufisque,maison basse,1.0,aucun,assez bon,False,False,3.0,20000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,6.0,24000.0,,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,11.0,24000.0,cherté de la vie,hausse
+Rufisque,maison basse,4.0,complet/marbre,bon état ou +,True,False,1.0,125000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,partiel,assez bon,False,False,3.0,40000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,4.0,8000.0,,stable
+Rufisque,maison basse,2.0,complet/marbre,assez bon,False,False,3.0,45000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,5.0,10000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,4.0,complet/marbre,bon état ou +,True,False,3.0,100000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,3.0,complet/marbre,bon état ou +,False,False,12.0,60000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,5.0,20000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),4.0,complet/marbre,bon état ou +,True,False,1.0,125000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,2.0,35000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,8.0,10000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,4.0,85000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),3.0,complet/marbre,assez bon,False,False,3.0,95000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),3.0,complet/marbre,bon état ou +,False,True,4.0,130000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,True,False,15.0,110000.0,cout de construction élevé,hausse
+Dakar,studio/appart,4.0,complet/marbre,bon état ou +,False,False,8.0,90000.0,autre,hausse
+Dakar,maison basse,5.0,complet/marbre,assez bon,False,False,9.0,125000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),2.0,aucun,bon état ou +,True,False,28.0,30000.0,,stable
+Dakar,studio/appart,3.0,complet/marbre,assez bon,True,False,16.0,150000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,1.0,partiel,assez bon,False,False,7.0,35000.0,autre,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,5.0,80000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,aucun,assez bon,True,False,11.0,100000.0,abus de propriétaire,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,19.0,125000.0,cherté de la vie,hausse
+Dakar,studio/appart,1.0,complet/marbre,assez bon,True,False,5.0,125000.0,autre,hausse
+Dakar,studio/appart,1.0,complet/marbre,bon état ou +,False,False,3.0,100000.0,cout de construction élevé,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,True,3.0,25000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,5.0,25000.0,forte demande des émigrés,hausse
+Dakar,Chambre(s),2.0,aucun,assez bon,True,True,4.0,40000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,True,False,4.0,50000.0,autre,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,True,True,4.0,110000.0,forte demande des émigrés,hausse
+Dakar,studio/appart,4.0,complet/marbre,assez bon,False,True,15.0,250000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),2.0,aucun,mauvais,False,False,12.0,30000.0,cout de construction élevé,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,3.0,30000.0,,stable
+Dakar,Chambre(s),1.0,partiel,bon état ou +,False,False,8.0,40000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,21.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,13.0,10000.0,cout de construction élevé,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,30000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,partiel,assez bon,True,False,9.0,65000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,1.0,complet/marbre,assez bon,False,False,1.0,40000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,6.0,15000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,2.0,complet/marbre,bon état ou +,False,False,8.0,80000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,3.0,complet/marbre,bon état ou +,False,False,4.0,100000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),3.0,aucun,assez bon,False,False,5.0,45000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,aucun,mauvais,False,False,3.0,20000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,mauvais,False,False,8.0,10000.0,cherté de la vie,hausse
+Rufisque,maison basse,6.0,partiel,mauvais,False,False,12.0,15000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,4.0,complet/marbre,,True,False,7.0,100000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,4.0,20000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,6.0,10000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),3.0,complet/marbre,assez bon,False,True,1.0,70000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,False,False,3.0,75000.0,cherté de la vie,hausse
+Rufisque,maison basse,4.0,partiel,assez bon,False,False,2.0,70000.0,demande supérieure à l'offre,hausse
+Rufisque,maison basse,3.0,aucun,mauvais,False,False,30.0,25000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,partiel,assez bon,False,False,3.0,60000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,7.0,15000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,True,False,12.0,15000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,33.0,5000.0,autre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,3.0,10000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,cherté de la vie,hausse
+Rufisque,studio/appart,4.0,partiel,assez bon,False,False,21.0,30000.0,autre,hausse
+Dakar,maison basse,3.0,complet/marbre,bon état ou +,True,False,6.0,60000.0,,stable
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,True,4.0,20000.0,,stable
+Dakar,Chambre(s),1.0,aucun,assez bon,False,True,1.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,6.0,15000.0,,stable
+Dakar,Chambre(s),3.0,complet/marbre,bon état ou +,True,True,1.0,190000.0,cherté de la vie,hausse
+Dakar,maison basse,3.0,complet/marbre,assez bon,True,False,1.0,160000.0,,stable
+Dakar,studio/appart,3.0,complet/marbre,assez bon,True,True,13.0,75000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,25000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,130000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,1.0,110000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,aucun,assez bon,False,True,3.0,65000.0,cherté de la vie,hausse
+Dakar,studio/appart,1.0,complet/marbre,assez bon,False,False,1.0,50000.0,forte demande des émigrés,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,True,2.0,20000.0,abus de propriétaire,hausse
+Dakar,studio/appart,2.0,aucun,bon état ou +,False,False,2.0,130000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,True,2.0,150000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,True,False,6.0,200000.0,abus de propriétaire,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,True,True,2.0,125000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,9.0,150000.0,forte demande des émigrés,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,7.0,30000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,mauvais,False,False,2.0,25000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,1.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,25000.0,forte demande des émigrés,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,True,1.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,True,6.0,20000.0,cherté de la vie,hausse
+Dakar,maison basse,3.0,complet/marbre,assez bon,False,False,2.0,90000.0,autre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,7.0,12500.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,True,1.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,120000.0,abus de propriétaire,hausse
+Dakar,maison basse,5.0,complet/marbre,bon état ou +,False,True,10.0,130000.0,cherté de la vie,hausse
+Dakar,studio/appart,6.0,complet/marbre,assez bon,False,False,10.0,200000.0,cherté de la vie,hausse
+Dakar,studio/appart,4.0,complet/marbre,assez bon,False,False,11.0,100000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,True,1.0,85000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,aucun,assez bon,False,False,3.0,100000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,partiel,assez bon,False,False,4.0,25000.0,,stable
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,bon état ou +,False,False,6.0,40000.0,cherté de la vie,hausse
+Dakar,maison basse,2.0,complet/marbre,assez bon,False,False,8.0,150000.0,cherté de la vie,hausse
+Dakar,studio/appart,4.0,complet/marbre,bon état ou +,True,False,13.0,50000.0,autre,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,1.0,250000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,True,False,4.0,125000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,30000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,8.0,30000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,partiel,assez bon,False,False,2.0,40000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,11.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,9.0,16500.0,cherté de la vie,hausse
+Dakar,studio/appart,1.0,complet/marbre,assez bon,False,False,3.0,70000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,3.0,25000.0,abus de propriétaire,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,2.0,225000.0,cherté de la vie,hausse
+Dakar,maison basse,3.0,complet/marbre,assez bon,False,False,13.0,100000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,bon état ou +,False,False,3.0,35000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,7.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,4.0,60000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,aucun,mauvais,False,False,5.0,15000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,True,False,8.0,12500.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,11.0,20000.0,abus de propriétaire,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,3.0,275000.0,,hausse
+Dakar,studio/appart,4.0,complet/marbre,bon état ou +,False,True,4.0,200000.0,autre,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,2.0,200000.0,demande supérieure à l'offre,hausse
+Dakar,maison basse,4.0,complet/marbre,assez bon,True,False,11.0,150000.0,autre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,2.0,40000.0,abus de propriétaire,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,True,1.0,300000.0,cherté de la vie,hausse
+Rufisque,maison basse,4.0,complet/marbre,bon état ou +,True,False,2.0,95000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,12500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,2.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,12500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,2.0,17000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,True,False,8.0,80000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,partiel,mauvais,False,False,4.0,15000.0,autre,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,True,False,11.0,11000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,True,False,5.0,15000.0,demande supérieure à l'offre,hausse
+Rufisque,maison basse,2.0,partiel,bon état ou +,False,False,2.0,20000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,6.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,aucun,mauvais,False,False,5.0,14000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,partiel,mauvais,False,False,2.0,4000.0,demande supérieure à l'offre,hausse
+Rufisque,maison basse,3.0,complet/marbre,mauvais,False,False,3.0,65000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,4.0,20000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,3.0,15000.0,demande supérieure à l'offre,baisse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,12000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,5000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,10000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,True,False,2.0,7500.0,cout de construction élevé,hausse
+Rufisque,maison basse,2.0,complet/marbre,bon état ou +,True,False,1.0,80000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,12500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),3.0,complet/marbre,bon état ou +,True,True,1.0,55000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,12500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,6.0,10000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,22.0,14000.0,taux d'interet du crédit élevé,hausse
+Rufisque,maison basse,2.0,partiel,bon état ou +,False,False,16.0,35000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,aucun,,False,False,3.0,30000.0,coût des terrains élevés,hausse
+Rufisque,maison basse,3.0,partiel,assez bon,False,False,4.0,50000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,10.0,10000.0,,stable
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,4.0,25000.0,taux d'interet du crédit élevé,hausse
+Rufisque,studio/appart,4.0,complet/marbre,bon état ou +,False,False,2.0,75000.0,taux d'interet du crédit élevé,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,20000.0,coût des terrains élevés,hausse
+Rufisque,maison basse,4.0,aucun,assez bon,False,False,11.0,80000.0,cherté de la vie,hausse
+Rufisque,maison basse,3.0,aucun,assez bon,True,False,13.0,18000.0,abus de propriétaire,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,175000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,True,4.0,150000.0,forte demande des émigrés,hausse
+Dakar,Chambre(s),1.0,aucun,bon état ou +,False,False,3.0,25000.0,autre,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,3.0,175000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,2.0,200000.0,,stable
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,100000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,19.0,25000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,True,2.0,125000.0,forte demande des émigrés,hausse
+Rufisque,Chambre(s),2.0,aucun,mauvais,True,False,3.0,7500.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,5.0,6000.0,,stable
+Rufisque,Chambre(s),1.0,partiel,assez bon,False,False,2.0,15000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,8000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,bon état ou +,True,False,12.0,30000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),3.0,complet/marbre,assez bon,False,False,17.0,90000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,20000.0,cherté de la vie,hausse
+Rufisque,maison basse,3.0,complet/marbre,assez bon,False,False,25.0,30000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,maison basse,4.0,complet/marbre,bon état ou +,False,False,7.0,90000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,3.0,15000.0,forte demande des émigrés,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,15.0,10000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),3.0,complet/marbre,assez bon,False,False,7.0,36000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,11.0,15000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,8.0,8000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,7.0,10000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,aucun,mauvais,False,False,9.0,15000.0,cout de construction élevé,hausse
+Rufisque,maison basse,1.0,aucun,mauvais,False,False,16.0,40000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15000.0,,stable
+Rufisque,Chambre(s),4.0,aucun,assez bon,False,False,6.0,35000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,3.0,aucun,mauvais,False,False,9.0,55000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,2.0,10000.0,cherté de la vie,hausse
+Rufisque,maison basse,2.0,partiel,mauvais,False,False,2.0,60000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),2.0,partiel,assez bon,False,True,8.0,25000.0,cout de construction élevé,hausse
+Rufisque,studio/appart,1.0,complet/marbre,bon état ou +,False,False,4.0,80000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,partiel,assez bon,False,False,3.0,35000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,partiel,mauvais,False,False,3.0,20000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,partiel,mauvais,False,False,3.0,17500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,partiel,assez bon,True,True,1.0,15000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,8.0,12000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,4.0,8000.0,,stable
+Rufisque,studio/appart,2.0,partiel,assez bon,False,False,1.0,65000.0,autre,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,35000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,9.0,6000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,5.0,25000.0,forte demande des émigrés,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,8.0,24000.0,cout de construction élevé,hausse
+Rufisque,studio/appart,2.0,aucun,assez bon,False,False,9.0,36000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,studio/appart,3.0,complet/marbre,bon état ou +,False,False,2.0,100000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15500.0,abus de propriétaire,hausse
+Rufisque,studio/appart,3.0,complet/marbre,bon état ou +,False,False,7.0,60000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,6.0,12000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,30000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,False,False,2.0,75000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,4.0,complet/marbre,assez bon,True,False,4.0,80000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,6.0,20000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,14.0,10000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,11.0,5000.0,cherté de la vie,hausse
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,False,False,1.0,85000.0,cherté de la vie,hausse
+Rufisque,studio/appart,4.0,complet/marbre,bon état ou +,False,False,4.0,80000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,5.0,8000.0,,stable
+Rufisque,Chambre(s),3.0,aucun,assez bon,False,False,18.0,30000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,aucun,assez bon,True,False,16.0,20000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,1.0,25000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,30000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,3.0,25000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,6.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,True,3.0,25000.0,,stable
+Dakar,Chambre(s),1.0,aucun,bon état ou +,False,False,4.0,15000.0,,stable
+Pikine,Chambre(s),1.0,partiel,assez bon,False,False,5.0,20000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,partiel,assez bon,True,False,9.0,150000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,1.0,140000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,1.0,30000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,20000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),2.0,complet/marbre,assez bon,False,False,11.0,400000.0,,stable
+Pikine,studio/appart,1.0,aucun,assez bon,False,False,4.0,30000.0,,stable
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,False,11.0,50000.0,,stable
+Pikine,Chambre(s),3.0,complet/marbre,mauvais,False,False,7.0,65000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,10000.0,,stable
+Pikine,Chambre(s),2.0,aucun,bon état ou +,False,False,3.0,40000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,25000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,25000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,1.0,aucun,assez bon,False,False,2.0,40000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,4.0,130000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,2.0,125000.0,cherté de la vie,hausse
+Pikine,studio/appart,2.0,complet/marbre,bon état ou +,False,False,1.0,70000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,5.0,17500.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,8.0,30000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,9.0,25000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,7.0,17500.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,6.0,30000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,6.0,35000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,partiel,bon état ou +,False,False,2.0,17500.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,1.0,8000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,aucun,bon état ou +,False,False,14.0,50000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,4.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,4.0,25000.0,,stable
+Guédiawaye,Chambre(s),3.0,aucun,bon état ou +,False,False,3.0,17500.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,8.0,20000.0,coût des terrains élevés,hausse
+Guédiawaye,Chambre(s),1.0,partiel,bon état ou +,False,False,2.0,20000.0,cherté de la vie,hausse
+Rufisque,maison basse,3.0,complet/marbre,bon état ou +,False,False,4.0,80000.0,coût des terrains élevés,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,mauvais,False,False,7.0,17500.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,mauvais,False,False,2.0,50000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,True,False,19.0,20000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,13.0,25000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,9.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,partiel,bon état ou +,False,False,2.0,60000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,6.0,25000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),3.0,complet/marbre,mauvais,True,True,4.0,103600.0,,stable
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,False,False,4.0,100000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,2.0,partiel,mauvais,False,False,4.0,65000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,False,7.0,75000.0,demande supérieure à l'offre,hausse
+Guédiawaye,maison basse,3.0,complet/marbre,bon état ou +,False,False,4.0,75000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,1.0,complet/marbre,bon état ou +,False,False,1.0,80000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,False,False,1.0,100000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,False,3.0,75000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,3.0,25000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,5.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,7.0,10000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,4.0,19000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,partiel,mauvais,False,False,5.0,85000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,3.0,complet/marbre,bon état ou +,False,True,4.0,100000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,6.0,15000.0,,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,assez bon,False,False,5.0,44000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,partiel,assez bon,True,True,36.0,32500.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,2.0,18000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,17.0,12500.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,11.0,15000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,True,False,17.0,42500.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,True,False,11.0,40000.0,cherté de la vie,hausse
+Guédiawaye,maison basse,2.0,aucun,assez bon,True,False,16.0,20000.0,,stable
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,9.0,20000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,True,False,9.0,60000.0,,stable
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,3.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,3.0,14000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,False,False,5.0,40000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,aucun,mauvais,False,False,2.0,50000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,3.0,complet/marbre,bon état ou +,False,False,1.0,80000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,4.0,8000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,2.0,partiel,assez bon,False,False,2.0,50000.0,,stable
+Rufisque,studio/appart,2.0,aucun,mauvais,True,False,12.0,40000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,1.0,aucun,assez bon,False,False,13.0,35000.0,autre,hausse
+Rufisque,studio/appart,2.0,partiel,assez bon,False,True,4.0,30000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,True,False,21.0,6000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,9.0,17000.0,forte demande des émigrés,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,15.0,24000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,8.0,12000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,11.0,12000.0,forte demande des émigrés,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,24.0,7500.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,True,2.0,100000.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,4.0,25000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,6.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,4.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,2.0,12500.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,20000.0,abus de propriétaire,hausse
+Pikine,maison basse,2.0,aucun,mauvais,False,False,4.0,70000.0,forte demande des émigrés,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,11.0,40000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,12000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,4.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,20000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),3.0,aucun,mauvais,True,False,5.0,9000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,True,False,1.0,160000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,True,False,3.0,100000.0,cherté de la vie,hausse
+Dakar,studio/appart,4.0,complet/marbre,assez bon,False,False,2.0,140000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,1.0,100000.0,cherté de la vie,hausse
+Dakar,studio/appart,4.0,complet/marbre,bon état ou +,False,False,1.0,250000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,True,False,2.0,200000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,6.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,bon état ou +,False,False,3.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,7.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,37000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,11.0,13000.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,5.0,10000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,25000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,25000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,25000.0,coût des terrains élevés,hausse
+Pikine,studio/appart,4.0,complet/marbre,bon état ou +,False,False,2.0,100000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,False,False,4.0,20000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,True,1.0,15000.0,forte demande des émigrés,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,cherté de la vie,hausse
+Pikine,studio/appart,1.0,complet/marbre,bon état ou +,True,True,2.0,125000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,18.0,10000.0,coût des terrains élevés,hausse
+Pikine,studio/appart,4.0,complet/marbre,bon état ou +,False,True,3.0,160000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,1.0,complet/marbre,bon état ou +,False,True,2.0,80000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,6.0,150000.0,cout de construction élevé,hausse
+Pikine,studio/appart,3.0,complet/marbre,bon état ou +,False,False,4.0,175000.0,abus de propriétaire,hausse
+Pikine,maison basse,2.0,complet/marbre,bon état ou +,False,True,1.0,115000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,aucun,bon état ou +,True,False,15.0,10000.0,abus de propriétaire,
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,6.0,15000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,1.0,7500.0,autre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,5000.0,autre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,4000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,partiel,assez bon,True,False,9.0,17000.0,autre,hausse
+Rufisque,Chambre(s),2.0,partiel,assez bon,True,False,8.0,42000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,partiel,mauvais,False,False,1.0,10000.0,cherté de la vie,hausse
+Rufisque,,1.0,complet/marbre,mauvais,False,False,7.0,20000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,3.0,22500.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,10.0,16000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,12500.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,aucun,mauvais,False,False,2.0,21500.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,7.0,7500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,True,False,1.0,10000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,6.0,5000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,True,False,3.0,20000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),4.0,aucun,assez bon,False,False,16.0,16000.0,,stable
+Rufisque,Chambre(s),2.0,aucun,mauvais,False,False,19.0,8500.0,,stable
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,15000.0,autre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,5.0,8000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,False,False,8.0,37500.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,30000.0,,stable
+Guédiawaye,Chambre(s),4.0,aucun,assez bon,False,False,12.0,35000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),4.0,complet/marbre,assez bon,True,False,12.0,65000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),3.0,partiel,assez bon,False,False,5.0,60000.0,coût des terrains élevés,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,17500.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,False,False,1.0,90000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,False,False,6.0,100000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,4.0,aucun,assez bon,False,False,9.0,120000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,5.0,10000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,True,False,1.0,80000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,4.0,aucun,assez bon,False,True,5.0,65000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,6.0,10000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,6.0,complet/marbre,assez bon,False,False,6.0,100000.0,demande supérieure à l'offre,hausse
+Guédiawaye,,5.0,complet/marbre,assez bon,False,False,5.0,90000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,11.0,15000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,2.0,100000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,True,4.0,110000.0,cout de construction élevé,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,True,15.0,80000.0,cout de construction élevé,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,3.0,150000.0,coût des terrains élevés,hausse
+Dakar,R+1 / autre,4.0,partiel,bon état ou +,False,True,9.0,500000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,1.0,partiel,bon état ou +,False,True,2.0,125000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,partiel,mauvais,True,True,3.0,250000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,1.0,complet/marbre,assez bon,False,False,2.0,75000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,1.0,partiel,mauvais,False,False,7.0,35000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,True,False,11.0,20000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),3.0,aucun,assez bon,False,False,3.0,60000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,25000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,1.0,aucun,mauvais,True,False,11.0,35000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,True,False,41.0,45000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,8.0,30000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,5.0,20000.0,cherté de la vie,hausse
+Pikine,studio/appart,4.0,aucun,bon état ou +,False,True,27.0,48000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,35000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,4.0,aucun,mauvais,False,False,14.0,50000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,True,True,8.0,15000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,True,9.0,106000.0,fortes spéculations des intermédiaires,hausse
+Dakar,studio/appart,1.0,complet/marbre,assez bon,False,True,2.0,75000.0,autre,hausse
+Dakar,studio/appart,1.0,complet/marbre,bon état ou +,True,False,4.0,75000.0,forte demande des émigrés,hausse
+Dakar,studio/appart,2.0,aucun,mauvais,False,True,6.0,60000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,True,False,5.0,75000.0,forte demande des émigrés,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,12.0,20000.0,autre,hausse
+Dakar,studio/appart,1.0,complet/marbre,mauvais,False,True,2.0,70000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,11.0,30000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,8.0,17500.0,cout de construction élevé,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,True,4.0,15000.0,,stable
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,100000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,1.0,partiel,bon état ou +,False,False,1.0,50000.0,,stable
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,25000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,True,False,3.0,150000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,True,9.0,15000.0,abus de propriétaire,hausse
+Dakar,maison basse,3.0,complet/marbre,assez bon,False,True,3.0,125000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,1.0,35000.0,cherté de la vie,hausse
+Dakar,studio/appart,1.0,complet/marbre,assez bon,False,True,5.0,100000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,8.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,True,True,19.0,25000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,True,False,12.0,25000.0,cout de construction élevé,hausse
+Dakar,maison basse,4.0,complet/marbre,bon état ou +,False,False,2.0,250000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,4.0,15000.0,,stable
+Dakar,Chambre(s),2.0,aucun,bon état ou +,False,False,9.0,30000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,5.0,20000.0,,stable
+Dakar,maison basse,2.0,partiel,assez bon,False,False,10.0,90000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,8.0,20000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,10000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,10000.0,,stable
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,8.0,30000.0,,stable
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,20000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,12000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,aucun,bon état ou +,False,False,4.0,12000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,assez bon,False,False,1.0,17000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,1.0,12000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,11.0,12000.0,coût des terrains élevés,hausse
+Dakar,R+1 / autre,9.0,complet/marbre,bon état ou +,False,False,1.0,1000000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,5.0,15000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,5.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),3.0,aucun,bon état ou +,True,False,8.0,22000.0,,stable
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,5.0,37000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,5.0,25000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,False,False,2.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,5.0,30000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,1.0,12000.0,cherté de la vie,baisse
+Pikine,Chambre(s),2.0,aucun,assez bon,True,False,11.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,True,False,21.0,10000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,4.0,12000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,11.0,20000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,1.0,complet/marbre,bon état ou +,False,False,1.0,40000.0,,stable
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,4.0,12500.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,2.0,12000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,12000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,25000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,12000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,25000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,11.0,40000.0,cherté de la vie,hausse
+Pikine,maison basse,3.0,partiel,assez bon,False,False,2.0,40000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,5.0,20000.0,cherté de la vie,hausse
+Pikine,studio/appart,3.0,complet/marbre,bon état ou +,True,False,2.0,125000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,30000.0,abus de propriétaire,hausse
+Pikine,studio/appart,4.0,complet/marbre,bon état ou +,True,False,2.0,125000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,4.0,25000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,6.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,complet/marbre,assez bon,False,False,3.0,100000.0,cherté de la vie,hausse
+Pikine,studio/appart,2.0,aucun,assez bon,False,False,6.0,55000.0,cherté de la vie,hausse
+Pikine,studio/appart,3.0,complet/marbre,assez bon,True,False,14.0,80000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,4.0,30000.0,cherté de la vie,hausse
+Pikine,studio/appart,4.0,complet/marbre,bon état ou +,False,False,4.0,125000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,30000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,True,False,4.0,35000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,complet/marbre,assez bon,False,False,13.0,30000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,5.0,10000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,True,8.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,autre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,True,3.0,12500.0,forte demande des émigrés,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,9.0,37500.0,forte demande des émigrés,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,True,4.0,30000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,2.0,35000.0,cherté de la vie,hausse
+Pikine,maison basse,3.0,complet/marbre,assez bon,False,True,11.0,100000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,5.0,17500.0,forte demande des émigrés,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,False,False,1.0,20000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,True,False,6.0,30000.0,cout de construction élevé,hausse
+Guédiawaye,maison basse,4.0,aucun,assez bon,False,False,1.0,100000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),4.0,aucun,assez bon,True,False,5.0,39000.0,coût des terrains élevés,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,5.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,6.0,aucun,assez bon,True,False,20.0,70000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,3.0,17500.0,coût des terrains élevés,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,True,False,1.0,35000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),3.0,partiel,assez bon,True,False,16.0,50000.0,,stable
+Guédiawaye,studio/appart,5.0,complet/marbre,assez bon,False,False,1.0,100000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,5.0,aucun,bon état ou +,True,False,6.0,50000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,20000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,4.0,complet/marbre,assez bon,False,False,5.0,110000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,1.0,15000.0,,stable
+Guédiawaye,Chambre(s),2.0,aucun,bon état ou +,False,False,4.0,27500.0,,stable
+Guédiawaye,studio/appart,4.0,complet/marbre,assez bon,False,False,3.0,90000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,True,False,4.0,20000.0,,stable
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,6.0,15000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,17.0,7500.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,8.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,5.0,partiel,assez bon,False,False,11.0,80000.0,,stable
+Guédiawaye,studio/appart,5.0,complet/marbre,assez bon,True,False,3.0,100000.0,coût des terrains élevés,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,True,False,5.0,15000.0,,stable
+Guédiawaye,studio/appart,4.0,complet/marbre,assez bon,False,False,1.0,100000.0,coût des terrains élevés,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,False,2.0,60000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,4.0,complet/marbre,bon état ou +,False,True,2.0,125000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,1.0,15000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),2.0,aucun,mauvais,False,False,2.0,40000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,False,False,1.0,75000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,3.0,12500.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,1.0,15000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,3.0,13500.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,3.0,12000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,partiel,mauvais,False,False,9.0,12000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,3.0,aucun,assez bon,True,True,5.0,90000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,2.0,partiel,assez bon,True,True,1.0,70000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,2.0,partiel,assez bon,False,False,2.0,70000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,maison basse,2.0,partiel,assez bon,True,False,21.0,40000.0,cout de construction élevé,hausse
+Guédiawaye,maison basse,2.0,aucun,mauvais,False,False,2.0,30000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,1.0,aucun,assez bon,False,True,1.0,42500.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,False,4.0,85000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,1.0,complet/marbre,assez bon,False,False,3.0,50000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,False,False,5.0,80000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,aucun,mauvais,False,False,1.0,30000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,14.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,23.0,10000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,5.0,12500.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,12.0,12000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),2.0,aucun,mauvais,False,False,1.0,37000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),3.0,partiel,assez bon,False,False,7.0,37000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),4.0,aucun,assez bon,False,False,25.0,40000.0,,stable
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,9.0,25000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,True,False,3.0,30000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,9.0,10000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,7500.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,10000.0,,stable
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,False,False,21.0,30000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,True,False,6.0,30000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,3.0,30000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,12.0,3000.0,,stable
+Guédiawaye,Chambre(s),2.0,partiel,assez bon,False,False,2.0,15000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,True,False,8.0,10000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,9.0,6500.0,,stable
+Guédiawaye,Chambre(s),2.0,partiel,bon état ou +,False,False,2.0,30000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,6.0,20000.0,,stable
+Guédiawaye,Chambre(s),5.0,aucun,assez bon,False,False,9.0,60000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,10.0,35000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,4.0,12500.0,,stable
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,3.0,25000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,7.0,10000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,True,11.0,15000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,partiel,bon état ou +,False,False,1.0,17500.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,1.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,5.0,aucun,bon état ou +,False,False,7.0,50000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,2.0,aucun,mauvais,False,False,5.0,15000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,2.0,15000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,12.0,10000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,3.0,30000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,8.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,45000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,7.0,25000.0,demande supérieure à l'offre,baisse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,6.0,35000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,9.0,40000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,7.0,aucun,assez bon,False,False,8.0,75000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,False,False,13.0,25000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,2.0,complet/marbre,mauvais,False,False,10.0,80000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,6.0,15000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,complet/marbre,mauvais,False,False,11.0,15000.0,cout de construction élevé,hausse
+Pikine,maison basse,4.0,complet/marbre,bon état ou +,True,False,27.0,150000.0,cout de construction élevé,hausse
+Pikine,studio/appart,3.0,complet/marbre,assez bon,False,False,11.0,55000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,True,5.0,350000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,True,7.0,300000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,partiel,assez bon,False,False,7.0,30000.0,cherté de la vie,hausse
+Dakar,studio/appart,1.0,partiel,mauvais,False,True,3.0,175000.0,fortes spéculations des intermédiaires,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,10.0,700000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,partiel,bon état ou +,False,False,2.0,20000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,8.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,partiel,assez bon,False,False,5.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,9.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,2.0,17500.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,aucun,bon état ou +,False,False,27.0,25000.0,autre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,9.0,15000.0,,stable
+Dakar,Chambre(s),1.0,partiel,assez bon,False,False,21.0,20000.0,cherté de la vie,hausse
+Pikine,R+1 / autre,3.0,partiel,,False,False,2.0,80000.0,cherté de la vie,hausse
+Pikine,Chambre(s),3.0,aucun,assez bon,True,False,3.0,35000.0,cherté de la vie,hausse
+Pikine,Chambre(s),5.0,complet/marbre,bon état ou +,True,False,1.0,20000.0,,hausse
+Pikine,maison basse,2.0,partiel,assez bon,False,False,1.0,75000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,25000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,partiel,bon état ou +,True,False,3.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,partiel,mauvais,True,False,5.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,5.0,40000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,5.0,40000.0,cout de construction élevé,hausse
+Pikine,maison basse,2.0,complet/marbre,assez bon,False,True,2.0,85000.0,cherté de la vie,hausse
+Pikine,studio/appart,4.0,complet/marbre,assez bon,False,False,8.0,100000.0,autre,hausse
+Pikine,maison basse,3.0,complet/marbre,bon état ou +,False,False,1.0,85000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,27500.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,True,False,1.0,25000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,25000.0,cherté de la vie,baisse
+Pikine,Chambre(s),4.0,aucun,assez bon,False,False,15.0,60000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,8.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,True,False,6.0,10000.0,cherté de la vie,hausse
+Pikine,maison basse,1.0,complet/marbre,assez bon,False,False,3.0,65000.0,,stable
+Pikine,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,1.0,35000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,25000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,3.0,complet/marbre,assez bon,False,False,6.0,125000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,abus de propriétaire,hausse
+Pikine,studio/appart,4.0,complet/marbre,assez bon,False,False,6.0,120000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,assez bon,False,False,6.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,True,1.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,12.0,17500.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,3.0,40000.0,forte demande des émigrés,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,6.0,7500.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,4.0,25000.0,forte demande des émigrés,hausse
+Guédiawaye,maison basse,3.0,aucun,mauvais,False,False,4.0,24000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,4.0,30000.0,forte demande des émigrés,hausse
+Guédiawaye,studio/appart,3.0,partiel,bon état ou +,False,True,1.0,130000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,False,False,18.0,30000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,8.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,True,True,4.0,100000.0,forte demande des émigrés,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,15.0,15000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,4.0,10000.0,,stable
+Guédiawaye,studio/appart,2.0,complet/marbre,mauvais,False,True,1.0,100000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,True,3.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,partiel,bon état ou +,True,False,2.0,20000.0,,stable
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,25000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,True,False,8.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),3.0,complet/marbre,bon état ou +,False,False,1.0,105000.0,,stable
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,False,False,2.0,150000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,False,True,1.0,120000.0,forte demande des émigrés,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,False,False,1.0,100000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,aucun,bon état ou +,False,False,1.0,37500.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,False,6.0,75000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,4.0,complet/marbre,bon état ou +,True,False,1.0,150000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,assez bon,False,False,3.0,65000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,maison basse,4.0,aucun,assez bon,False,True,5.0,80000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,True,False,2.0,125000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,False,False,6.0,130000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,4.0,complet/marbre,assez bon,True,False,2.0,175000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,False,False,1.0,100000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,False,4.0,80000.0,taux d'interet du crédit élevé,hausse
+Guédiawaye,maison basse,3.0,complet/marbre,assez bon,False,False,3.0,170000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,1.0,90000.0,forte demande des émigrés,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,False,True,3.0,100000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,4.0,25000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,True,False,10.0,75000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,27000.0,cout de construction élevé,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,False,False,2.0,115000.0,forte demande des émigrés,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,4.0,15000.0,autre,hausse
+Guédiawaye,studio/appart,6.0,complet/marbre,assez bon,True,False,8.0,95000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,2.0,aucun,assez bon,False,False,2.0,40000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,5.0,aucun,assez bon,True,False,22.0,75000.0,coût des terrains élevés,hausse
+Guédiawaye,maison basse,4.0,aucun,mauvais,False,False,15.0,35000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,3.0,17500.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,cherté de la vie,hausse
+Guédiawaye,maison basse,3.0,aucun,assez bon,False,False,15.0,30000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,9.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,partiel,bon état ou +,False,False,21.0,10000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,6.0,10000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),2.0,aucun,mauvais,False,False,4.0,20000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,2.0,10000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,8.0,5000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,5.0,10000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,14.0,9000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,maison basse,5.0,aucun,assez bon,False,False,15.0,75000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,6.0,20000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,16.0,20000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),2.0,aucun,bon état ou +,False,False,9.0,18000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,5.0,10000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,2.0,20000.0,abus de propriétaire,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,True,False,2.0,80000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,1.0,15000.0,cherté de la vie,hausse
+Pikine,maison basse,5.0,complet/marbre,assez bon,False,False,3.0,80000.0,,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,False,True,1.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,11000.0,abus de propriétaire,baisse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,21000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,,stable
+Pikine,studio/appart,2.0,partiel,mauvais,False,False,6.0,37500.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,1.0,20000.0,,stable
+Pikine,studio/appart,3.0,complet/marbre,bon état ou +,False,False,1.0,70000.0,abus de propriétaire,hausse
+Pikine,maison basse,5.0,aucun,assez bon,False,False,25.0,40000.0,autre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,4.0,24000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,10000.0,,stable
+Pikine,studio/appart,2.0,complet/marbre,assez bon,True,False,1.0,70000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,1.0,45000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,15000.0,,stable
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,7.0,17500.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,partiel,assez bon,False,False,2.0,40000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,partiel,assez bon,False,False,1.0,60000.0,cherté de la vie,hausse
+Pikine,maison basse,2.0,aucun,assez bon,False,False,2.0,50000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,1.0,30000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,1.0,50000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,fortes spéculations des intermédiaires,hausse
+Pikine,maison basse,5.0,aucun,assez bon,True,False,20.0,35000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,bon état ou +,False,False,13.0,18000.0,,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,True,True,6.0,25000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,True,False,5.0,10000.0,fortes spéculations des intermédiaires,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,True,10.0,100000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,3.0,complet/marbre,assez bon,False,False,3.0,125000.0,cout de construction élevé,hausse
+Pikine,studio/appart,3.0,complet/marbre,assez bon,False,True,2.0,175000.0,fortes spéculations des intermédiaires,hausse
+Pikine,studio/appart,3.0,complet/marbre,assez bon,False,False,4.0,100000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,3.0,complet/marbre,bon état ou +,False,False,4.0,100000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,True,False,5.0,30000.0,abus de propriétaire,hausse
+Pikine,studio/appart,2.0,complet/marbre,bon état ou +,True,False,4.0,130000.0,demande supérieure à l'offre,hausse
+Pikine,maison basse,3.0,complet/marbre,bon état ou +,False,False,4.0,110000.0,fortes spéculations des intermédiaires,hausse
+Pikine,studio/appart,2.0,aucun,assez bon,False,False,1.0,100000.0,cherté de la vie,hausse
+Pikine,studio/appart,4.0,complet/marbre,assez bon,False,False,3.0,80000.0,cout de construction élevé,hausse
+Pikine,studio/appart,2.0,complet/marbre,bon état ou +,True,False,4.0,90000.0,fortes spéculations des intermédiaires,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,False,7.0,80000.0,cherté de la vie,hausse
+Pikine,studio/appart,5.0,aucun,mauvais,False,False,12.0,90000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,3.0,35000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,7.0,25000.0,abus de propriétaire,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,False,6.0,75000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,8.0,15000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,bon état ou +,False,True,1.0,30000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,partiel,mauvais,False,False,8.0,20000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,False,2.0,75000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,1.0,45000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,False,2.0,100000.0,coût des terrains élevés,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,3.0,12000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,2.0,10000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,True,False,2.0,90000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),2.0,partiel,assez bon,False,False,19.0,11000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,3.0,22500.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,True,False,2.0,75000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,True,False,1.0,100000.0,cout de construction élevé,hausse
+Guédiawaye,maison basse,3.0,aucun,assez bon,False,False,2.0,90000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,3.0,complet/marbre,assez bon,False,False,2.0,100000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,2.0,aucun,assez bon,False,False,1.0,60000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,3.0,partiel,assez bon,False,False,2.0,80000.0,autre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,17500.0,,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,False,2.0,100000.0,,stable
+Guédiawaye,studio/appart,4.0,complet/marbre,assez bon,False,True,4.0,100000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,partiel,mauvais,False,False,6.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,partiel,bon état ou +,False,False,4.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,partiel,bon état ou +,False,False,11.0,15000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,8.0,25000.0,cherté de la vie,hausse
+Guédiawaye,R+1 / autre,4.0,partiel,assez bon,False,False,1.0,120000.0,autre,hausse
+Guédiawaye,Chambre(s),1.0,partiel,bon état ou +,False,True,10.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,4.0,partiel,assez bon,False,False,17.0,60000.0,autre,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,20000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),3.0,partiel,mauvais,False,False,7.0,15000.0,autre,hausse
+Guédiawaye,Chambre(s),3.0,complet/marbre,bon état ou +,True,True,6.0,75000.0,autre,hausse
+Rufisque,Chambre(s),4.0,aucun,mauvais,False,False,11.0,20000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,complet/marbre,bon état ou +,False,False,1.0,110000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,6.0,12500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,4.0,10000.0,,stable
+Guédiawaye,Chambre(s),3.0,complet/marbre,assez bon,False,False,1.0,80000.0,autre,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,False,False,6.0,75000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,1.0,partiel,mauvais,False,False,11.0,35000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,True,False,4.0,25000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,False,False,7.0,40000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,17500.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,16.0,30000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,11.0,8000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,3.0,40000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,True,False,22.0,8000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,10.0,10000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,25000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,True,1.0,35000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,11.0,12500.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,False,False,4.0,80000.0,cherté de la vie,hausse
+Guédiawaye,maison basse,3.0,complet/marbre,assez bon,False,False,5.0,100000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,mauvais,False,True,13.0,40000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,mauvais,False,False,4.0,20000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),4.0,aucun,mauvais,True,False,22.0,60000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,3.0,20000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,35000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,4.0,17500.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,4.0,20000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,12500.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,1.0,20000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,20000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,3.0,12000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,20000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),2.0,aucun,mauvais,False,False,39.0,20000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,13.0,20000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,8.0,10000.0,coût des terrains élevés,hausse
+Pikine,maison basse,2.0,aucun,assez bon,False,False,12.0,45000.0,fortes spéculations des intermédiaires,hausse
+Pikine,studio/appart,3.0,partiel,bon état ou +,False,False,4.0,60000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,30000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,bon état ou +,False,True,5.0,20000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,2.0,aucun,assez bon,False,True,15.0,300000.0,autre,hausse
+Pikine,Chambre(s),2.0,complet/marbre,bon état ou +,True,False,11.0,30000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,2.0,complet/marbre,bon état ou +,False,True,2.0,90000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,20000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,9.0,15000.0,demande supérieure à l'offre,
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,6.0,15000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,3.0,complet/marbre,assez bon,False,False,7.0,100000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),4.0,aucun,mauvais,False,False,18.0,49500.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,4.0,30000.0,abus de propriétaire,hausse
+Pikine,studio/appart,2.0,partiel,assez bon,True,True,3.0,51000.0,taux d'interet du crédit élevé,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,5.0,29000.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,8.0,12500.0,abus de propriétaire,hausse
+Dakar,maison basse,4.0,complet/marbre,bon état ou +,False,False,4.0,150000.0,cherté de la vie,hausse
+Dakar,maison basse,5.0,complet/marbre,bon état ou +,True,True,4.0,300000.0,cherté de la vie,hausse
+Dakar,Chambre(s),3.0,complet/marbre,assez bon,False,True,3.0,230000.0,abus de propriétaire,hausse
+Dakar,studio/appart,4.0,complet/marbre,bon état ou +,False,True,3.0,200000.0,cherté de la vie,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,3.0,40000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,True,4.0,50000.0,cherté de la vie,hausse
+Dakar,studio/appart,4.0,complet/marbre,bon état ou +,False,True,3.0,150000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,30000.0,cherté de la vie,hausse
+Pikine,R+1 / autre,3.0,complet/marbre,assez bon,False,False,4.0,50000.0,forte demande des émigrés,hausse
+Pikine,R+1 / autre,4.0,complet/marbre,assez bon,False,False,7.0,100000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,13.0,30000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,True,2.0,15000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,True,3.0,17500.0,autre,hausse
+Pikine,maison basse,3.0,complet/marbre,bon état ou +,False,False,1.0,80000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,True,2.0,15000.0,abus de propriétaire,hausse
+Pikine,maison basse,2.0,aucun,assez bon,False,False,8.0,30000.0,abus de propriétaire,hausse
+Pikine,maison basse,2.0,aucun,mauvais,False,False,3.0,40000.0,abus de propriétaire,hausse
+Pikine,studio/appart,3.0,partiel,assez bon,False,False,13.0,50000.0,,stable
+Pikine,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,3.0,17500.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,True,False,1.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,9.0,25000.0,,stable
+Pikine,Chambre(s),2.0,complet/marbre,assez bon,False,False,5.0,18000.0,,hausse
+Pikine,studio/appart,2.0,complet/marbre,bon état ou +,True,False,3.0,60000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,complet/marbre,mauvais,False,False,12.0,20000.0,cherté de la vie,hausse
+Pikine,studio/appart,1.0,complet/marbre,bon état ou +,True,False,3.0,80000.0,abus de propriétaire,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,True,2.0,165400.0,cherté de la vie,hausse
+Pikine,studio/appart,3.0,partiel,assez bon,False,False,11.0,50000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,7.0,20000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,True,False,1.0,15000.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,5.0,16500.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,1.0,15000.0,abus de propriétaire,hausse
+Pikine,maison basse,4.0,partiel,mauvais,False,False,4.0,75000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,True,3.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,True,False,9.0,20000.0,,stable
+Guédiawaye,studio/appart,4.0,aucun,assez bon,True,False,10.0,75000.0,cout de construction élevé,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,True,True,9.0,100000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,25000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,True,5.0,100000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,False,False,3.0,150000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,True,False,11.0,150000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,False,True,2.0,150000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,True,1.0,115000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,7.0,partiel,assez bon,True,False,9.0,140000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,4.0,complet/marbre,assez bon,True,True,6.0,150000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,3.0,12500.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,6.0,18500.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,bon état ou +,False,False,8.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,6.0,15000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,7.0,15000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,11.0,12500.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,12.0,9000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,7.0,225000.0,cherté de la vie,hausse
+Dakar,R+1 / autre,3.0,complet/marbre,assez bon,False,False,9.0,200000.0,cherté de la vie,hausse
+Dakar,maison basse,3.0,complet/marbre,assez bon,False,False,6.0,250000.0,cout de construction élevé,hausse
+Pikine,studio/appart,1.0,complet/marbre,assez bon,False,False,3.0,35000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,True,False,3.0,15000.0,cout de construction élevé,hausse
+Pikine,maison basse,5.0,aucun,assez bon,True,False,2.0,50000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,2.0,10000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,True,False,7.0,12500.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,True,False,6.0,18000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,1.0,20000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,1.0,10000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,True,False,9.0,8500.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,6.0,15000.0,,stable
+Pikine,studio/appart,2.0,complet/marbre,assez bon,True,False,2.0,50000.0,cherté de la vie,hausse
+Pikine,maison basse,4.0,complet/marbre,mauvais,False,False,10.0,140000.0,cherté de la vie,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,True,2.0,60000.0,cherté de la vie,hausse
+Pikine,studio/appart,4.0,partiel,assez bon,True,False,10.0,30000.0,cherté de la vie,hausse
+Pikine,maison basse,4.0,complet/marbre,assez bon,False,True,15.0,130000.0,cherté de la vie,hausse
+Pikine,studio/appart,4.0,partiel,assez bon,True,False,16.0,67500.0,cherté de la vie,hausse
+Pikine,studio/appart,1.0,complet/marbre,assez bon,False,False,3.0,75000.0,cherté de la vie,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,False,5.0,92500.0,cherté de la vie,hausse
+Dakar,Chambre(s),4.0,complet/marbre,bon état ou +,False,True,3.0,150000.0,cherté de la vie,hausse
+Dakar,maison basse,4.0,complet/marbre,assez bon,False,True,9.0,175000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,23.0,7000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,10000.0,,stable
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,2.0,18000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,complet/marbre,mauvais,False,False,6.0,40000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,8.0,20000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,4.0,10000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,11.0,10000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,bon état ou +,False,False,5.0,17500.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,18000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,bon état ou +,False,False,6.0,15000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,1.0,15000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,10000.0,,stable
+Pikine,Chambre(s),2.0,complet/marbre,assez bon,False,False,1.0,60000.0,abus de propriétaire,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,False,4.0,65000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),2.0,aucun,mauvais,False,True,3.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,11.0,20000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,4.0,complet/marbre,bon état ou +,False,False,11.0,115000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,1.0,40000.0,autre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,forte demande des émigrés,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,22500.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,True,5.0,17500.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,5.0,17500.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,4.0,22500.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,4.0,complet/marbre,bon état ou +,False,True,1.0,150000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,4.0,complet/marbre,bon état ou +,True,False,4.0,125000.0,cout de construction élevé,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,False,False,1.0,130000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,True,10.0,12000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,1.0,complet/marbre,assez bon,False,False,3.0,70000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,True,1.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),3.0,partiel,mauvais,False,True,13.0,55000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,5.0,aucun,mauvais,False,True,4.0,120000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,partiel,bon état ou +,True,False,2.0,20000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,True,False,3.0,175000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,2.0,aucun,assez bon,False,True,3.0,80000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,mauvais,False,True,3.0,100000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,False,False,3.0,115000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,1.0,complet/marbre,assez bon,False,False,2.0,70000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,True,False,3.0,175000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),2.0,aucun,mauvais,False,False,9.0,10000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,3.0,partiel,assez bon,False,True,4.0,135000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,4.0,complet/marbre,bon état ou +,False,True,1.0,150000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,False,False,1.0,125000.0,cout de construction élevé,hausse
+Guédiawaye,studio/appart,1.0,aucun,mauvais,False,False,3.0,40000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,3.0,complet/marbre,bon état ou +,False,False,3.0,100000.0,cherté de la vie,baisse
+Guédiawaye,Chambre(s),2.0,partiel,assez bon,False,False,14.0,35000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,assez bon,False,False,2.0,30000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),3.0,partiel,assez bon,True,False,4.0,35000.0,,stable
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,True,False,1.0,30000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,17.0,5000.0,,stable
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,3.0,20000.0,coût des terrains élevés,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,7.0,35000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,5.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,4.0,30000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),3.0,complet/marbre,assez bon,False,False,4.0,52500.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,5.0,20000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,11.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,3.0,30000.0,autre,hausse
+Guédiawaye,studio/appart,5.0,complet/marbre,bon état ou +,True,False,1.0,130000.0,cout de construction élevé,hausse
+Guédiawaye,maison basse,3.0,aucun,mauvais,True,False,22.0,50000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,assez bon,False,False,7.0,135000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,6.0,30000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,9.0,6000.0,autre,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,False,False,4.0,90000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,True,False,3.0,100000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,assez bon,False,False,5.0,75000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,4.0,complet/marbre,assez bon,True,False,6.0,130000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,False,False,4.0,115000.0,coût des terrains élevés,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,3.0,30000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,1.0,25000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,4.0,15000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,4.0,complet/marbre,bon état ou +,False,False,8.0,100000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,3.0,13000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,2.0,20000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,3.0,complet/marbre,bon état ou +,False,False,1.0,75000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,mauvais,False,False,4.0,85000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,4.0,15000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,3.0,10000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,17500.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,6.0,10000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,3.0,aucun,assez bon,True,True,2.0,80000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,studio/appart,4.0,complet/marbre,assez bon,False,False,2.0,85000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,15.0,15000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,False,False,4.0,70000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,True,False,1.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,1.0,5000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,5.0,15000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,1.0,10000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,5.0,8000.0,,stable
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,5.0,30000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,4.0,10000.0,,stable
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,4.0,15000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,22.0,10000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,6.0,12000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,6500.0,,stable
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,True,16.0,25000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,19.0,12500.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,19.0,5000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,13000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,5.0,10000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,7.0,10000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,partiel,bon état ou +,False,False,1.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),3.0,complet/marbre,bon état ou +,False,False,1.0,70000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,6.0,15000.0,autre,hausse
+Guédiawaye,maison basse,4.0,aucun,mauvais,False,False,15.0,45000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,6.0,10000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,5.0,complet/marbre,mauvais,False,True,2.0,120000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,True,False,4.0,12500.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),3.0,aucun,mauvais,False,False,5.0,52500.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,1.0,15000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,10000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,4.0,10000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,4.0,15000.0,coût des terrains élevés,hausse
+Guédiawaye,studio/appart,4.0,partiel,assez bon,False,True,3.0,60000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,5.0,20000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,90000.0,autre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,5.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,2.0,12000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,25000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,12000.0,abus de propriétaire,hausse
+Guédiawaye,,2.0,partiel,assez bon,False,False,24.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,11.0,5000.0,autre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,6.0,20000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,11.0,15000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),2.0,aucun,assez bon,False,False,9.0,30000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,20000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,9.0,20000.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,9.0,10000.0,,stable
+Pikine,studio/appart,2.0,aucun,assez bon,False,False,5.0,45000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,2.0,complet/marbre,bon état ou +,False,False,1.0,86000.0,cherté de la vie,hausse
+Pikine,maison basse,2.0,aucun,assez bon,False,False,4.0,35000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,30000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,True,False,1.0,25000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,13.0,12000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,True,False,1.0,18000.0,cherté de la vie,hausse
+Pikine,maison basse,2.0,aucun,mauvais,False,False,13.0,40000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),3.0,aucun,assez bon,False,False,5.0,30000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,25000.0,cout de construction élevé,hausse
+Pikine,maison basse,2.0,complet/marbre,assez bon,False,False,13.0,65000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,11.0,20000.0,autre,hausse
+Pikine,studio/appart,1.0,complet/marbre,assez bon,False,False,4.0,65000.0,cherté de la vie,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,False,6.0,75000.0,autre,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,True,False,1.0,105000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,6.0,15000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,30000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,4.0,40000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,partiel,bon état ou +,False,False,11.0,20000.0,,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,True,True,2.0,150000.0,,stable
+Pikine,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,True,13.0,15000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),0.0,complet/marbre,bon état ou +,False,False,3.0,40000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,partiel,bon état ou +,False,False,1.0,20000.0,,stable
+Pikine,Chambre(s),1.0,complet/marbre,mauvais,False,False,1.0,20000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,3.0,10000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,5.0,10000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,2.0,10000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,assez bon,False,False,1.0,30000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,partiel,mauvais,False,False,4.0,10000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,True,False,3.0,20000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,3.0,20000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,8.0,20000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),3.0,complet/marbre,assez bon,False,False,3.0,75000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,1.0,15000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),2.0,aucun,bon état ou +,False,False,8.0,30000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,15.0,10000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,aucun,assez bon,False,False,4.0,60000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,20000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,1.0,15000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),2.0,aucun,mauvais,False,False,12.0,10000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,20000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),2.0,partiel,assez bon,False,False,3.0,55000.0,,stable
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,1.0,20000.0,,stable
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,17500.0,cout de construction élevé,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,35000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,True,8.0,30000.0,forte demande des émigrés,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,25000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,True,True,2.0,150000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,20000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,bon état ou +,False,False,4.0,15000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,6.0,150000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),2.0,partiel,bon état ou +,False,False,3.0,150000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,9.0,15000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,2.0,50000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,1.0,100000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,3.0,aucun,assez bon,False,False,6.0,30000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,5.0,20000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,True,False,1.0,150000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,True,False,1.0,35000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,3.0,175000.0,autre,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,5.0,20000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,40000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,5.0,20000.0,forte demande des émigrés,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,True,False,10.0,70000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,True,False,2.0,7500.0,autre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,5.0,20000.0,abus de propriétaire,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,False,4.0,125000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,partiel,assez bon,True,False,13.0,40000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,30000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,partiel,assez bon,False,False,2.0,25000.0,cherté de la vie,hausse
+Pikine,studio/appart,3.0,complet/marbre,bon état ou +,False,False,4.0,125000.0,autre,hausse
+Pikine,studio/appart,3.0,complet/marbre,bon état ou +,False,False,1.0,150000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,2.0,15200.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,3.0,complet/marbre,assez bon,False,False,5.0,117500.0,autre,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,2.0,20000.0,autre,hausse
+Guédiawaye,maison basse,2.0,aucun,assez bon,False,False,2.0,50000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,studio/appart,4.0,aucun,assez bon,False,False,11.0,50000.0,cherté de la vie,hausse
+Rufisque,maison basse,3.0,aucun,assez bon,False,False,4.0,45000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,7.0,15000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),3.0,aucun,mauvais,False,False,1.0,45000.0,autre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,7.0,20000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,2.0,partiel,bon état ou +,False,False,4.0,40000.0,,stable
+Rufisque,Chambre(s),3.0,aucun,assez bon,False,False,17.0,27000.0,autre,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,3.0,20000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,partiel,assez bon,False,False,4.0,35000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,bon état ou +,False,False,5.0,70000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,False,False,4.0,70000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,2.0,7000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,partiel,assez bon,False,False,3.0,35000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,maison basse,3.0,aucun,assez bon,False,False,8.0,70000.0,demande supérieure à l'offre,hausse
+Rufisque,maison basse,2.0,partiel,assez bon,False,False,1.0,60000.0,demande supérieure à l'offre,hausse
+Rufisque,maison basse,3.0,partiel,assez bon,False,False,4.0,65000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,True,False,5.0,50000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,30000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,6.0,10000.0,demande supérieure à l'offre,hausse
+Rufisque,maison basse,3.0,complet/marbre,bon état ou +,False,False,1.0,75000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,5.0,15000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,True,False,3.0,25000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,4.0,complet/marbre,bon état ou +,False,False,2.0,130000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,False,False,3.0,80000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,4.0,partiel,mauvais,False,False,3.0,75000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,partiel,assez bon,False,False,6.0,10000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,5.0,complet/marbre,bon état ou +,False,False,3.0,90000.0,autre,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,3.0,25000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,3.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,assez bon,False,False,6.0,60000.0,autre,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,5.0,12500.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,True,False,16.0,12000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,,stable
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,8.0,32000.0,autre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,autre,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,4.0,12500.0,abus de propriétaire,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,2.0,170000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,2.0,207200.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),2.0,partiel,mauvais,False,False,24.0,20000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,7.0,15000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,4.0,30000.0,abus de propriétaire,hausse
+Pikine,studio/appart,3.0,partiel,assez bon,True,False,6.0,60000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,bon état ou +,False,True,5.0,8000.0,cout de construction élevé,hausse
+Pikine,studio/appart,1.0,complet/marbre,mauvais,False,False,6.0,35000.0,cout de construction élevé,hausse
+Pikine,studio/appart,2.0,complet/marbre,mauvais,False,True,6.0,85000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,22500.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,2.0,complet/marbre,bon état ou +,False,True,16.0,80000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,4.0,complet/marbre,bon état ou +,False,True,2.0,130000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,1.0,complet/marbre,assez bon,False,False,5.0,70000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,1.0,complet/marbre,bon état ou +,True,True,4.0,75000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,True,1.0,75000.0,forte demande des émigrés,hausse
+Pikine,studio/appart,1.0,partiel,mauvais,False,True,11.0,30000.0,fortes spéculations des intermédiaires,hausse
+Pikine,maison basse,4.0,aucun,assez bon,False,False,11.0,50000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,5.0,12500.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,partiel,bon état ou +,False,False,3.0,20000.0,fortes spéculations des intermédiaires,hausse
+Pikine,studio/appart,2.0,partiel,assez bon,False,False,3.0,60000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,cherté de la vie,hausse
+Pikine,studio/appart,5.0,partiel,assez bon,False,False,3.0,80000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,4.0,13000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,True,False,6.0,25000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,2.0,30000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,complet/marbre,bon état ou +,True,True,2.0,90000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,5.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),2.0,complet/marbre,assez bon,False,True,5.0,45000.0,cherté de la vie,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,True,False,7.0,120000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,1.0,complet/marbre,assez bon,False,False,3.0,80000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,3.0,aucun,mauvais,False,False,18.0,40000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,True,False,3.0,9000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),3.0,complet/marbre,bon état ou +,False,False,3.0,100000.0,cout de construction élevé,hausse
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,False,False,1.0,90000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,2.0,17000.0,coût des terrains élevés,hausse
+Rufisque,studio/appart,1.0,complet/marbre,assez bon,False,False,3.0,50000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,20000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),4.0,aucun,assez bon,False,True,1.0,40000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,2.0,12000.0,coût des terrains élevés,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,1.0,20000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),4.0,complet/marbre,bon état ou +,False,False,2.0,70000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,True,False,24.0,17500.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,partiel,bon état ou +,True,False,4.0,8000.0,,stable
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,5.0,23000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,5.0,13000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),3.0,complet/marbre,assez bon,False,False,4.0,80000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,4.0,complet/marbre,assez bon,False,False,11.0,60000.0,,stable
+Rufisque,Chambre(s),1.0,aucun,assez bon,True,False,1.0,20000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,1.0,20000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,5.0,25000.0,autre,hausse
+Rufisque,maison basse,4.0,complet/marbre,bon état ou +,False,False,1.0,70000.0,,stable
+Rufisque,Chambre(s),3.0,complet/marbre,bon état ou +,False,False,1.0,50000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15000.0,,stable
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,80000.0,fortes spéculations des intermédiaires,hausse
+Pikine,studio/appart,2.0,aucun,assez bon,False,True,9.0,25000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,1.0,15000.0,cherté de la vie,hausse
+Dakar,studio/appart,1.0,complet/marbre,bon état ou +,False,False,21.0,70000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,False,1.0,30000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,5.0,30000.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,7.0,10000.0,autre,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,5000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,4.0,13000.0,cherté de la vie,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,False,False,1.0,65000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,7.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,5.0,35000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,2.0,15000.0,,stable
+Pikine,Chambre(s),0.0,aucun,bon état ou +,True,False,2.0,17500.0,cout de construction élevé,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,4.0,50000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,6.0,10000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,False,False,2.0,25000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,partiel,bon état ou +,False,False,4.0,40000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,True,False,2.0,20000.0,fortes spéculations des intermédiaires,hausse
+Pikine,maison basse,3.0,partiel,assez bon,True,False,1.0,80000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,False,False,5.0,20000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,2.0,25000.0,fortes spéculations des intermédiaires,hausse
+Dakar,studio/appart,3.0,partiel,assez bon,False,False,3.0,70000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),2.0,aucun,assez bon,False,False,6.0,40000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,11.0,15000.0,cherté de la vie,hausse
+Pikine,studio/appart,4.0,complet/marbre,bon état ou +,True,False,5.0,125000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,complet/marbre,bon état ou +,False,True,1.0,35000.0,cherté de la vie,hausse
+Pikine,maison basse,2.0,aucun,mauvais,False,False,11.0,40000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,complet/marbre,assez bon,False,True,4.0,35000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,mauvais,False,False,2.0,30000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,1.0,complet/marbre,bon état ou +,False,True,2.0,350000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,6.0,10000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,cherté de la vie,hausse
+Rufisque,maison basse,2.0,partiel,mauvais,False,False,4.0,35000.0,demande supérieure à l'offre,hausse
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,False,False,11.0,60000.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,4.0,complet/marbre,assez bon,False,False,1.0,100000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),1.0,aucun,bon état ou +,False,False,2.0,10000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,1.0,7500.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,1.0,10000.0,autre,hausse
+Rufisque,studio/appart,4.0,complet/marbre,bon état ou +,False,True,3.0,75000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,2.0,aucun,assez bon,False,False,5.0,35000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,True,False,2.0,15000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,1.0,complet/marbre,assez bon,False,False,2.0,80000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,20000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,mauvais,False,False,14.0,12500.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,aucun,bon état ou +,False,False,8.0,20000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,7.0,7500.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,True,False,2.0,20000.0,abus de propriétaire,hausse
+Rufisque,studio/appart,2.0,complet/marbre,mauvais,False,False,34.0,16000.0,taux d'interet du crédit élevé,hausse
+Rufisque,maison basse,3.0,aucun,assez bon,False,False,4.0,50000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,8.0,9000.0,cout de construction élevé,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,7.0,15600.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,2.0,20000.0,abus de propriétaire,hausse
+Dakar,studio/appart,1.0,complet/marbre,assez bon,False,True,2.0,100000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,3.0,175000.0,autre,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,True,1.0,150000.0,forte demande des émigrés,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,15000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,3.0,40000.0,autre,hausse
+Pikine,maison basse,3.0,aucun,assez bon,False,False,3.0,50000.0,taux d'interet du crédit élevé,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,23.0,5000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,5.0,15000.0,coût des terrains élevés,hausse
+Rufisque,maison basse,4.0,partiel,mauvais,False,False,7.0,65000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,3.0,10000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,3.0,10000.0,coût des terrains élevés,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,6.0,12500.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,6.0,12500.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,4.0,14000.0,cout de construction élevé,hausse
+Rufisque,Chambre(s),1.0,partiel,assez bon,False,False,7.0,10000.0,cherté de la vie,hausse
+Rufisque,studio/appart,3.0,complet/marbre,assez bon,False,False,2.0,80000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,True,1.0,40000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,6.0,15000.0,demande supérieure à l'offre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,3.0,complet/marbre,bon état ou +,False,False,7.0,125000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,4.0,aucun,assez bon,False,False,7.0,90000.0,cout de construction élevé,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,True,False,3.0,50000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),3.0,complet/marbre,assez bon,False,False,6.0,100000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,4.0,20000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,1.0,20000.0,forte demande des émigrés,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,5.0,25000.0,demande supérieure à l'offre,hausse
+Guédiawaye,studio/appart,3.0,aucun,bon état ou +,False,True,2.0,75000.0,fortes spéculations des intermédiaires,hausse
+Guédiawaye,Chambre(s),3.0,complet/marbre,mauvais,False,False,3.0,130000.0,abus de propriétaire,hausse
+Guédiawaye,studio/appart,4.0,partiel,bon état ou +,False,True,1.0,140000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),2.0,aucun,mauvais,False,False,2.0,30000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,partiel,bon état ou +,False,False,1.0,15000.0,,
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,cherté de la vie,hausse
+Rufisque,Chambre(s),1.0,partiel,assez bon,False,False,1.0,35000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,maison basse,1.0,aucun,bon état ou +,False,False,7.0,30000.0,cherté de la vie,hausse
+Rufisque,maison basse,3.0,partiel,assez bon,False,False,2.0,40000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,12.0,18000.0,,stable
+Pikine,studio/appart,3.0,aucun,assez bon,False,False,2.0,50000.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,True,False,3.0,15000.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,12500.0,,stable
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,True,False,4.0,10000.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,8.0,12000.0,,stable
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,True,True,1.0,300000.0,,stable
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,15000.0,,stable
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,14000.0,,stable
+Pikine,maison basse,6.0,aucun,assez bon,True,False,21.0,60000.0,abus de propriétaire,hausse
+Pikine,studio/appart,2.0,aucun,assez bon,False,False,8.0,45000.0,abus de propriétaire,hausse
+Dakar,studio/appart,4.0,complet/marbre,assez bon,False,False,2.0,80000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,True,False,2.0,150000.0,abus de propriétaire,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,130000.0,abus de propriétaire,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,True,True,7.0,150000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,3.0,125000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,True,31.0,100000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,20000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,8.0,35000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,11.0,8000.0,autre,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,4.0,100000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,True,3.0,30000.0,fortes spéculations des intermédiaires,hausse
+Pikine,studio/appart,4.0,complet/marbre,bon état ou +,False,False,2.0,125000.0,,stable
+Dakar,Chambre(s),1.0,complet/marbre,mauvais,False,True,11.0,50000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,7.0,45000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,1.0,35000.0,abus de propriétaire,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,True,2.0,115000.0,autre,hausse
+Dakar,Chambre(s),4.0,complet/marbre,assez bon,False,False,3.0,100000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,2.0,125000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),4.0,complet/marbre,bon état ou +,False,False,2.0,125000.0,cherté de la vie,hausse
+Dakar,maison basse,5.0,complet/marbre,bon état ou +,False,True,2.0,100000.0,cherté de la vie,hausse
+Dakar,Chambre(s),3.0,complet/marbre,bon état ou +,False,False,3.0,125000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,4.0,285000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,19.0,15000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,11.0,20000.0,,stable
+Pikine,studio/appart,1.0,aucun,assez bon,False,False,6.0,45000.0,taux d'interet du crédit élevé,hausse
+Pikine,Chambre(s),2.0,aucun,mauvais,True,False,9.0,30000.0,autre,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,True,False,2.0,12600.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,12.0,10000.0,abus de propriétaire,hausse
+Guédiawaye,,1.0,aucun,bon état ou +,True,False,2.0,80000.0,fortes spéculations des intermédiaires,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,20000.0,abus de propriétaire,hausse
+Guédiawaye,maison basse,6.0,aucun,mauvais,False,False,16.0,32500.0,autre,hausse
+Dakar,studio/appart,2.0,aucun,assez bon,False,False,6.0,75000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,7.0,150000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,True,4.0,20000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,20000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,25000.0,cout de construction élevé,hausse
+Dakar,maison basse,5.0,complet/marbre,bon état ou +,False,False,6.0,300000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,18000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,4.0,15000.0,coût des terrains élevés,hausse
+Dakar,maison basse,3.0,complet/marbre,bon état ou +,False,False,1.0,400000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),2.0,complet/marbre,assez bon,False,False,2.0,70000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,True,False,21.0,15000.0,,stable
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,2.0,20000.0,autre,hausse
+Pikine,maison basse,2.0,aucun,assez bon,True,False,18.0,50000.0,abus de propriétaire,hausse
+Pikine,maison basse,3.0,complet/marbre,bon état ou +,True,True,8.0,100000.0,cherté de la vie,hausse
+Pikine,studio/appart,5.0,complet/marbre,bon état ou +,False,True,8.0,135000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,20000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,7.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,2.0,20000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,partiel,mauvais,False,False,7.0,12000.0,demande supérieure à l'offre,hausse
+Rufisque,maison basse,3.0,partiel,mauvais,False,False,3.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),3.0,aucun,assez bon,False,False,6.0,25000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,2.0,20000.0,abus de propriétaire,hausse
+Dakar,R+1 / autre,4.0,complet/marbre,assez bon,False,False,3.0,325000.0,abus de propriétaire,hausse
+Dakar,maison basse,4.0,complet/marbre,bon état ou +,True,False,1.0,250000.0,cherté de la vie,hausse
+Pikine,studio/appart,1.0,aucun,assez bon,False,False,6.0,32500.0,cherté de la vie,hausse
+Rufisque,studio/appart,4.0,complet/marbre,bon état ou +,False,True,2.0,90000.0,autre,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,2.0,25000.0,cout de construction élevé,hausse
+Rufisque,R+1 / autre,4.0,complet/marbre,bon état ou +,True,False,3.0,100000.0,cherté de la vie,hausse
+Rufisque,studio/appart,1.0,complet/marbre,assez bon,True,False,6.0,50000.0,cout de construction élevé,hausse
+Guédiawaye,studio/appart,2.0,complet/marbre,assez bon,False,False,3.0,60000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),2.0,aucun,bon état ou +,False,False,4.0,40000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,False,False,1.0,30000.0,abus de propriétaire,hausse
+Pikine,studio/appart,3.0,partiel,assez bon,False,False,1.0,75000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,3.0,15000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,False,False,1.0,20000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,20000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,True,False,6.0,25000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,1.0,20000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,1.0,25000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),2.0,aucun,assez bon,False,False,29.0,15000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,9.0,100000.0,fortes spéculations des intermédiaires,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,True,2.0,500000.0,abus de propriétaire,hausse
+Dakar,studio/appart,4.0,complet/marbre,bon état ou +,True,True,8.0,250000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,13.0,17000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,8.0,25000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,9.0,10000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,True,6.0,200000.0,cout de construction élevé,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,True,4.0,225000.0,cherté de la vie,hausse
+Pikine,studio/appart,3.0,complet/marbre,bon état ou +,False,False,6.0,130000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,True,16.0,100000.0,demande supérieure à l'offre,hausse
+Dakar,maison basse,3.0,complet/marbre,bon état ou +,False,False,4.0,500000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,200000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,15000.0,coût des terrains élevés,hausse
+Guédiawaye,,4.0,complet/marbre,assez bon,False,False,7.0,100000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,partiel,bon état ou +,False,False,19.0,13000.0,coût des terrains élevés,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,True,False,2.0,16000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,True,False,1.0,165000.0,abus de propriétaire,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,False,False,3.0,225000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,15.0,20000.0,cherté de la vie,hausse
+Rufisque,studio/appart,2.0,complet/marbre,assez bon,False,False,2.0,60000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,2.0,15000.0,cout de construction élevé,hausse
+Pikine,Chambre(s),1.0,aucun,bon état ou +,False,False,10.0,10000.0,,stable
+Pikine,studio/appart,3.0,complet/marbre,assez bon,False,False,3.0,90000.0,cherté de la vie,hausse
+Pikine,Chambre(s),3.0,aucun,assez bon,False,False,13.0,39000.0,,stable
+Pikine,Chambre(s),2.0,aucun,mauvais,False,False,8.0,30000.0,abus de propriétaire,hausse
+Dakar,studio/appart,1.0,complet/marbre,mauvais,False,True,5.0,75000.0,autre,hausse
+Pikine,,3.0,aucun,assez bon,False,False,3.0,70000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,10.0,12000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,1.0,25000.0,coût des terrains élevés,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,7.0,25000.0,coût des terrains élevés,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,2.0,100000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,2.0,250000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,partiel,assez bon,False,False,1.0,25000.0,cherté de la vie,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,2.0,16000.0,abus de propriétaire,hausse
+Pikine,studio/appart,2.0,complet/marbre,assez bon,True,False,6.0,80000.0,autre,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,1.0,280000.0,cout de construction élevé,hausse
+Pikine,maison basse,2.0,partiel,bon état ou +,False,False,4.0,80000.0,cout de construction élevé,hausse
+Guédiawaye,studio/appart,1.0,complet/marbre,bon état ou +,True,False,6.0,65000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,False,8.0,15000.0,coût des terrains élevés,hausse
+Rufisque,maison basse,2.0,aucun,assez bon,False,False,7.0,30000.0,,stable
+Rufisque,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,20000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,False,False,6.0,37500.0,cherté de la vie,hausse
+Rufisque,Chambre(s),2.0,aucun,assez bon,False,False,7.0,20000.0,autre,hausse
+Rufisque,Chambre(s),1.0,aucun,assez bon,False,False,17.0,5000.0,,stable
+Guédiawaye,Chambre(s),2.0,aucun,assez bon,True,False,6.0,30000.0,,stable
+Guédiawaye,Chambre(s),1.0,aucun,bon état ou +,False,False,8.0,17500.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,False,False,13.0,55000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),1.0,aucun,assez bon,False,True,3.0,15000.0,abus de propriétaire,hausse
+Guédiawaye,Chambre(s),3.0,aucun,assez bon,False,False,2.0,45000.0,cherté de la vie,hausse
+Rufisque,maison basse,2.0,aucun,mauvais,False,False,28.0,11000.0,autre,hausse
+Guédiawaye,Chambre(s),4.0,aucun,assez bon,False,False,13.0,60000.0,cherté de la vie,hausse
+Guédiawaye,Chambre(s),3.0,complet/marbre,bon état ou +,False,True,3.0,75000.0,coût des terrains élevés,hausse
+Rufisque,Chambre(s),1.0,aucun,mauvais,False,False,3.0,10000.0,abus de propriétaire,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,1.0,175000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,assez bon,False,False,7.0,150000.0,abus de propriétaire,hausse
+Rufisque,Chambre(s),1.0,complet/marbre,bon état ou +,False,False,1.0,20000.0,fortes spéculations des intermédiaires,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,True,8.0,35000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,3.0,complet/marbre,bon état ou +,False,False,2.0,220000.0,cout de construction élevé,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,False,3.0,30000.0,demande supérieure à l'offre,hausse
+Dakar,studio/appart,1.0,complet/marbre,assez bon,False,False,9.0,70000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,complet/marbre,mauvais,False,True,3.0,45000.0,forte demande des émigrés,hausse
+Dakar,studio/appart,1.0,complet/marbre,bon état ou +,False,True,7.0,300000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,True,4.0,45000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,bon état ou +,False,False,16.0,15000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,assez bon,False,True,2.0,45000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),0.0,partiel,mauvais,False,False,3.0,30000.0,autre,hausse
+Pikine,Chambre(s),1.0,aucun,mauvais,False,False,9.0,7500.0,demande supérieure à l'offre,hausse
+Pikine,studio/appart,2.0,complet/marbre,bon état ou +,False,True,1.0,135000.0,demande supérieure à l'offre,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,12500.0,abus de propriétaire,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,3.0,215000.0,autre,hausse
+Pikine,studio/appart,3.0,complet/marbre,bon état ou +,False,False,12.0,40000.0,abus de propriétaire,
+Pikine,Chambre(s),1.0,partiel,assez bon,False,False,1.0,17500.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,5.0,22500.0,demande supérieure à l'offre,hausse
+Pikine,R+1 / autre,8.0,complet/marbre,bon état ou +,False,False,1.0,275000.0,cherté de la vie,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,False,False,2.0,250000.0,cherté de la vie,hausse
+Dakar,Chambre(s),1.0,complet/marbre,mauvais,False,True,5.0,35000.0,abus de propriétaire,hausse
+Pikine,maison basse,5.0,partiel,,True,False,2.0,70000.0,cherté de la vie,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,4.0,24000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),1.0,aucun,assez bon,False,False,3.0,7500.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,3.0,20000.0,fortes spéculations des intermédiaires,hausse
+Pikine,Chambre(s),2.0,aucun,assez bon,False,False,4.0,25000.0,abus de propriétaire,hausse
+Pikine,Chambre(s),0.0,aucun,assez bon,False,False,3.0,35000.0,abus de propriétaire,hausse
+Dakar,studio/appart,2.0,complet/marbre,bon état ou +,True,True,4.0,200000.0,abus de propriétaire,hausse
+Pikine,R+1 / autre,4.0,partiel,assez bon,False,True,1.0,95000.0,cherté de la vie,hausse
+Dakar,studio/appart,3.0,complet/marbre,assez bon,True,False,3.0,200000.0,demande supérieure à l'offre,hausse
+Guédiawaye,Chambre(s),1.0,complet/marbre,assez bon,False,False,6.0,17500.0,,stable
+Dakar,Chambre(s),2.0,complet/marbre,bon état ou +,False,False,6.0,120000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,partiel,mauvais,False,False,5.0,50000.0,abus de propriétaire,hausse
+Dakar,Chambre(s),1.0,partiel,assez bon,False,False,5.0,25000.0,demande supérieure à l'offre,hausse
+Dakar,Chambre(s),1.0,aucun,assez bon,False,False,12.0,15000.0,autre,hausse
+Dakar,studio/appart,4.0,complet/marbre,assez bon,False,True,1.0,85000.0,fortes spéculations des intermédiaires,hausse
+Dakar,studio/appart,4.0,partiel,assez bon,False,True,5.0,125000.0,abus de propriétaire,hausse

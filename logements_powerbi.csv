@@ -1,0 +1,1377 @@
+﻿source,type,titre,quartier,zone,prix_cfa,pieces,surface_m2,f,tranche_ordre,tranche
+Seneweb,Appartement,Appartement meublé de 2 chambres à louer aux Almadies – Piscine & Salle de sport - Long terme,Almadies,Almadies / Ngor,1300000,3,,,5,1-2 M
+Seneweb,Appartement,Un très joli appartements à louer à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,550000,4,150,,3,300-600 000
+Seneweb,Appartement,Joli F3 à louer à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,350000,3,150,F3,3,300-600 000
+Seneweb,Appartement,Appartement F3 à louer à Ngor-almadies,Ngor,Almadies / Ngor,350000,,,F3,3,300-600 000
+Seneweb,Appartement,Nord Foire appartement de type F3 à louer,Nord Foire,Yoff / Virage / Foire,250000,3,,F3,2,150-300 000
+Seneweb,Appartement,Appartement haut standing à louer,Almadies,Almadies / Ngor,770000,3,142,,4,600 000-1 M
+Seneweb,Appartement,APPARTEMENT HAUT STANDING,Point E,Point E / Fann / Centre,1000000,3,162,,5,1-2 M
+Seneweb,Appartement,Appartement moderne à louer à Karack,Sicap karack,Sicap / Liberté / Sacré-Cœur,600000,4,150,,4,600 000-1 M
+Seneweb,Appartement,Appartement à louer Yoff Aeroport,Yoff Aeroport,Yoff / Virage / Foire,550000,7,,,3,300-600 000
+Seneweb,Appartement,"A louer : Superbe Appartement Meublé F2 Moderne – Mermoz (Immeuble Trivia, derrière China Mall)",Mermoz,Mermoz / Ouakam / Mamelles,560000,2,,,3,300-600 000
+Seneweb,Appartement,À LOUER – BEL APPARTEMENT À LIBERTÉ 4,Liberté 4,Sicap / Liberté / Sacré-Cœur,250000,,,,2,150-300 000
+Seneweb,Appartement,Un joli f4 à louer aux ALEMADIES,ALEMADIES,Almadies / Ngor,550000,4,150,F4,3,300-600 000
+Seneweb,Appartement,À LOUER – APPARTEMENT À LA CITÉ KEUR GORGUI,NGOR ALMADIE,Almadies / Ngor,500000,5,,,3,300-600 000
+Seneweb,Appartement,A Louer -Appartement Grand Standing à Ngor Almadies,Almadies,Almadies / Ngor,900000,5,,,4,600 000-1 M
+Seneweb,Appartement,Appartement F4 à louer à la cité Biagui virages,Biagui,Yoff / Virage / Foire,350000,4,,F4,3,300-600 000
+Seneweb,Appartement,Un joli appartement à louer à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,450000,4,150,,3,300-600 000
+Seneweb,Appartement,"Appartement F3, SIPRES 4 ouest foire",OUEST FOIRE,Yoff / Virage / Foire,350000,3,172,F3,3,300-600 000
+Seneweb,Appartement,"Appartement F4, OUAKAM Cité Mbackiou Faye",Ouakam,Mermoz / Ouakam / Mamelles,870000,4,172,F4,4,600 000-1 M
+Seneweb,Appartement,LOCATION F3 CITÉ ADDOHA (CITÉ ÉMERGENCE),"Dakar, CITÉ ADDOHA (CITÉ ÉMERGENCE...",Autres / non précisé,450000,3,,F3,3,300-600 000
+Seneweb,Appartement,Appartement F3 à louer à Ouest foire,Ouest foire,Yoff / Virage / Foire,250000,3,150,F3,2,150-300 000
+Seneweb,Appartement,À LOUER – POINT E Appartement de standing d’environ 270 m² – 2e étage de villa avec accès terrasse,POINT E,Point E / Fann / Centre,1500000,5,270,,5,1-2 M
+Seneweb,Appartement,Joli appartements f3 à louer à Ouest Foire,Ouest Foire,Yoff / Virage / Foire,250000,3,150,F3,2,150-300 000
+Seneweb,Appartement,Appartement F4 à louer à Ngor-almadies,Ngor-almadies,Almadies / Ngor,350000,4,150,F4,3,300-600 000
+Seneweb,Appartement,Appartement 2 chambres salon,Cité batrain,Mermoz / Ouakam / Mamelles,425000,3,150,,3,300-600 000
+Seneweb,Appartement,Appartement deux chambre salon vide,Cité batrain,Mermoz / Ouakam / Mamelles,425000,3,150,,3,300-600 000
+Seneweb,Appartement,F3 meublé Almadies – Vue mer,Almadies,Almadies / Ngor,900000,,,F3,4,600 000-1 M
+Seneweb,Appartement,F4 Standing_Route du King Fahd_Vue Mer,Almadies,Almadies / Ngor,1650000,,204,F4,5,1-2 M
+Seneweb,Appartement,F4 Meublé Vue sur Mer – Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1000000,,,F4,5,1-2 M
+Seneweb,Appartement,F4 Meublé Almadies,Almadies,Almadies / Ngor,1650000,,,F4,5,1-2 M
+Seneweb,Appartement,LOCATION F3 MODERNE CITÉ KEUR GORGUI,"Dakar, CITÉ KEUR GORGUI",Keur Gorgui,450000,3,,F3,3,300-600 000
+Seneweb,Appartement,LOCATION APPARTEMENT F3 MODERNE MERMOZ BATRAIN,"Dakar, MERMOZ BATRAIN",Mermoz / Ouakam / Mamelles,450000,3,,F3,3,300-600 000
+Seneweb,Appartement,LOCATION F4 STANDING ZONE B  PRÈS POINT E,"Dakar, ZONE B(POINT E)",Point E / Fann / Centre,900000,4,190,F4,4,600 000-1 M
+Seneweb,Appartement,Joli appartements f4 à louer à la Cité Keur Gorgui,Cité Keur Gorgui,Keur Gorgui,650000,4,110,F4,4,600 000-1 M
+Seneweb,Appartement,Appartement à louer à la Cité Keur Gorgui,Cité Keur Gorgui,Keur Gorgui,650000,4,110,,4,600 000-1 M
+Seneweb,Appartement,"LOCATION F4 MODERNE, AVENUE BLAISE DIAGNE","DAKAR, AVENUE BLAISE DIAGNE (route...",Point E / Fann / Centre,750000,4,,F4,4,600 000-1 M
+Seneweb,Appartement,"Nous proposons à Cité Keur Gorgui, dans un immeuble neuf, des appartements de haut standing de 3 chambres",Dakar Cité Keur Gorgui,Keur Gorgui,700000,4,110,,4,600 000-1 M
+Seneweb,Appartement,"Nous avons un appartement F4 de 173m2 au 6e étage disponible à la location aux Almadies dans un immeuble avec ascenseur,",Alemadies,Almadies / Ngor,1100000,4,173,F4,5,1-2 M
+Seneweb,Appartement,Appartement à louer à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,700000,4,170,,4,600 000-1 M
+Seneweb,Appartement,3 chambres salon a louer,Almadies,Almadies / Ngor,900000,3,,,4,600 000-1 M
+Seneweb,Appartement,Bel Appartement F4 haut standing au point E,Point E,Point E / Fann / Centre,1200000,3,162,F4,5,1-2 M
+Seneweb,Appartement,Magnifique F4 Neuf – vue mer – Almadies,Almadies,Almadies / Ngor,1100000,,155,F4,5,1-2 M
+Seneweb,Appartement,LOCATION F4 CITÉ KEUR GORGUI,"Dakar, CITÉ KEUR GORGUI",Keur Gorgui,450000,4,,F4,3,300-600 000
+Seneweb,Appartement,Joli Appartement F4 à louer à Mermoz,"Dakar, Mermoz",Mermoz / Ouakam / Mamelles,1000000,4,198,F4,5,1-2 M
+Seneweb,Appartement,Appartement à louer à Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,600000,4,105,,4,600 000-1 M
+Seneweb,Appartement,Appartement à louer à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,650000,3,,,4,600 000-1 M
+Seneweb,Appartement,Appartement F4 haut standing,Almadies,Almadies / Ngor,1100000,3,142,F4,5,1-2 M
+Seneweb,Appartement,Appartement F4 haut standing au point E,Point E,Point E / Fann / Centre,1200000,3,162,F4,5,1-2 M
+Seneweb,Appartement,Appartement 2 pieces à ouakam,ouakam,Mermoz / Ouakam / Mamelles,300000,2,,,3,300-600 000
+Seneweb,Appartement,Appartement 2 chambres salon RDC,LIBERTE 6,Sicap / Liberté / Sacré-Cœur,400000,2,,,3,300-600 000
+Seneweb,Appartement,F3 meublé à louer à Fann Hock,Dakar / Fann Hock,Point E / Fann / Centre,700000,7,,F3,4,600 000-1 M
+Seneweb,Appartement,Magnifique F4 – Point E / NEUF,Point E,Point E / Fann / Centre,1300000,,227,F4,5,1-2 M
+Seneweb,Appartement,F3 Meublé – Corniche Almadies,Almadies,Almadies / Ngor,1000000,,85,F3,5,1-2 M
+Seneweb,Appartement,Apparemment F4 à louer point E,Dakar point E,Point E / Fann / Centre,1000000,4,146,F4,5,1-2 M
+Seneweb,Appartement,LOCATION APPARTEMENT F3 MODERNE À MERMOZ,"Dakar, MERMOZ",Mermoz / Ouakam / Mamelles,750000,3,,F3,4,600 000-1 M
+Seneweb,Appartement,LOCATION F3 CITE KEUR GORGUI (DAKAR),"Dakar, CITÉ KEUR GORGUI",Keur Gorgui,450000,3,120,F3,3,300-600 000
+Seneweb,Appartement,A louer un appart F5 Yoff virage,DAKAR,Yoff / Virage / Foire,1400000,5,250,F5,5,1-2 M
+Seneweb,Appartement,A louer Appart F3 Amitié,DAKAR,Sicap / Liberté / Sacré-Cœur,350000,,90,F3,3,300-600 000
+Seneweb,Appartement,Apparemment 3 pièces à louer,Dakar ngor almadies,Almadies / Ngor,325000,2,,,3,300-600 000
+Seneweb,Appartement,A Louer Appart F4 Mbao,DAKAR,Banlieue,145000,4,130,F4,1,< 150 000
+Seneweb,Appartement,LOCATION F3 NEUF CITÉ KEUR GORGUI,"Dakar, CITÉ KEUR GORGUI",Keur Gorgui,450000,,120,F3,3,300-600 000
+Seneweb,Appartement,Appartement 2 pieces 400MIL ET 450MIL,SICAP LIBERTE 4,Sicap / Liberté / Sacré-Cœur,450000,2,,,3,300-600 000
+Seneweb,Appartement,"Appartement  2 chambres salon à louer, Lindeng RUFISQUE",LINDENG RUFISQUE,Banlieue,120000,3,,,1,< 150 000
+Seneweb,Appartement,Des jolis appartements à louer à Liberté 5,Sicap Liberté 5,Sicap / Liberté / Sacré-Cœur,300000,3,150,,3,300-600 000
+Seneweb,Appartement,F4 à louer à Mermoz Batrain,Mermoz Batrain,Mermoz / Ouakam / Mamelles,400000,4,150,F4,3,300-600 000
+Seneweb,Appartement,Un joli deux chambres salon à Sacré coeur 3,Sacré coeur 3,Sicap / Liberté / Sacré-Cœur,325000,3,150,,3,300-600 000
+Seneweb,Appartement,Appartement F4 à louer à Ngor-almadies,Ngor,Almadies / Ngor,300000,4,,F4,3,300-600 000
+Seneweb,Appartement,Joli appartements à louer Zone de recasement ALEMADIES,Recasement ALEMADIES,Almadies / Ngor,400000,3,150,,3,300-600 000
+Seneweb,Appartement,APPARTEMENT 3 CHAMBRES,MACKIOU FAYE LES MAMELLES,Mermoz / Ouakam / Mamelles,500000,3,1,,3,300-600 000
+Seneweb,Appartement,Appartement à louer,Grand-Dakar,Point E / Fann / Centre,250000,3,140,,2,150-300 000
+Seneweb,Appartement,LOCATION F5 STANDING CENTRE VILLE,"Dakar , Centre Ville",Point E / Fann / Centre,1300000,5,,F5,5,1-2 M
+Seneweb,Appartement,Joli appartements f4 à louer à la Cité Keur Gorgui,Cité Keur Gorgui,Keur Gorgui,700000,4,110,F4,4,600 000-1 M
+Seneweb,Appartement,Appartement à louer à la Cité Keur Gorgui,Cité Keur Gorgui,Keur Gorgui,700000,5,110,,4,600 000-1 M
+Seneweb,Appartement,Appartement de 3 et 2 pieces-USAGE BUREAU UNIQUEMENT,sacre coeur 1,Sicap / Liberté / Sacré-Cœur,1150000,3,,,5,1-2 M
+Seneweb,Appartement,Appartement F4 (3 chb + salon),Dakar / Virage yoff,Yoff / Virage / Foire,450000,4,,F4,3,300-600 000
+Seneweb,Appartement,Appartement meublé 2 chambres à louer – Cité APIX,"Cité APIX, Tivaouane Peulh",Banlieue,450000,4,,,3,300-600 000
+Seneweb,Appartement,Appartement 2 ch - Corniche Almadies / Vue Mer,Almadies,Almadies / Ngor,750000,,,,4,600 000-1 M
+Seneweb,Appartement,Bel appartement F4 à louer onomo hangar pèlerin,Dakar onom hangar pèlerin,Yoff / Virage / Foire,550000,4,,F4,3,300-600 000
+Seneweb,Appartement,*F3 moderne neuf niveau 3em Sicap liberté 1 en face Dakar sacré coeur foot ⚽️ avec trois toilette niveau troisième,Sicap Liberté 1,Sicap / Liberté / Sacré-Cœur,395000,3,105,F3,3,300-600 000
+Seneweb,Appartement,*APPARTEMENT F4 A LOUER - NGOR*  *Date* : 28/08/2026   *Lieu* : Derrière Le Stade De Ngor,Ngor Alemadies,Almadies / Ngor,500000,4,105,F4,3,300-600 000
+Seneweb,Appartement,APPARTEMENT 03 CHAMBRES SALON-04 TOILETTES,Almadies,Almadies / Ngor,450000,4,,,3,300-600 000
+Seneweb,Appartement,Apparemment F4 à louer,Point E Avenue Avenue Seydou Nouro...,Point E / Fann / Centre,1000000,6,151,F4,5,1-2 M
+Seneweb,Appartement,Appartement à louer à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,700000,4,150,,4,600 000-1 M
+Seneweb,Appartement,A LOUER F5 ALMADIES 2,Dakar,Almadies / Ngor,175000,5,147,F5,2,150-300 000
+Seneweb,Appartement,A LOUER Appt 2ch/salon à 2mn à pied de EAB/Collège bilingue de Ngor,"Dakar, Ngor-Almadies",Almadies / Ngor,350000,3,65,,3,300-600 000
+Seneweb,Appartement,Appartement neuf à louer à Liberté 4,Sicap Liberté 4,Sicap / Liberté / Sacré-Cœur,450000,3,105,,3,300-600 000
+Seneweb,Appartement,Appartement à louer à Liberté 4,Sicap Liberté 4,Sicap / Liberté / Sacré-Cœur,400000,3,105,,3,300-600 000
+Seneweb,Appartement,A LOUER VERS KEUR MASSAR,Dakar,Banlieue,125000,3,184,,1,< 150 000
+Seneweb,Appartement,A LOUER APPARTEMENTS SACRE COEUR III,Dakar,Sicap / Liberté / Sacré-Cœur,400000,3,148,,3,300-600 000
+Seneweb,Appartement,LOCAUX DE BUREAU 4 ET F8 A LOUER A DIAMNIADIO,Diamniadio,Banlieue,236000,1,148,,2,150-300 000
+Seneweb,Appartement,Appartement 3 chambres à louer,Cité Ataya,Autres / non précisé,1500000,,,,5,1-2 M
+Seneweb,Appartement,LOCATION F4 STANDING CENTRE VILLE,"Dakar, Plateau (Centre Ville)",Point E / Fann / Centre,1300000,4,245,F4,5,1-2 M
+Seneweb,Appartement,Appartement à louer à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,650000,4,105,,4,600 000-1 M
+Seneweb,Appartement,LOCATION F4 MODERNE POINT E,"Dakar, POINT E",Point E / Fann / Centre,700000,4,,F4,4,600 000-1 M
+Seneweb,Appartement,Appart F3 À louer/ Amitié,"Dakar, Amitié 3",Sicap / Liberté / Sacré-Cœur,350000,3,90,F3,3,300-600 000
+Seneweb,Appartement,Appartement à louer à Liberté 4,Sicap Liberté 4,Sicap / Liberté / Sacré-Cœur,450000,3,105,,3,300-600 000
+Seneweb,Appartement,LOCATION F3  CITE ADDOHA (CITÉ ÉMERGENCE),Dakar CITÉ ADDOHA,Autres / non précisé,450000,3,,F3,3,300-600 000
+Seneweb,Appartement,LOCATION F4 NEUF CITÉ KEUR GORGUI,"Dakar, CITÉ KEUR GORGUI",Keur Gorgui,550000,4,,F4,3,300-600 000
+Seneweb,Appartement,Appartement F4 haut standing aux almadies,Dakar-almadies,Almadies / Ngor,1100000,3,140,F4,5,1-2 M
+Seneweb,Appartement,Appartement 3 chambres salon POINT-E,POINT E,Point E / Fann / Centre,500000,3,,,3,300-600 000
+Seneweb,Appartement,Appartement à louer,Diamalaye,Yoff / Virage / Foire,250000,2,,,2,150-300 000
+Seneweb,Appartement,Appartement,NGOR,Almadies / Ngor,350000,3,4,,3,300-600 000
+Seneweb,Appartement,Appartement meublé haut standing à louer au Almadies,"Dakar,Almadies",Almadies / Ngor,1000000,,,,5,1-2 M
+Seneweb,Appartement,LOCATION F4 MODERNE ALMADIE RECASEMENT,"Dakar, ALMADIES",Almadies / Ngor,600000,4,,F4,4,600 000-1 M
+Seneweb,Appartement,Appartement F5 à sacré coeur 3,"Dakar, sacré coeur",Sicap / Liberté / Sacré-Cœur,1100000,5,280,F5,5,1-2 M
+Seneweb,Appartement,À louer Appart F4 ouakam monument,"Dakar, ouakam",Mermoz / Ouakam / Mamelles,330000,4,150,F4,3,300-600 000
+Seneweb,Appartement,À louer 2 Apparts /Mermoz,"Dakar, mermoz",Mermoz / Ouakam / Mamelles,689000,4,180,,4,600 000-1 M
+Seneweb,Appartement,Appartement F5 à louer en ville(Ave Djily Mbaye) vue sur port autonome,Dakar port autonome,Point E / Fann / Centre,1300000,4,,F5,5,1-2 M
+Seneweb,Appartement,LOCATION F4 NEUF MERMOZ  SOTRAC,"DAKAR, MERMOZ",Mermoz / Ouakam / Mamelles,689000,4,,F4,4,600 000-1 M
+Seneweb,Appartement,Appartement à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,1200000,,,,5,1-2 M
+Seneweb,Appartement,KEUR MASSAR APPARTEMENT F3 A LOUER 125 000 RDC,KEUR MASSAR,Banlieue,125000,3,90,F3,1,< 150 000
+Seneweb,Appartement,Appart meublé Almadies,Almadies,Almadies / Ngor,900000,4,150,,4,600 000-1 M
+Seneweb,Appartement,Superbe penthouse Almadies,Almadies,Almadies / Ngor,850000,6,300,,4,600 000-1 M
+Seneweb,Appartement,UN JOLI APPARTEMENT À LOUER,Maristes,Point E / Fann / Centre,350000,4,150,,3,300-600 000
+Seneweb,Appartement,APPARTEMENT 2 PIECES A LOUER,SICAP LIBERTE 4,Sicap / Liberté / Sacré-Cœur,400000,2,,,3,300-600 000
+Seneweb,Appartement,appartement 4 chambres salon Cité DJARAF KOUNOUNE,KOUNOUNE,Banlieue,150000,5,,,2,150-300 000
+Seneweb,Studio,Un studio à louer à Liberté 4,LIBERTÉ 4,Sicap / Liberté / Sacré-Cœur,150000,2,150,,2,150-300 000
+Seneweb,Studio,STUDIO AMÉRICAIN CORNICHE MAMEL,"DAKAR, MAMEL",Autres / non précisé,300000,2,,,3,300-600 000
+Seneweb,Studio,À louer chambre avec salle de bain + salon avec balcon + toilette publique + cuisine disponible à keur Massar,keur massar zone de racasement,Banlieue,115000,,,,1,< 150 000
+Seneweb,Studio,A LOUER STUDIO  avec chambre avec salle de bain + salon avec balcon + toilette publique + cuisine disponible,keur massar zone de racasement,Banlieue,115000,,,,1,< 150 000
+Seneweb,Studio,Joli studio à louer à Ouest Foire,Ouest Foire,Yoff / Virage / Foire,200000,2,150,,2,150-300 000
+Seneweb,Studio,De joli studio à louer à Ouest Foire,Ouest Foire,Yoff / Virage / Foire,200000,2,150,,2,150-300 000
+Seneweb,Studio,LOCATION STUDIO STANDING POINT E,"Dakar, POINT E",Point E / Fann / Centre,550000,1,,,3,300-600 000
+Seneweb,Studio,LOCATION STUDIO MERMOZ COMICO,"Dakar, Mermoz",Mermoz / Ouakam / Mamelles,250000,1,,,2,150-300 000
+Seneweb,Studio,Studio à louer DIAMNIADIO,DIAMNIADIO,Banlieue,110000,2,,,1,< 150 000
+Seneweb,Studio,De joli studio à louer à Liberté 5,Sicap Liberté 5,Sicap / Liberté / Sacré-Cœur,250000,2,150,,2,150-300 000
+Seneweb,Studio,"Studio haut standing,POINT-E",POINT E,Point E / Fann / Centre,750000,1,,,4,600 000-1 M
+Seneweb,Studio,"Studio meublé moderne et confortable situé à Cité Apix, Tivaouane Peulh. Il comprend un espace nuit avec lit, cuisine éq","Cité APIX, Tivaouane Peulh",Banlieue,250000,2,,,2,150-300 000
+Seneweb,Studio,STUDIO À LOUER DIEUPPEUL,DIEUPPEUL,Autres / non précisé,300000,,,,3,300-600 000
+Seneweb,Studio,LOCATION STUDIO AMÉRICAIN MODERNE POINT E,"Dakar, POINT E",Point E / Fann / Centre,550000,2,,,3,300-600 000
+Expat-Dakar,Appartement,Appartements F4 à louer à louer aux Mamelles - DK,Mamelles,Mermoz / Ouakam / Mamelles,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPT F4 de Haut Standing a louer,Ngor,Almadies / Ngor,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Joli F4 Mermoz Batrain,Mermoz,Mermoz / Ouakam / Mamelles,450000,,,F4,3,300-600 000
+Expat-Dakar,Studio,Studio à ouest Foire (immeuble pharmacie mota),Ouest foire,Yoff / Virage / Foire,85000,,,,1,< 150 000
+Expat-Dakar,Appartement,Appartement lumineux avec climatisation et grandes fenêtres,Almadies,Almadies / Ngor,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,ELEGANT  APPARTEMENT F4 À MERMOZ | RÉSIDENCE AVEC PISCINE,Mermoz,Mermoz / Ouakam / Mamelles,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,F3 vue sur mer waterfront corniche,Mermoz,Mermoz / Ouakam / Mamelles,2400000,,,F3,6,> 2 M
+Expat-Dakar,Appartement,À louer : F3 à Ouakam – Appartement lumineux et bien situé,Ouakam,Mermoz / Ouakam / Mamelles,250000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,Appartement  à louer de type f4 à ouakam,Ouakam,Mermoz / Ouakam / Mamelles,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à louer,Ngor,Almadies / Ngor,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Studio,STUDIO A LOUER A OUEST FOIRE,Ouest foire,Yoff / Virage / Foire,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPT F5 A LOUER AUX MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,1200000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,DUPLEX spacieux à louer,Almadies,Almadies / Ngor,1400000,,,,5,1-2 M
+Expat-Dakar,Appartement,À LOUER –APPARTEMENT F2 NEUF À LIBERTÉ 1,Liberte 1,Sicap / Liberté / Sacré-Cœur,450000,,,,3,300-600 000
+Expat-Dakar,Studio,STUDIO A LOUER,Ngor,Almadies / Ngor,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENT AUX MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENT F3  NEUF à la Zone B (en face Point E),Point-e,Point E / Fann / Centre,500000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 + dépendance neuf à louer à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1100000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENT AUX MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,550000,,,,3,300-600 000
+Expat-Dakar,Studio,STUDIO A LOUER MERMOZ,Mermoz,Mermoz / Ouakam / Mamelles,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 à louer – Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1150000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENTS AUX ALMADIES,Almadies,Almadies / Ngor,375000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement f4  sur la corniche des mamelles face au phare,Mamelles,Mermoz / Ouakam / Mamelles,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à louer à Sacré-Cœur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à louer – Situé sur la VDN,VDN,Autres / non précisé,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENTS AUX MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENTS AUX MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT À LOUER MERMOZ,Mermoz,Mermoz / Ouakam / Mamelles,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F5 AUX ALMADIES,Almadies,Almadies / Ngor,750000,,,F5,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F5 AUX MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,615000,,,F5,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement 2 chambres à louer au cœur de fan  résidence,Fann,Point E / Fann / Centre,1300000,,,,5,1-2 M
+Expat-Dakar,Studio,STUDIOS AUX ALMADIES,Almadies,Almadies / Ngor,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENT AUX ALMADIES,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT AUX ALMADIES,Almadies,Almadies / Ngor,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT CITÉ BIAGUI,Cité biagui,Yoff / Virage / Foire,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENTS AUX ALMADIES BOA,Almadies,Almadies / Ngor,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT NGOR ALMADIES,Almadies,Almadies / Ngor,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à Dakar plateau,Plateau,Point E / Fann / Centre,1600000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 au Maristes,Hann maristes,Point E / Fann / Centre,320000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer à liberté 1,Liberte 1,Sicap / Liberté / Sacré-Cœur,95000,,,,1,< 150 000
+Expat-Dakar,Studio,à louer et studio lumineux avec climatisation et éclairage,Mamelles,Mermoz / Ouakam / Mamelles,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT A LOUER A OUAKAM CORNICHE,Ouakam,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,appartement à louer fann mermoz,Fann,Point E / Fann / Centre,2300000,,,,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENT A LOUER AUX POINT E,Point-e,Point E / Fann / Centre,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F5 en ville avenue djily mbaye vue sur mer,Plateau,Point E / Fann / Centre,1300000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,F5 DE 260M² A LOUER,Plateau,Point E / Fann / Centre,1500000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer à liberté 6 extension,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,380000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT À LOUER  F3 Grand Standing | Cité APIX,Keur Massar,Banlieue,250000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,Plateau corniche cap manuel appartement à louer,Plateau,Point E / Fann / Centre,2200000,,,,6,> 2 M
+Expat-Dakar,Appartement,GRAND APPARTEMENT À LOUER SICAP FOIRE,Sicap foire,Yoff / Virage / Foire,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Grand standing F5 à la cité Africa,Ouakam,Mermoz / Ouakam / Mamelles,1300000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à Ngor Almadies,Ngor,Almadies / Ngor,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 jamais habité à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1450000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement  F3 aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 à la cité ISRA 2,Hann marinas,Point E / Fann / Centre,475000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement F3 à louer à Fann hock,Fann Hock,Point E / Fann / Centre,750000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Duplex À Louer au Point E,Point-e,Point E / Fann / Centre,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à louer au Plateau,Dakar,Point E / Fann / Centre,1066666,,,F4,5,1-2 M
+Expat-Dakar,Appartement,F4 Moderne et lumineux sur Sacré cœur 3 VDN,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,1050000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,De beaux appartements F3 et F4 à louer à Fann Residence,Fann,Point E / Fann / Centre,1600000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartement 3 Chambres à Louer à Sicap Foire Dakar,Sicap foire,Yoff / Virage / Foire,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Apparemment à Louer à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Grand appartement à louer à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Bel Appartement F4 cité keur gorgui,Cité keur gorgui,Keur Gorgui,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 mermoz,Mermoz,Mermoz / Ouakam / Mamelles,600000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Lumineux Appartement F4 sacré cœur 1,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Almadies 2 appartement Rdc f4,Almadies 2,Almadies / Ngor,200000,,,F4,2,150-300 000
+Expat-Dakar,Studio,STUDIO AMERICAN FASS NON LOIN DE ISM,Fass,Point E / Fann / Centre,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer Mamelles Cité Mbackirou Faye,Mamelles,Mermoz / Ouakam / Mamelles,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer de 03 chambres Cité Mbackirou Faye,Mamelles,Mermoz / Ouakam / Mamelles,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,F4 Haut standing de 245 M² à louer au point e,Point-e,Point E / Fann / Centre,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement RDC à louer à la cité keur Gorgui,Cité keur gorgui,Keur Gorgui,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,F6 à louer sur la corniche ouakam 385 m² neuf,Ouakam,Mermoz / Ouakam / Mamelles,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement de standing à louer à Fann RSDC,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement de standing avec vue mer à louer,Ngor,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Cosy Appartement F4 Haut Standing moderne,Almadies,Almadies / Ngor,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Studio,Studio très spacieux à louer,Almadies,Almadies / Ngor,210000,,,,2,150-300 000
+Expat-Dakar,Studio,"Studio à louer à la cite magistrat , mixta",cité magistrat,Autres / non précisé,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,"Appatement haut standing à louer cite magistrat , Mixta",cité magistrat,Autres / non précisé,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement a louer a Fann Residence,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,A louer 3 ch Sal mariste,Hann maristes,Point E / Fann / Centre,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement meublé à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Apparemment à louer,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement a louer en ville ( Av Djily Mbaye) vue sur mer,Plateau,Point E / Fann / Centre,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,appartement à louer Ouakam cité assemblée,Ouakam,Mermoz / Ouakam / Mamelles,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,GRAND APPARTEMENT SPACIEUX A COMICO AEROPORT YOFF,Yoff,Yoff / Virage / Foire,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,F3 de standing à louer à Apix,Tivaouane peulh,Banlieue,175000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,F3 de 200m2 à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer en centre-ville,Plateau,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 de Standing à louer cité Mbackiou Faye,Ouakam,Mermoz / Ouakam / Mamelles,775000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement de deux chambres salon aux Almadies,Almadies,Almadies / Ngor,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Magnifique duplex a louer a Mermoz batrain,Mermoz,Mermoz / Ouakam / Mamelles,350000,,,,3,300-600 000
+Expat-Dakar,Studio,Très beau studio à louer à sacré cœur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENT F4 NEUF DE HAUT STANDING À MBACKIYOUFAYE,Mamelles,Mermoz / Ouakam / Mamelles,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F5 GRAND STANDING AVEC PISCINE À NGOR ALMADIES,Almadies,Almadies / Ngor,1100000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Ref_2929_PL Appartement F4 à louer au point E,Point-e,Point E / Fann / Centre,945000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement aux parcelles unite 07,Parcelles Assainies,Banlieue,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Ref_2929_PL – Appartement à louer au Point E,Point-e,Point E / Fann / Centre,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2929_PL Appartement F2 à louer – Point E,Point-e,Point E / Fann / Centre,610000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2929_PL Appartement F4 au Point E,Point-e,Point E / Fann / Centre,885000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F3 À LOUER SUR LA CORNICHE DES MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,F3,3,300-600 000
+Expat-Dakar,Studio,Studio à louer aux Maristes,Hann maristes,Point E / Fann / Centre,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement meublé à louer aux Maristes,Hann maristes,Point E / Fann / Centre,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,F4 de standing à louer sur la vdn,VDN,Autres / non précisé,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,3 CHAMBRES SPACIEUSES A LOUER A NGOR-ALMADIES (Recasement),Almadies,Almadies / Ngor,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,2 CHAMBRES SPACIEUSES A LOUR A NGOR-ALMADIES,Almadies,Almadies / Ngor,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2995_AH F4 à louer a point E,Point-e,Point E / Fann / Centre,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement de type F5 à louer au almadie,Almadies,Almadies / Ngor,600000,,,F5,4,600 000-1 M
+Expat-Dakar,Appartement,Magnifique appartement de type F3 à louer à Sipres,VDN,Autres / non précisé,550000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement de type F4 à louer à Liberté 6,Liberte 6,Sicap / Liberté / Sacré-Cœur,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,F4 à louer à sacré coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,"Appartement F4, pieds dans l'eau à louer",Bel air,Point E / Fann / Centre,600000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Superbe appartement de type F4 à louer à Mermoz Sotrac,Mermoz,Mermoz / Ouakam / Mamelles,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,F5 de 352 m² à louer au point e avec les meubles,Point-e,Point E / Fann / Centre,2500000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Ref_2994_GL | APPARTEMENT F4 À LOUER – POINT E,Point-e,Point E / Fann / Centre,1600000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Ref_2993_AH Appartement F4 à louer au point E,Point-e,Point E / Fann / Centre,1600000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Ref_2992_GL F3 à louer à  Mermoz au 1er étage,Mermoz,Mermoz / Ouakam / Mamelles,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement F3 à louer à zac mbao,Mbao,Banlieue,220000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,Appartement Neuf à Louer Mamelle Rennaissance,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT F3 à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,450000,,,F3,3,300-600 000
+Expat-Dakar,Studio,Studio à louer à ngor,Ngor,Almadies / Ngor,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT F3 A LOUER A HLM GRAND MEDINE,HLM Grand Médine,Autres / non précisé,275000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,DUPLEX A LOUER AUX MARISTES,Hann maristes,Point E / Fann / Centre,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT A LOUÉ F4 AMITIES,Amitié,Sicap / Liberté / Sacré-Cœur,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Trois chambres à louer par mois,Virage,Yoff / Virage / Foire,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Deux chambres à louer par mois,Grand-Dakar,Point E / Fann / Centre,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement neuf F4 à louer à Amitié,Amitié,Sicap / Liberté / Sacré-Cœur,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,F3 à louer à la cité de l'émergence ville,Plateau,Point E / Fann / Centre,500000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,F4 à louer Hann Marinas,Hann marinas,Point E / Fann / Centre,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement lumineux F4 à louer almadies,Almadies,Almadies / Ngor,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à louer à ngor almadies,Ngor,Almadies / Ngor,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,F4 grand standing à louer à Fann Résidence,Fann,Point E / Fann / Centre,2500000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,F4 grand standing à louer à sacré cœur 1,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,F4 à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,F3 climatisé à louer aux Mamelles au RDC,Mamelles,Mermoz / Ouakam / Mamelles,300000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,F3 de standing à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,650000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F3 à louer Almadies zone de recasement,Almadies,Almadies / Ngor,362600,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement A louer,Nord foire,Yoff / Virage / Foire,230000,,,,2,150-300 000
+Expat-Dakar,Appartement,F4 à louer Almadies Recasement 6ème étage,Almadies,Almadies / Ngor,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,à louer appartement 1er étage,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT A LOUER  A BAOBAB,Sicap baobab,Sicap / Liberté / Sacré-Cœur,375000,,,,3,300-600 000
+Expat-Dakar,Appartement,F2 – IMMEUBLE AVEC PISCINE | POINT E,Point-e,Point E / Fann / Centre,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Cap Manuel – Appartement 3 chambres de 300 m²,Plateau,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,✅2 Chambres + 3 Toilettes+ Salon+ Cuisine + Terrasse,Patte d‘oie,Banlieue,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Superbe appartement de type F3 à louer à Sacré Coeur 3,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,500000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT A LOUER AU POINT E,Point-e,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 2 chambres à louer aux mamelles,Mamelles,Mermoz / Ouakam / Mamelles,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,F5 Haut standing a louer a Patte-D'Oie,Patte d‘oie,Banlieue,800000,,,F5,4,600 000-1 M
+Expat-Dakar,Appartement,Bel appartement moderne aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement 2 Chambres salon à louer à Grand Mbao,Mbao,Banlieue,130000,,,,1,< 150 000
+Expat-Dakar,Appartement,Appartement à louer à l'immeuble SouRok2,Point-e,Point E / Fann / Centre,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,"Appartement F4 Sourok 5, Point E",Point-e,Point E / Fann / Centre,850000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,NGOR – APPARTEMENT F2 À LOUER,Ngor,Almadies / Ngor,155400,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement à la Sicap Foire,Sicap foire,Yoff / Virage / Foire,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement spacieux à Nord Foire,Nord foire,Yoff / Virage / Foire,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement moderne à Liberté 6 Extension,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,375000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement moderne à Ngor,Ngor,Almadies / Ngor,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à Nord Foire (derrière BOA)),Nord foire,Yoff / Virage / Foire,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement spacieux à Ouest Foire,Ouest foire,Yoff / Virage / Foire,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement spacieux à Golf (nations unies),Golf,Banlieue,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement à Liberté 3,Liberte 3,Sicap / Liberté / Sacré-Cœur,275000,,,,2,150-300 000
+Expat-Dakar,Studio,Studio moderne à Liberté 6,Liberte 6,Sicap / Liberté / Sacré-Cœur,225000,,,,2,150-300 000
+Expat-Dakar,Studio,Studio à louer au mariste pour expatriés,Hann maristes,Point E / Fann / Centre,175000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F5 à Ngor,Ngor,Almadies / Ngor,575000,,,F5,3,300-600 000
+Expat-Dakar,Studio,Studio moderne aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,230000,,,,2,150-300 000
+Expat-Dakar,Appartement,À LOUER – F4 d’exception à Cité Africa – Vue sur mer,Ouakam,Mermoz / Ouakam / Mamelles,1600000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à louer – Proche du lycée Jean Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1100000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,À LOUER -Appartement F4 de Standing au Point E,Point-e,Point E / Fann / Centre,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer aux almadies,Almadies,Almadies / Ngor,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement f5 à louer ngor,Ngor,Almadies / Ngor,1200000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,À Louer – Appartement F3,Cité Damel,Autres / non précisé,250000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,Bel appartement aux Almadies (zone de Recasement),Almadies,Almadies / Ngor,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,À LOUER – Superbe appartement avec terrasse sur la VDN,VDN,Autres / non précisé,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement de type F4 à louer,Ngor,Almadies / Ngor,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement de type F3 à louer,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement de type F3 à louer à Ouakam,Ouakam,Mermoz / Ouakam / Mamelles,250000,,,F3,2,150-300 000
+Expat-Dakar,Studio,Magnifique Mini studio à louer à Fass,Dakar,Autres / non précisé,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement de type F3 à louer à Point E,Point-e,Point E / Fann / Centre,600000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement de type F4 à louer,Almadies,Almadies / Ngor,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement de type F4 à louer,Sud foire,Yoff / Virage / Foire,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Studio,Studio  à louer à Fass,Point-e,Point E / Fann / Centre,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,F5 sur 265 m² avec vue panoramique sur mer,Virage,Yoff / Virage / Foire,1500000,,,F5,5,1-2 M
+Expat-Dakar,Studio,Studio a louer aux mamelles,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Studio,Studio a louer aux mamelles,Mamelles,Mermoz / Ouakam / Mamelles,350000,,,,3,300-600 000
+Expat-Dakar,Studio,Studio à louer à Scat Urbam,scat urbam,Autres / non précisé,180000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement aux camberene,Cambérène,Banlieue,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement vue sur mer avec grande terrasse,Ngor,Almadies / Ngor,770000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement a sacre coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement 4 ch salon déjà meublé Yoff Diamalaye,Dakar,Yoff / Virage / Foire,350000,,,,3,300-600 000
+Expat-Dakar,Studio,À louer un studio grand standing dernière étage,Mermoz,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,À LOUER — SPACIEUX F4 AUX MARISTES FORT,Hann maristes,Point E / Fann / Centre,390000,,,F4,3,300-600 000
+Expat-Dakar,Studio,Studio à louer à Fann hock,Fann Hock,Point E / Fann / Centre,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement avec vue mer à louer à Fann résidence,Fann,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F3 à louer au virage,Virage,Yoff / Virage / Foire,425000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer à Kalia Captage,Zone de captage,Autres / non précisé,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 à louer au virage,Virage,Yoff / Virage / Foire,475000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement Vue Sur Mer à Louer à Fann Résidence,Fann,Point E / Fann / Centre,1900000,,,,5,1-2 M
+Expat-Dakar,Appartement,2 CHAMBRES SALON OUAKAM,Ouakam,Mermoz / Ouakam / Mamelles,250000,,,,2,150-300 000
+Expat-Dakar,Studio,STUDIO NEUF FASS VERS ISM,Fass,Point E / Fann / Centre,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,à louer grand appartement de 300 mètres carrés mamelles,Mamelles,Mermoz / Ouakam / Mamelles,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à louer corniche mamelles,Mamelles,Mermoz / Ouakam / Mamelles,1800000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer à Ngor Almadies,Almadies,Almadies / Ngor,575000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartements  à louer à Hann Maristes,Hann maristes,Point E / Fann / Centre,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,F4 À POINT E,Point-e,Point E / Fann / Centre,950000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Bel appartement à louer fann residence,Fann,Point E / Fann / Centre,2750000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer à sicap foire,Sicap foire,Yoff / Virage / Foire,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Aloue un grand apartuman de 3chambrsalon,Cité keur gorgui,Keur Gorgui,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,appartement neuf endroit très calme en face école bilingue,Almadies,Almadies / Ngor,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,aloue appartement nef. jamais habite,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,A LOUER  Ngor Almadies Appartement F4,Ngor,Almadies / Ngor,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer mermoz batrain,Mermoz,Mermoz / Ouakam / Mamelles,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F3 grand standing à louer aux Almadies,Almadies,Almadies / Ngor,362600,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement 3 chambres salon familiale Ouakam Extension,Ouakam,Mermoz / Ouakam / Mamelles,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement de type F4 à louer aux almadies,Almadies,Almadies / Ngor,730000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,F3 DE STANDING  A LOUER AU PLATEAU,Plateau,Point E / Fann / Centre,1200000,,,F3,5,1-2 M
+Expat-Dakar,Studio,STUDIO A OUAKAM VESR LE MONUMENT,Ouakam,Mermoz / Ouakam / Mamelles,175000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartements F4 à louer sur la corniche des Almadies,Almadies,Almadies / Ngor,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,"Appartement F3 à louer au Point E, disponible début octobre",Point-e,Point E / Fann / Centre,450000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 + dépendance domestique à louer au point E,Point-e,Point E / Fann / Centre,1700000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,REF_2991_GL – APPARTEMENT À LOUER AUX MARISTES,Hann maristes,Point E / Fann / Centre,300000,,,,3,300-600 000
+Expat-Dakar,Studio,Studio à louer à keur massar,Keur Massar,Banlieue,100000,,,,1,< 150 000
+Expat-Dakar,Studio,Mini studio indépendant à louer,Liberte 6,Sicap / Liberté / Sacré-Cœur,160000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement a Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1050000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement au Haut Plateau,Plateau,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Location appartements 4 pièces - Point E,Point-e,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,UN APPARTEMENT DE GRAND STANHING A LOUER AUX ALMADIES,Almadies,Almadies / Ngor,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer aux Maristes,Hann maristes,Point E / Fann / Centre,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer à liberté côté BRT,Liberte 6,Sicap / Liberté / Sacré-Cœur,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Location appartement Ngor Virage,Virage,Yoff / Virage / Foire,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement centre-ville spacieux avec balcon et vue,Plateau,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENT F5 à louer à nord foire,Nord foire,Yoff / Virage / Foire,500000,,,F5,3,300-600 000
+Expat-Dakar,Studio,STUDIO A LOUER A HLM GRAND MEDINE,HLM Grand Médine,Autres / non précisé,225000,,,,2,150-300 000
+Expat-Dakar,Appartement,Apparemment F4 à louer cité Batrain,Mermoz,Mermoz / Ouakam / Mamelles,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement 4 chambres salon à louer,Ngor,Almadies / Ngor,1600000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 5 chambres salon à louer almadies,Almadies,Almadies / Ngor,1900000,,,,5,1-2 M
+Expat-Dakar,Appartement,F3 A LOUER,VDN,Autres / non précisé,250000,,,F3,2,150-300 000
+Expat-Dakar,Studio,Studio à louer à Mariste,Hann maristes,Point E / Fann / Centre,225000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement de type F3 à louer à Mermoz Batrain,Mermoz,Mermoz / Ouakam / Mamelles,275000,,,F3,2,150-300 000
+Expat-Dakar,Studio,Studio à louer à Ouakam,Ouakam,Mermoz / Ouakam / Mamelles,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement 2 chambres salon,Parcelles Assainies,Banlieue,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement f3 à louer zone de Captage,Zone de captage,Autres / non précisé,240000,,,F3,2,150-300 000
+Expat-Dakar,Studio,STUDIO ZONE DE CAPTAGE,Zone de captage,Autres / non précisé,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement Tyepe F4 à louer,Ouest foire,Yoff / Virage / Foire,430000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,F4 spacieux à louer à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement de 3 chambres salon à Almadies 2,Almadies 2,Almadies / Ngor,230000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENTS F4 NEUFS  GRAND STANDING SACRÉ CŒUR 1,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartements modernes à Dieuppeul de 3 chambres et salon,Dieuppeul,Sicap / Liberté / Sacré-Cœur,466200,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement standing de 3 chambred et salon à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,À louer Appart F4 ouest foire,Ouest foire,Yoff / Virage / Foire,375000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement à  louer à la Cité Mbakiyou Faye Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Penthous F 4 à louer Almadi coté banque mondiale,Almadies,Almadies / Ngor,1700000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,F4 neuf Almadies,Almadies,Almadies / Ngor,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer à Ngor,Ngor,Almadies / Ngor,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer Yoff Virage,Yoff,Yoff / Virage / Foire,650000,,,,4,600 000-1 M
+Expat-Dakar,Studio,Studio à louer au Virage,Virage,Yoff / Virage / Foire,250000,,,,2,150-300 000
+Expat-Dakar,Studio,Studio à louer aux almadies,Almadies,Almadies / Ngor,300000,,,,3,300-600 000
+Expat-Dakar,Studio,Studio à louer à Yoff,Yoff,Yoff / Virage / Foire,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,3 CHAMBRES A LOUER A KEUR MASSAR DIAXAAY 2,Keur Massar,Banlieue,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENT 2 CHAMBRES A LOUER A KEUR MASSAR DIAXAAY 2,Keur Massar,Banlieue,120000,,,,1,< 150 000
+Expat-Dakar,Appartement,APPARTEMENTS F3 (2 CHAMBRES) A LOUER NGOR - ALMADIES,Almadies,Almadies / Ngor,362600,,,F3,3,300-600 000
+Expat-Dakar,Appartement,3 CHAMBRES A LOUER A NGOR-ALMADIES,Almadies,Almadies / Ngor,518000,,,,3,300-600 000
+Expat-Dakar,Appartement,SPACIEUX APPARTEMENT 3 CHAMBRES A LOUER AUX ALMADIES,Almadies,Almadies / Ngor,850000,,,,4,600 000-1 M
+Expat-Dakar,Studio,STUDIO A LOUER AUX ALAMDIES (RECASEMENT),Almadies,Almadies / Ngor,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,2 CHAMBRES A LOUER AUX ALMADIES (RECASEMENT),Almadies,Almadies / Ngor,350000,,,,3,300-600 000
+Expat-Dakar,Studio,STUDIO A LOUER A NGOR-ALMADIES (Cité Socabeg),Almadies,Almadies / Ngor,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 à louer immeuble moderne Point E,Point-e,Point E / Fann / Centre,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 avec dépendance domestique au Point E,Point-e,Point E / Fann / Centre,1000000,,,F4,5,1-2 M
+Expat-Dakar,Studio,à louer studio plles Assainies,Parcelles Assainies,Banlieue,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,F4 À LOUER,Golf,Banlieue,250000,,,F4,2,150-300 000
+Expat-Dakar,Appartement,Appartements à louer,Keur Massar,Banlieue,175000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement moderne lumineux avec grandes baies vitrées,Cité keur gorgui,Keur Gorgui,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer à Sipres Mbao,Mbao,Banlieue,165000,,,,2,150-300 000
+Expat-Dakar,Appartement,Immeuble à louer à Rufisque,Rufisque,Banlieue,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 3 chambres à louer à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,500000,,,,3,300-600 000
+Expat-Dakar,Studio,Superbe studio américaine à louer à Fass,Fass,Point E / Fann / Centre,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement de type F3 à louer à Mariste,Hann maristes,Point E / Fann / Centre,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement 3 pieces à louer mamelle mbackiyou faye,Mamelles,Mermoz / Ouakam / Mamelles,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,F3 à louer au virage,Virage,Yoff / Virage / Foire,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,f4 de standing aux almadies,Almadies,Almadies / Ngor,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT 3 CHAMBRES + ENTRÉE  SALON A YOFF ONOMO,Yoff,Yoff / Virage / Foire,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT 2 CHAMBRES SALON A YOFF ONOMO,Yoff,Yoff / Virage / Foire,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement vu mer panoramique,Hann marinas,Point E / Fann / Centre,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement a louer a Amitié 2,Amitié,Sicap / Liberté / Sacré-Cœur,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer à la Sicap liberté 1,Liberte 1,Sicap / Liberté / Sacré-Cœur,850000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement Duplex à louer aux Almadies,Almadies,Almadies / Ngor,1900000,,,,5,1-2 M
+Expat-Dakar,Appartement,F5 sur la mer au Plateau Corniche Est,Plateau,Point E / Fann / Centre,2500000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Grand F4 route du King Fahd proche Banque Mondiale,Almadies,Almadies / Ngor,1800000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,F4 avec vue sur mer  a fann,Fann,Point E / Fann / Centre,1900000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Duplex F5 à louer grand standing,Mamelles,Mermoz / Ouakam / Mamelles,1500000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Appartement/ PENTHOUSE F6 A LOUER,Ngor,Almadies / Ngor,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENT F4 A LOUER AUX ALMADIES,Almadies,Almadies / Ngor,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F4 HAUT STANDING A LOUER,Hann marinas,Point E / Fann / Centre,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer Au Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,"APPARTEMENT À LOUER, MALIKA PLAGE",Malika,Banlieue,225000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENT A LOUER ZAC-MBAO,Zac Mbao,Banlieue,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENT F4 AUX MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,550000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement de type F4 à louer à Ngor,Ngor,Almadies / Ngor,550000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement F5 avec vue sur mer à louer au virage,Virage,Yoff / Virage / Foire,1500000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Appartement spacieux à Sipres,Sud foire,Yoff / Virage / Foire,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,*F3  équipé à Ouakam – Prêt à habiter,Ouakam,Mermoz / Ouakam / Mamelles,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement Haut Standing (275m2) - Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,870000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement a louer à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F5 à louer,Cité avion,Autres / non précisé,375000,,,F5,3,300-600 000
+Expat-Dakar,Appartement,"A LOUER APPT 2 CH , SALON A SACRE COEUR",Sacré-cœur,Sicap / Liberté / Sacré-Cœur,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,À louer Appart F5/sacré coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,1100000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Ngor duplex F5 À louer,Ngor,Almadies / Ngor,964000,,,F5,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F3 à Ngor Almadies,Ngor,Almadies / Ngor,650000,,,F3,4,600 000-1 M
+Expat-Dakar,Studio,Mermoz studio À louer,Mermoz,Mermoz / Ouakam / Mamelles,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Yoff virage à louer appart,Yoff,Yoff / Virage / Foire,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement corniche fann Residences,Fann,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement Meublé à Louer aux point E,Point-e,Point E / Fann / Centre,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer à la Cité Mixta,Cite Mixta,Autres / non précisé,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement  à louer à la Pointe des Almadies,Almadies,Almadies / Ngor,1650000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer aux Almadies/ meublé,Almadies,Almadies / Ngor,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à  louer aux Almadies 2,Almadies 2,Almadies / Ngor,225000,,,,2,150-300 000
+Expat-Dakar,Appartement,Location Appartement F4 Sacré cœur extension,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT A LOUER MARISTES,Hann maristes,Point E / Fann / Centre,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F4 A louer au mariste,Hann maristes,Point E / Fann / Centre,430000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement Corniche Ouest,Ouakam,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer à Plateau,Plateau,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 2 ch à louer Mbackiyou Faye-Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Réf. 2987_AH |  RUE VINCENT  APPARTEMENT F4 À LOUER,Plateau,Point E / Fann / Centre,1300000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,F4 de standing à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,F3 à louer à la zone de recasement aux Almadies,Almadies,Almadies / Ngor,325000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement F2 à louer au centre ville,Point-e,Point E / Fann / Centre,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer Ker Yoff,Yoff,Yoff / Virage / Foire,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Apppartement F5 à louer au centre ville,Point-e,Point E / Fann / Centre,2000000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 meublé  à louer au point E,Point-e,Point E / Fann / Centre,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,appartement F4 standing Almadies À louer,Almadies,Almadies / Ngor,1000000,,,F4,5,1-2 M
+Expat-Dakar,Studio,Studio a louer Mamelles Monument,Mamelles,Mermoz / Ouakam / Mamelles,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,Un appartement à louer aux Almadies,Almadies,Almadies / Ngor,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer sur la route des Almadies,Almadies,Almadies / Ngor,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,"Location F5 - Luxe, grands volumes et vue mer spectaculaire",Virage,Yoff / Virage / Foire,1500000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENTS F4 A LOUER AUX ALMADIES,Almadies,Almadies / Ngor,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Joli appartement F4 aux Mamelles Cité Mackyou Faye,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement F3 à louer à sacré coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,350000,,,F3,3,300-600 000
+Expat-Dakar,Studio,Studio à yoff apecsy,Yoff,Yoff / Virage / Foire,216200,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F4 à djily mbaye,Djily mbaye,Point E / Fann / Centre,375000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement F5 hlm grand yoff,Hlm grand-yoff,Yoff / Virage / Foire,260000,,,F5,2,150-300 000
+Expat-Dakar,Appartement,Appartement F3 à sacré coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Stodio à louer aux plateaux rues Carnot Stodio séparé,Almadies,Almadies / Ngor,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à louer à Sicap foire derrière hôpital samu,Sicap foire,Yoff / Virage / Foire,725000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer F3  à louer derrière hôpital samu,Almadies,Almadies / Ngor,485000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement de 2 chambres et salon à sacré coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 à Sacré Cœur VDN,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Bel appartement à Ngor Almadies,Ngor,Almadies / Ngor,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT F4 AU POINT E,Point-e,Point E / Fann / Centre,990000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement standing de 3 chambres et salon à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Alou apartuman près de Auchan sacré-cœur 3,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,375000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPT 2 CHAMBRES SALON MARISTES,Hann maristes,Point E / Fann / Centre,400000,,,,3,300-600 000
+Expat-Dakar,Studio,STUDIO NEUF HANN MARISTES,Hann maristes,Point E / Fann / Centre,225000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPART 2 CH SALON NEUF FASS ISM,Fass,Point E / Fann / Centre,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Spacieux appertement à la cité Biagui,Cité biagui,Yoff / Virage / Foire,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,F4 haut standing à louer à la cité biagui,Cité biagui,Yoff / Virage / Foire,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Studio,Grand et joli studio à louer aux Almadies,Almadies,Almadies / Ngor,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,GRAND APPARTEMENT F4 À LOUER NGOR ALMADIES,Almadies,Almadies / Ngor,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Chambre salon meublé avec une terrasse privée,Ouest foire,Yoff / Virage / Foire,325000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement de 3 chambres et salon  à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement f3 de 2 chambres et salon à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,700000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement f4 haut standing au point E avec salle de sport,Point-e,Point E / Fann / Centre,1300000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 de 3 chambres et salon aux Almadies,Almadies,Almadies / Ngor,550000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement f3 de 2 chambres et salon aux mamelles,Mamelles,Mermoz / Ouakam / Mamelles,425000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement neuf de 3 chambres salon à sacré cœur,Sicap Sacré-cœur,Sicap / Liberté / Sacré-Cœur,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement neuf de 2 chambres et salon à sacré cœur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à Louer aux Plateau,Plateau,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à Louer aux Centre ville,Plateau,Point E / Fann / Centre,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement avec grande terrasse à louer aux almadies,Almadies,Almadies / Ngor,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2989_GL Appartement à louer à fann résidence,Fann,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,2990_GL Appartement à louer à fann résidence,Fann,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer fenêtre Mermoz vue sur mer,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Mamelles Tower - Appartement F4 à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,appartement f4 à louer a fann hock,Fann Hock,Point E / Fann / Centre,850000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F4 A LOUER OUAKAM COMICO,Ouakam,Mermoz / Ouakam / Mamelles,375000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement F3 à louer  à Fann Résidence,Fann,Point E / Fann / Centre,1200000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement a louer à la zone de captage,Zone de captage,Autres / non précisé,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Magasin à louer à la zone de captage,Zone de captage,Autres / non précisé,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement vue mer à fann mermoz,Almadies,Almadies / Ngor,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 2 chambres salon a Sacre coeur 2,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,325000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENTS CITÉ KEUR GORGUI,Cité keur gorgui,Keur Gorgui,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENTS À LOUER AVENUE BLAISE DIAGNE,Plateau,Point E / Fann / Centre,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENTS À LOUER AVENUE BLAISE DIAGNE,Plateau,Point E / Fann / Centre,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Location appartement F4 Sotrac Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Beau Duplex a Fann résidence,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Spacieux F2 en front de mer a Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,À LOUER – APPARTEMENT F3 AU PLATEAU,Plateau,Point E / Fann / Centre,900000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement de type F3 à louer au almadie,Almadies,Almadies / Ngor,500000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement de type F4 à louer au virage,Virage,Yoff / Virage / Foire,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer à Ouakam Aeroport,Ouakam,Mermoz / Ouakam / Mamelles,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Penthouse a fann résidence,Fann,Point E / Fann / Centre,6000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F5 à louer aux Almadie vers hotel yass,Almadies,Almadies / Ngor,2000000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENT F4 A LOUER TOUT NEUF AU MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement a loué aux Almadies route king fahd,Almadies,Almadies / Ngor,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,REF_2988_GL F4 DE 391 m² À LOUER – FANN-HOCK/VUE SUR MER,Fann Hock,Point E / Fann / Centre,2500000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 à Mermoz en 1ere Position,Mermoz,Mermoz / Ouakam / Mamelles,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartements de type F3 à louer à Nord Foire,Nord foire,Yoff / Virage / Foire,250000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,Appartement à louer à sacré cœur3 pyrotechniques,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,300000,,,,3,300-600 000
+Expat-Dakar,Studio,Studio à louer par mois,Diamniadio,Banlieue,110000,,,,1,< 150 000
+Expat-Dakar,Appartement,Appartement à louer Almadies,Almadies,Almadies / Ngor,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,"Appartement F3 À loue Hann Maristes 2 , Dakar",Hann maristes,Point E / Fann / Centre,300000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Ĺuxueux appartement F5 avec vue sur mer aux Almadies,Almadies,Almadies / Ngor,2000000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,"F4, F3, F2 A LOUER AUX ALMADIES",Almadies,Almadies / Ngor,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F4 DE PRESTIGE– FANN RÉSIDENCE,Fann,Point E / Fann / Centre,2700000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,Apparts duplex Mermoz Sacré-Coeur,Mermoz,Mermoz / Ouakam / Mamelles,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement meublé à mermoz,Mermoz,Mermoz / Ouakam / Mamelles,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Apparttement à Sotrac Mermoz,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement 3 chambres à louer aux Maristes,Hann maristes,Point E / Fann / Centre,250000,,,,2,150-300 000
+Expat-Dakar,Studio,Superbe studio à louer à Mariste,Hann maristes,Point E / Fann / Centre,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartements neuf à louer de haut standing — Fann Résidence,Fann,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartements neufs à louer au point e,Point-e,Point E / Fann / Centre,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer à Jules Ferry ville,Plateau,Point E / Fann / Centre,950000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F3 à louer à Ngor,Ngor,Almadies / Ngor,210000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,Appartement à louer Mermoz 4 chambres El ton Mermoz,Virage,Yoff / Virage / Foire,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Bel appartement meublé a louer a Sacre Coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement T3 à louer,Yoff,Yoff / Virage / Foire,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement a loué a Sacré coeur keur gorgui,Cité keur gorgui,Keur Gorgui,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4  aux Almadies,Almadies,Almadies / Ngor,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,F5 Vue Mer,Mermoz,Mermoz / Ouakam / Mamelles,1300000,,,F5,5,1-2 M
+Expat-Dakar,Studio,Studio - longue duree- mamelles,Mamelles,Mermoz / Ouakam / Mamelles,370000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement A louer - MBackiou F. Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement a loué a Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement 4chambres à Louer aux Mamelle,Mamelles,Mermoz / Ouakam / Mamelles,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,DUPLEX F5 À LOUER A AU VIRAGE,Virage,Yoff / Virage / Foire,2000000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENT F3 NEUF A FANN RÉSIDENCE,Fann,Point E / Fann / Centre,1500000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Bel appartement F3 a louer a Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 à louer Mermoz derrière El ton,Almadies,Almadies / Ngor,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer sur la Corniche de Ouakam Mamelles,Corniche,Mermoz / Ouakam / Mamelles,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer au plateau,Plateau,Point E / Fann / Centre,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,Réf_2985_GL APPARTEMENT À LOUER – CITÉ DES MAGISTRATS,cité magistrat,Autres / non précisé,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Magnifique appartement à louer aux Almadies 2,Almadies 2,Almadies / Ngor,175000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartements a louer aux Almadies,Almadies,Almadies / Ngor,380000,,,,3,300-600 000
+Expat-Dakar,Appartement,Superbe appartement de type F3 à louer à Sacré Coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT À LOUER LIBERTÉ 6,Liberte 6,Sicap / Liberté / Sacré-Cœur,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENTS NGOR ALMADIES,Almadies,Almadies / Ngor,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Location appartement F4 neuf Point E,Point-e,Point E / Fann / Centre,850000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement 2 chambres à louer à fan derrière Auchan,Fann,Point E / Fann / Centre,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,MAGNIFIQUE  F4  À LOUER AU POINT E,Point-e,Point E / Fann / Centre,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à louer Liberté 6,Liberte 6,Sicap / Liberté / Sacré-Cœur,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F3 A LOUER,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Ref_2984_GL Appartement F4 vide à louer à Sotrac Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT A LOUER A ZAC MBAO CITE SONATEL,Zac Mbao,Banlieue,140000,,,,1,< 150 000
+Expat-Dakar,Appartement,Ref_2982_GL Appartement à louer à Fann Résidence,Point-e,Point E / Fann / Centre,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F3 à louer mamelles touba renaissance,Mamelles,Mermoz / Ouakam / Mamelles,375000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement de 3 chambre lumineux a louer Almadie,Almadies,Almadies / Ngor,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Location superbe Appartement F4 neuf Virage,Virage,Yoff / Virage / Foire,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Ref_2983_PL Appartement F3 à louer  au Point E,Point-e,Point E / Fann / Centre,600000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement meublé à louer – Ngor Almadies,Almadies,Almadies / Ngor,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENTF4 à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F5 à louer aux almadies,Almadies,Almadies / Ngor,2500000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,APPTS F4 A LOUER AUX VIRAGES -DAKAR,Virage,Yoff / Virage / Foire,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement standing à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F3 à louer à mermoz,Mermoz,Mermoz / Ouakam / Mamelles,500000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartemant standing,Almadies,Almadies / Ngor,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement cosy à louer,Cité biagui,Yoff / Virage / Foire,425000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartements en location longue durée à Guéréo,Almadies,Almadies / Ngor,700000,,,,4,600 000-1 M
+Expat-Dakar,Studio,"Studio disponible au Point-E, Dakar",Point-e,Point E / Fann / Centre,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement grand standing à louer liberte1,Liberte 1,Sicap / Liberté / Sacré-Cœur,850000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,F3 neuf à louer aux almadies,Almadies,Almadies / Ngor,550000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,F4 ultra moderne à louer avec les meubles,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Luxueux appartement 3 ch point e,Point-e,Point E / Fann / Centre,1075000,,,,5,1-2 M
+Expat-Dakar,Appartement,Charmant appartement a louer mermoz,Mermoz,Mermoz / Ouakam / Mamelles,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,DUPLEX A LOUER,Ngor,Almadies / Ngor,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENT MODERNE,Almadies,Almadies / Ngor,700000,,,,4,600 000-1 M
+Expat-Dakar,Studio,Studios a loué Cité Magistrat keur Yoff,Cité Ataya,Yoff / Virage / Foire,225000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F5 à louer à Fann Résidence,Fann,Point E / Fann / Centre,2500000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer virage,Virage,Yoff / Virage / Foire,1150000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement lumineux avec balcon  F4 à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,"Appartement meublé à louer, longue durée",Point-e,Point E / Fann / Centre,1100000,,,,5,1-2 M
+Expat-Dakar,Appartement,"Appartement, propre et confortable à louer",Point-e,Point E / Fann / Centre,850000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à louer aux Mamelles cité Mbackiyou Faye,Mamelles,Mermoz / Ouakam / Mamelles,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2866_Gl Appartement à louer aux Almadies,Almadies,Almadies / Ngor,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer aux virages,Virage,Yoff / Virage / Foire,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartements F4 aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement de standing F5  à louer à Ouest Foire,Ouest foire,Yoff / Virage / Foire,450000,,,F5,3,300-600 000
+Expat-Dakar,Appartement,Charmante appartement à louer à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement neuf 2 chambres avec balcon sécurisé 3e étage,Kounoune,Banlieue,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F4 Jaxaay Unite 4,Keur Massar,Banlieue,200000,,,F4,2,150-300 000
+Expat-Dakar,Studio,Studio à louer Liberté 6 extension,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement meublé à louer point e,Point-e,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Apppartement à louer Fann residence,Fann,Point E / Fann / Centre,2800000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement meublé à louer aux almadies,Almadies,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement vue mer à fann résidence,Fann,Point E / Fann / Centre,2600000,,,,6,> 2 M
+Expat-Dakar,Appartement,Ref_2507_PL  Appartements à louer à Ngor  .,Almadies,Almadies / Ngor,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer à Apix,Tivaouane peulh,Banlieue,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement à louer à la cité Mixa,Cite Mixta,Autres / non précisé,230000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F5 à louer Almadies,Almadies,Almadies / Ngor,2100000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer aux Almadies avec vue mer,Almadies,Almadies / Ngor,1250000,,,,5,1-2 M
+Expat-Dakar,Appartement,Entre la pierre et le ciment Triplex F5 à louer,Ouakam,Mermoz / Ouakam / Mamelles,3200000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,A Louer Aux Almadies,Almadies,Almadies / Ngor,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPT F4 A LOUER AUX MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F3 MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,275000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENT F4 STANDING-MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT F4 DE STANDING À SACRÉ-CŒUR 1,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F4 NEUF ALMADIES 2,Almadies 2,Almadies / Ngor,220000,,,F4,2,150-300 000
+Expat-Dakar,Appartement,Appartement neuf  aux Almadies zone de recasement,Ngor,Almadies / Ngor,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,F3 meublé à louer – Sotrac Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1000000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartements en finition à louer Sacré Coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,675000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,REF_2981_GL APPARTEMENT F4 À LOUER AUX MARISTES,Hann maristes,Point E / Fann / Centre,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartements à Diamniadio,Diamniadio,Banlieue,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartements F4 aux Almadies,Almadies,Almadies / Ngor,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2980_GL – Appartement à louer  sur la Route de Ngor,Ngor,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Ref_2291  Penthouse de 310m²  à louer à Keur Gorgui,Cité keur gorgui,Keur Gorgui,1100000,,,,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENT A LOUER CITE BISSAP HLM,Hlm,Autres / non précisé,175000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement à louer au Mariste,Hann maristes,Point E / Fann / Centre,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à Gadaye (RDC),Guediawaye,Banlieue,140000,,,,1,< 150 000
+Expat-Dakar,Appartement,Appartement à louer au Virage,Virage,Yoff / Virage / Foire,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,"Appartement à louer aux Almadies, King Fahd Palace",Almadies,Almadies / Ngor,1900000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 4 chambres salon à louer au Virage,Virage,Yoff / Virage / Foire,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,F4 à louer aux Mamelles avec les meubles,Mamelles,Mermoz / Ouakam / Mamelles,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement a loué a Yoff Onomo,Yoff,Yoff / Virage / Foire,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 moderne à louer aux points e,Point-e,Point E / Fann / Centre,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Duplex F4 avec grande terrasse à louer,Almadies,Almadies / Ngor,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Duplex 4 chambres à louer à ngor,Ngor,Almadies / Ngor,650000,,,,4,600 000-1 M
+Expat-Dakar,Studio,Studio 2 chambres au 1er étage,Liberte 6,Sicap / Liberté / Sacré-Cœur,225000,,,,2,150-300 000
+Expat-Dakar,Studio,Studio RDC,Cité keur gorgui,Keur Gorgui,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENT A LOUER  A ZONE DE RECASEMENT ALMADIE,Almadies,Almadies / Ngor,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT A LOUER ACITE MOURTADA,Ouest foire,Yoff / Virage / Foire,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement 2 chambres à louer à sicap keur massar,Keur Massar,Banlieue,135000,,,,1,< 150 000
+Expat-Dakar,Studio,À louer  mini studio – Sicap Keur Massar,Keur Massar,Banlieue,75000,,,,1,< 150 000
+Expat-Dakar,Studio,Studios et mini studios neufs,Liberte 6,Sicap / Liberté / Sacré-Cœur,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,TRES BELLE APPARTEMENT F4 A LOUÉ AMITiE,Amitié,Sicap / Liberté / Sacré-Cœur,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Duplex neuf à louer aux Almadies.,Almadies,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement a loué sipres 1,Sud foire,Yoff / Virage / Foire,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT DE TROIS CHAMBRES SALON AU MAMELLE WAKAM,Mamelles,Mermoz / Ouakam / Mamelles,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Bel appartement a louer aux mamelles,Mamelles,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,À LOUER – F3 DE STANDING À SACRÉ-CŒUR 1,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,850000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Somptueux Penthouse 289m2 au Point E,Point-e,Point E / Fann / Centre,2600000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 non meublé à louer,Zone de captage,Autres / non précisé,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,À louer – Spacieux F4 meublé à Mermoz,Ngor,Almadies / Ngor,1300000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 Neuf à louer - Amitié 2,Dakar,Sicap / Liberté / Sacré-Cœur,850000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer - Nord Foire,Nord foire,Yoff / Virage / Foire,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer f3,cité magistrat,Autres / non précisé,310800,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement de type f3 à louer au point e,Point-e,Point E / Fann / Centre,1300000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartement fann résidence,Fann,Point E / Fann / Centre,2800000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer à la Sicap Foire,Sicap foire,Yoff / Virage / Foire,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Plateau corniche vue mer 4 chambres à louer plateau,Plateau,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement de standing à louer,Ngor,Almadies / Ngor,621600,,,,4,600 000-1 M
+Expat-Dakar,Appartement,F4 fann résidence,Fann,Point E / Fann / Centre,1800000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Lumineux Appartement,Mermoz,Mermoz / Ouakam / Mamelles,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F4 A LOUER A NGOR,Ngor,Almadies / Ngor,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 standing à louer à Sacre-coeur 1,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F4 A FANN MERMOZ,Mermoz,Mermoz / Ouakam / Mamelles,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer ouest foire,Ouest foire,Yoff / Virage / Foire,425000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement RDC à louer aux plateaux cap manuel,Plateau,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,REF_2979_AH – APPARTEMENTS À LOUER À SACRÉ-CŒUR 3,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Loft a louer Cité Africa Ouakam,Ouakam,Mermoz / Ouakam / Mamelles,3500000,,,,6,> 2 M
+Expat-Dakar,Appartement,REF_2979_AH – APPARTEMENTS À LOUER À SACRÉ-CŒUR 3,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,F4 a louer aux Almadies,Almadies,Almadies / Ngor,1400000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENT F4 A LOUER CITE CHEIKH AMAR MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,518000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Ref_2711_GL  F5 Centre-Ville avec vue sur mer à louer,Plateau,Point E / Fann / Centre,1500000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Duplex a louer sacré cœur 3,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Corniche plateau appartement,Plateau,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Tois chambres à louer par mois,Cité biagui,Yoff / Virage / Foire,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer F4 Amitie 3,Amitié,Sicap / Liberté / Sacré-Cœur,550000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement a loué aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,550000,,,,3,300-600 000
+Expat-Dakar,Studio,Studio Ouest Foire F2,Ouest foire,Yoff / Virage / Foire,200000,,,,2,150-300 000
+Expat-Dakar,Studio,Studio à louer à amitié,Amitié,Sicap / Liberté / Sacré-Cœur,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement à louer Ngor,Ngor,Almadies / Ngor,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Superbe appartement vue mer au plateau,Plateau,Point E / Fann / Centre,3100000,,,,6,> 2 M
+Expat-Dakar,Studio,STUDIO A LOUER A NGOR-ALMADIES RECASEMENT,Almadies,Almadies / Ngor,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,DUPLEX A LOUER A LA SICAP FOIRE,Sicap foire,Yoff / Virage / Foire,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,2 CHAMBRES SALON Rte de l'aéroport,Ouest foire,Yoff / Virage / Foire,220000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPART A LOUER GUEDIAWAY,Guediawaye,Banlieue,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Ref_2587_Des appartements F4 à louer aux Almadies,Almadies,Almadies / Ngor,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,"Ref_2937_GL Appartement F5, à louer au virage",Virage,Yoff / Virage / Foire,1200000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Ref_2947_GL Penthouse d’Exception avec Vue Mer – Almadies,Almadies,Almadies / Ngor,4000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Jolie appartement à louer aux Almadies,Almadies,Almadies / Ngor,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Grand appartement au point E,Point-e,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Ref_2976_GL Appartement à louer à Ngor,Ngor,Almadies / Ngor,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement en duplex à louer aux almadies ( penthouse),Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENT A LOUER CITE CHEICKH AMAR,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2975_GL Appartements  à louer en centre-ville,Plateau,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,appartement 2 chambre à louer à baobab,Sicap baobab,Sicap / Liberté / Sacré-Cœur,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement a loué,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,appartement neuf – Amitiés 2,Amitié,Sicap / Liberté / Sacré-Cœur,950000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Très jolie apt F4 à Ngor Almadies,Ngor,Almadies / Ngor,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,DUPLEX MEUBLÉ VUE MER-Piscine-Yoff Biagui.,Yoff,Yoff / Virage / Foire,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENTS F3 & F4 À LOUER - NGOR ALMADIES,Almadies,Almadies / Ngor,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 à kalia 1 Almadies 2,Almadies 2,Almadies / Ngor,225000,,,F4,2,150-300 000
+Expat-Dakar,Appartement,Appartement Grand Standing à louer à Ngor Almadies,Ngor,Almadies / Ngor,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Penthouse à louer aux Almadies,Almadies,Almadies / Ngor,2800000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartzmznt au Haut Plateau F5,Plateau,Point E / Fann / Centre,1300000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,appartement à louer cité magistrat,cité magistrat,Autres / non précisé,310800,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement grand standing a louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Apparemment à louer a fan résidence 4 chambres,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Magnifique appartement louer au - Point e,Point-e,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement meublé à louer almadies,Almadies,Almadies / Ngor,1750000,,,,5,1-2 M
+Expat-Dakar,Appartement,Duplex sécurisé de 4 chambres  à Hann Mariste 2,Hann maristes,Point E / Fann / Centre,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,F4 meublé visible aux Almadies,Almadies,Almadies / Ngor,1600000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,"APPARTEMENT À LOUER, RUFISQUE 2",Rufisque,Banlieue,160000,,,,2,150-300 000
+Expat-Dakar,Appartement,Location appartements 4 pièces - Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1200000,,,,5,1-2 M
+Expat-Dakar,Studio,STUDIO À LOUER – ALMADIES RECASEMENT,Almadies,Almadies / Ngor,200000,,,,2,150-300 000
+Expat-Dakar,Studio,STUDIO A LOUER DANS LA ZONE DE RECASEMENT,Almadies,Almadies / Ngor,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer4 chambres à fenêtre Mermoz,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Bel appartement à louer sacré cœur 3,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à louer - Maristes,Hann maristes,Point E / Fann / Centre,501000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,PULSE MARISTES – VOTRE NOUVEAU CHEZ-VOUS,Hann maristes,Point E / Fann / Centre,351000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2974_GL Appartement F4 à louer – Point E,Point-e,Point E / Fann / Centre,1100000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F3 à louer a Sicap Foire,Sicap foire,Yoff / Virage / Foire,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,F3 à louer Mariste,Hann maristes,Point E / Fann / Centre,275000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,Apartements 3 chambres Salon Ngor,Ngor,Almadies / Ngor,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT 3 CHAMBRE A LOUER A SICAP FOIRE,Sicap foire,Yoff / Virage / Foire,375000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPT F4 spacieux à louer aux MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer Point E,Fann,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F3 à louer à la cité SIPRES VDN Sicap Foire,Sicap foire,Yoff / Virage / Foire,300000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,DUPLEX A LOUER CITE DES ASSUREURS,Dalifort,Banlieue,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartements neufs à louer à Mermoz à 3 mn de la corniche,Mermoz,Mermoz / Ouakam / Mamelles,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Ref_2973_AH  F4 à louer à Fann Mermoz,Fann,Point E / Fann / Centre,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Un. Appartement f3 à louer – Ngor,Ngor,Almadies / Ngor,300000,,,F3,3,300-600 000
+Expat-Dakar,Studio,Studio F2 à Louer à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer à Mamelles Cité Mbackyou faye,Mamelles,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à louer boulevard cheikh anta diop,Point-e,Point E / Fann / Centre,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Bel appartement à Liberté 6 Extension (derrière WAVE),Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement au Almadie près de l’école bilingue,Almadies,Almadies / Ngor,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement f4 avec vue/ mer à louer à mermoz corniche,Mermoz,Mermoz / Ouakam / Mamelles,2000000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,Appartement vue mer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement neuf à louer au Point E,Point-e,Point E / Fann / Centre,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,À LOUER APPARTEMENT F3 MEUBLÉ PIED DANS L'EAU PISCINE BIAGUI,Cité biagui,Yoff / Virage / Foire,1500000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartement a louer a Kounoune,Kounoune,Banlieue,175000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement sécurisé à louer – Dakar Plateau,Dakar,Point E / Fann / Centre,850000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,"À louer, appartement neuf sotrac Mermoz",Mermoz,Mermoz / Ouakam / Mamelles,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer aux Almadies de grand standing,Almadies,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer a Ouakam Mamelles,Ouakam,Mermoz / Ouakam / Mamelles,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 Cité Africa Ouakam,Ouakam,Mermoz / Ouakam / Mamelles,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Ngor location F1,Ngor,Almadies / Ngor,180000,,,,2,150-300 000
+Expat-Dakar,Appartement,Ngor location magnifique Appartement F4,Ngor,Almadies / Ngor,550000,,,F4,3,300-600 000
+Expat-Dakar,Studio,Studios a loué a liberté 6 extension,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,225000,,,,2,150-300 000
+Expat-Dakar,Appartement,Très grand Appartement 3 chambres salon Ouakam Extension,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,,3,300-600 000
+Expat-Dakar,Studio,Studio meublé à louer almadies,Almadies,Almadies / Ngor,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Penthouse d’exception à fann residence,Fann,Point E / Fann / Centre,6000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Magnifique appartement à ta la sicap baobab,Sicap baobab,Sicap / Liberté / Sacré-Cœur,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT F4 A LOUER SIPRES 1,Sicap foire,Yoff / Virage / Foire,350000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement 4 chambres à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,Ref_2972_AH Appartement F3 à louer à Fann/Mermoz,Fann,Point E / Fann / Centre,650000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à louer à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement 3 chambres salon à louer,Point-e,Point E / Fann / Centre,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2971_PL  Appartement à louer à Ngor,Ngor,Almadies / Ngor,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,"Des Ap à Louer
+Appartements neufs, jamais habités !",Hann maristes,Point E / Fann / Centre,175000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F4 à louer à Fann Résidence,Fann,Point E / Fann / Centre,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement  à louer à ouest  foire,Ouest foire,Yoff / Virage / Foire,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Duplex à louer aux almadies,Almadies,Almadies / Ngor,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Mermoz derrière grand Auchan F3 à louer,Mermoz,Mermoz / Ouakam / Mamelles,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,De bels apparts à louer au Point E,Point-e,Point E / Fann / Centre,850000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,"F4 Dakar plateau, ancien pompier",Dakar,Point E / Fann / Centre,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENT A LOUER A ZONE DE RECASEMENT NGOR ALMADIES,Ngor,Almadies / Ngor,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Des appartements à louer à zac mbao,Zac Mbao,Banlieue,230000,,,,2,150-300 000
+Expat-Dakar,Studio,Studio au RDC à louer aux Maristes derrière l'AUCHAN,Hann maristes,Point E / Fann / Centre,170000,,,,2,150-300 000
+Expat-Dakar,Appartement,Bel appartement de grand Standing sur la VDN,VDN,Autres / non précisé,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2970_GL À LOUER AUX ALMADIES- APPARTEMENT F4,Almadies,Almadies / Ngor,1400000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Ref_2969_GL F4 disponible avec vue sur mer  aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement a louer aux Almadies avec vue sur mer piscine,Almadies,Almadies / Ngor,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à Fann Mermoz avec piscine,Mermoz,Mermoz / Ouakam / Mamelles,1500000,,,,5,1-2 M
+Expat-Dakar,Studio,Studio à louer à Sicap Foire derrière SAMU Municipal,Sicap foire,Yoff / Virage / Foire,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement à louer à ngor extension,Ngor,Almadies / Ngor,225000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F5 à louer sur la corniche,Almadies,Almadies / Ngor,2500000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,F4 a louer sicap foire,Sicap foire,Yoff / Virage / Foire,725000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,F3 a louer sicap foire,Sicap foire,Yoff / Virage / Foire,485000,,,F3,3,300-600 000
+Expat-Dakar,Studio,STUDIO A LA CITE LEOPOLD SEDAR SENGHOR,Parcelles Assainies,Banlieue,185000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F4 à louer sur la VDN,VDN,Autres / non précisé,410000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Bel appartement spacieux à louer à Ngor-Almadie,Almadies,Almadies / Ngor,350000,,,,3,300-600 000
+Expat-Dakar,Studio,Studios neufs a louer a Guediaway ( Dalal Diam),Guediawaye,Banlieue,100000,,,,1,< 150 000
+Expat-Dakar,Appartement,Appartement a louer a Guédiaway ( Dalal Diam ),Guediawaye,Banlieue,220000,,,,2,150-300 000
+Expat-Dakar,Appartement,F4 a louer a Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,F4 a louer mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,"Appartement F4 tout neuf à louer, cité SIPRES 2 Vdn Foire",Sud foire,Yoff / Virage / Foire,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,APPT F4  A LOUER,Ngor,Almadies / Ngor,1100000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,DAKAR ALMADIES : Appartement 2 chambres à louer,Almadies,Almadies / Ngor,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,DAKAR MERMOZ : Appartement 2 chambres à louer – MANDIEME,Mermoz,Mermoz / Ouakam / Mamelles,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,DAKAR PLATEAU : Appartement à louer – 4 chambres,Plateau,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement lumineux avec balcon et climatisation intégrée,Almadies,Almadies / Ngor,1100000,,,,5,1-2 M
+Expat-Dakar,Appartement,POINT E : Appartement à louer – 3 chambres – 2HM,Point-e,Point E / Fann / Centre,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,ALMADIES : Appartement 3 chambres à louer – Sande Marieme,Almadies,Almadies / Ngor,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,DAKAR ALMADIES : Appartement à louer 3 chambres – Massamba,Almadies,Almadies / Ngor,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,MERMOZ : Appartement à louer 3 chambres – Adja Louise,Mermoz,Mermoz / Ouakam / Mamelles,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 meublé à louer à mermoz longue durée,Mermoz,Mermoz / Ouakam / Mamelles,2200000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,Appartement haut standing f4 pied dans l'eau,Virage,Yoff / Virage / Foire,2000000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,Appartement f4 aux mamelles au 3 e étage,Mamelles,Mermoz / Ouakam / Mamelles,518000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement a ĺoue a ouest foire,Ouest foire,Yoff / Virage / Foire,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT A LOUER AMITIE 3,Amitié,Sicap / Liberté / Sacré-Cœur,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Bel Appartement F4 à louer aux Almadies,Almadies,Almadies / Ngor,600000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Titre foncier,Hann maristes,Point E / Fann / Centre,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2620_GL Résidence Ebene F4 à louer à sacré coeur 1,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer - Amitie 1,Amitié,Sicap / Liberté / Sacré-Cœur,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Apt F4 très lumineux à Ngor Almadies,Ngor,Almadies / Ngor,675000,,,F4,4,600 000-1 M
+Expat-Dakar,Studio,Studios a loué a la sicap baobab,Sicap baobab,Sicap / Liberté / Sacré-Cœur,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,À louer grand appartement,Sicap foire,Yoff / Virage / Foire,230000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement à louer sur la corniche de Ouakam,Ouakam,Mermoz / Ouakam / Mamelles,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à louer vide à Amitié,Amitié,Sicap / Liberté / Sacré-Cœur,950000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement aux Almadies Sur la route de King Fahd,Almadies,Almadies / Ngor,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à Ouakam proche lycée,Ouakam,Mermoz / Ouakam / Mamelles,1350000,,,,5,1-2 M
+Expat-Dakar,Appartement,F5 a louer Sacré cœur 1,Cité keur gorgui,Keur Gorgui,750000,,,F5,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement grand standing à louer à Fann Résidence,Fann,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Ref_2967_AH Duplex avec entrée indépendante sur Sacré-Cœur 3,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement de standing vue mer aux Almadies,Almadies,Almadies / Ngor,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F3 à louer en Centre-ville,Plateau,Point E / Fann / Centre,1000000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartement f4 avec piscine commune au 4 e étage,Almadies,Almadies / Ngor,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartements à louer - Ouest foire,Hlm,Yoff / Virage / Foire,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Ref_2529_GL Bel appartement  aux Almadies.,Almadies,Almadies / Ngor,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,appartement a louer à mamelles cite makiou faye,Mamelles,Mermoz / Ouakam / Mamelles,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement f4 neuf haut standing à Mermoz avec vue mer,Mermoz,Mermoz / Ouakam / Mamelles,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement standing avec ou sans les meubles au virage,Virage,Yoff / Virage / Foire,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Point e/ Appartements disponibles à PALAZZO SUIT,Point-e,Point E / Fann / Centre,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Location appartements  - Point E,Point-e,Point E / Fann / Centre,1050000,,,,5,1-2 M
+Expat-Dakar,Appartement,Location appartements  - Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Ref_2529_GL  Appartement avec vue sur mer aux Almadies.,Almadies,Almadies / Ngor,1750000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à louer à Mbackiyou Faye,Mamelles,Mermoz / Ouakam / Mamelles,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2966_AH APPARTEMENT F4 À LOUER – RUE AMADOU ASSANE NDOYE,Dakar,Autres / non précisé,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Location appartements 4 pièces - Fann,Fann,Point E / Fann / Centre,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer F4 résidence axa,Hann maristes,Point E / Fann / Centre,550000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENTS HAUT STANDING À LOUER – DAKAR PLATEAUX,Plateau,Point E / Fann / Centre,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement au Point E,Point-e,Point E / Fann / Centre,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement meublé à louer mermoz,Mermoz,Mermoz / Ouakam / Mamelles,3800000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer Ngor Almadies,Almadies,Almadies / Ngor,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2965_AH  Appartement à louer à Dieuppeul,Dieuppeul,Sicap / Liberté / Sacré-Cœur,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,À louer un appart f3/ Amitié 3,Amitié,Sicap / Liberté / Sacré-Cœur,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Ref_2964_GL Appartement à louer  à la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2962_GL F4 à  louer aux Mamelles cité Mbakyou Faye.,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement 2 Chambres + douches + Salon+ Cuisine,Patte d‘oie,Banlieue,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer au Sacré coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,850000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement  À Louer  -Fann Résidence,Fann,Point E / Fann / Centre,1400000,,,,5,1-2 M
+Expat-Dakar,Appartement,"F3 A LA  CITÉ SN CITY, NDIAKHIRATE",Keur Massar,Banlieue,200000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,À louer - Appartement F4 à Fann-Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1700000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Ref_2963_GL F5 à louer à Ngor près de la Graine d'or,Ngor,Almadies / Ngor,1600000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Duplex a Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2963_GL  Duplex à louer à Ngor près de la Graine d'or,Ngor,Almadies / Ngor,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer - Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement spacieux lumineux carrelage bois clair,Almadies,Almadies / Ngor,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,PENTHOUSE F4 D’EXCEPTION - 218 m² - LE PLATEAU,Plateau,Point E / Fann / Centre,1300000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F5 à louer Almadie route de King watts,Almadies,Almadies / Ngor,1900000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Appartements F6 à louer sur la Corniche Ouakam,Corniche,Mermoz / Ouakam / Mamelles,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement neuf 3 chambres salon Ouakam Extension à louer,Ouakam,Mermoz / Ouakam / Mamelles,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT F4 NEUF À LOUER – AMITIÉS,Amitié,Sicap / Liberté / Sacré-Cœur,1300000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement duplex disponible à Mermoz Sotrac.,Mermoz,Mermoz / Ouakam / Mamelles,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Grand appartement à louer,Liberte 6,Sicap / Liberté / Sacré-Cœur,175000,,,,2,150-300 000
+Expat-Dakar,Appartement,Duplex F4 à louer au Point E,Point-e,Point E / Fann / Centre,1300000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Duplex à louer aux Almadies à la zone de recasement,Almadies,Almadies / Ngor,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT À LOUER F4 AUX ALMADIES RECASEMENT 1,Almadies,Almadies / Ngor,850000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F4 À POINT E,Point-e,Point E / Fann / Centre,850000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement loué avec ou sans les meubles,Ouest foire,Yoff / Virage / Foire,375000,,,,3,300-600 000
+Expat-Dakar,Appartement,Mermoz- Appartement F4 à louer,Mermoz,Mermoz / Ouakam / Mamelles,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement 4 chambres salon à louer aux plateau,Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer à la cité magistrat des Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement f4 high standing à louer au virage,Virage,Yoff / Virage / Foire,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement avec piscine -Corniche des Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,1900000,,,,5,1-2 M
+Expat-Dakar,Studio,Studio  Cosy à  la Cité Keur Gorgui,Cité keur gorgui,Keur Gorgui,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Duplex à louer vide à Ngor almadies,Ngor,Almadies / Ngor,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,Sacré coeur  appt 3 chambres,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Almadies appartement à louer,Almadies,Almadies / Ngor,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à Louer F4 Grand Standing Almadies Recasement,Almadies,Almadies / Ngor,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer à Fann Mermoz,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement vide à louer aux Almadies rte du KING FAHD,Almadies,Almadies / Ngor,2200000,,,,6,> 2 M
+Expat-Dakar,Appartement,F2 F4 et duplex à louer à la résidence les vagues,Almadies,Almadies / Ngor,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,F6 haut standing à louer sur la corniche vue Mer,Ouakam,Mermoz / Ouakam / Mamelles,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,F4 à louer Corniche avec les meubles longue durée,Ouakam,Mermoz / Ouakam / Mamelles,2500000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,Appatement à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,690000,,,,4,600 000-1 M
+Expat-Dakar,Studio,location mini studio zone de captage,Zone de captage,Autres / non précisé,110000,,,,1,< 150 000
+Expat-Dakar,Appartement,Appartement f5 à louer fann hock,Fann Hock,Point E / Fann / Centre,1500000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Appartement f4 à louer à Fann Hock vue mer,Fann Hock,Point E / Fann / Centre,1300000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 de Haut Standing au Virage,Virage,Yoff / Virage / Foire,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement 3 Chambres aux Almadies,Almadies,Almadies / Ngor,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement 3 chambres à Yoff Hangar Pèlerin,Yoff,Yoff / Virage / Foire,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement de 3 chambres a louer a mermoz,Mermoz,Mermoz / Ouakam / Mamelles,770000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Apparemment à louer à keur Massar,Keur Massar,Banlieue,140000,,,,1,< 150 000
+Expat-Dakar,Appartement,PENTHOUSE F5 A LOUER A NGOR,Ngor,Almadies / Ngor,1500000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Appartement Nord Foire,Nord foire,Yoff / Virage / Foire,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement  Standing 3 Chambres à Louer aux Mamelles Dakar,Mamelles,Mermoz / Ouakam / Mamelles,875000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,"À LOUER  APPARTEMENT DE PRESTIGE , EN BORDURE DE CORNICHE",Mamelles,Mermoz / Ouakam / Mamelles,3300000,,,,6,> 2 M
+Expat-Dakar,Appartement,"Appt 3 Ch Salon 200 m2, Keur Ndiaye Lo, Cité Nl Horizon",Keur ndiaye lô,Banlieue,245000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement de standing aux Almadies à louer,Almadies,Almadies / Ngor,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement a louer en ville dakar  plateau Rue valmy,Plateau,Point E / Fann / Centre,380000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 à louer à Sicap Foire,Sicap foire,Yoff / Virage / Foire,725000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2962_GL Duplex à  louer aux Mamelles cité Mbakyou Faye.,Mamelles,Mermoz / Ouakam / Mamelles,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,GRAND APPARTEMENT À LOUER AUX MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement 2 pièces neuf lumineux avec carrelage moderne,Ngor,Almadies / Ngor,280000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement haut standing avec vue mer à louer  aux Almadies,Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 a loué sur la VDN,VDN,Autres / non précisé,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement en finition,Ouest foire,Yoff / Virage / Foire,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Moderne et chic 2 chambres salon,Almadies,Almadies / Ngor,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement 3 chambres à louer aux Almadies,Almadies,Almadies / Ngor,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Apartement corniche fan résidence,Fann,Point E / Fann / Centre,1600000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer avec vue sur la mer aux Almadies,Almadies,Almadies / Ngor,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 3 chambres salon à louer au Point E,Point-e,Point E / Fann / Centre,825000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appart 3 chambres avec balcons - Mamelles Phare,Mamelles,Mermoz / Ouakam / Mamelles,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer corniche Ouakan F5 vue sur mer,Ouakam,Mermoz / Ouakam / Mamelles,2400000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Appartement a loué a Nord Foire,Nord foire,Yoff / Virage / Foire,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,appartement de standing Ouest Foire,Ouest foire,Yoff / Virage / Foire,415000,,,,3,300-600 000
+Expat-Dakar,Studio,Aloue un studio chambre salon,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,150000,,,,2,150-300 000
+Expat-Dakar,Studio,Studio à louer à dieuppeul,Dieuppeul,Sicap / Liberté / Sacré-Cœur,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement à louer à Fann résidence sur la corniche,Fann,Point E / Fann / Centre,3500000,,,,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENT MEUBLE - Mamelles location / mois,Mamelles,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 neuf à louer à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,GRAND APPAREMMENT ÀUX ALMADIES,Almadies,Almadies / Ngor,950000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer à Sotrac Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Location appartement 4 pièces - Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,"À louer, un bel appartement à Sacré-Cœur 3",Mermoz,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement Cite de l'émergence (ADOHA),Dakar,Autres / non précisé,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 à louer à la fenêtre Mermoz,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Plateau corniche F5 à louer dans le haut plateau,Plateau,Point E / Fann / Centre,3000000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer à Sotrac Mermoz (Brioche dorée ),Mermoz,Mermoz / Ouakam / Mamelles,850000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer aux Almadies avec vue sur la mer,Almadies,Almadies / Ngor,2100000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement neuf aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,425000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement a loué aux Point E,Point-e,Point E / Fann / Centre,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer corniche Almadies,Almadies,Almadies / Ngor,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement de 3 chambres et salon aux Almadies,Almadies,Almadies / Ngor,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Grand appartement F5 a louer a amitié,Amitié,Sicap / Liberté / Sacré-Cœur,750000,,,F5,4,600 000-1 M
+Expat-Dakar,Studio,Un STUDIO À LOUER À keur Massar,Keur Massar,Banlieue,104000,,,,1,< 150 000
+Expat-Dakar,Appartement,appartement 3 chambres salon aux Almadies,Almadies,Almadies / Ngor,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer – Ngor Virage,Ngor,Almadies / Ngor,595000,,,,3,300-600 000
+Expat-Dakar,Appartement,Apparemment corniche plateau f5 4 vue mer,Plateau,Point E / Fann / Centre,3000000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 à louer au point E,Point-e,Point E / Fann / Centre,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,À louer – Appartement F4 de standing aux Almadies,Almadies,Almadies / Ngor,2000000,,,F4,6,> 2 M
+Expat-Dakar,Studio,Studio à louer à la Cité SHS Rufisque,Rufisque,Banlieue,125000,,,,1,< 150 000
+Expat-Dakar,Appartement,Appartement à Louer à Sacré Coeur,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Très jolie apt F4 meublé au point E,Point-e,Point E / Fann / Centre,1100000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Apt F4 jamais habité au point E,Point-e,Point E / Fann / Centre,850000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Canapé d'angle gris anthracite avec table basse,Ouest foire,Yoff / Virage / Foire,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F3 à Liberté 6 Extension Cité CPI VDN,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement F3 Neuf à CPI VDN,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Bel Appartement à Ngor (derrière EDK),Ngor,Almadies / Ngor,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à Louer – Almadies route du King Fahd,Almadies,Almadies / Ngor,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,F3 neuf à louer – Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,900000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,À LOUER | F4 À NGOR – ZONE DE RECASEMENT,Ngor,Almadies / Ngor,518000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer à la cité Sata Holding Baobab Zac Mbao,Zac Mbao,Banlieue,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Grand appartement F4 à Ouakam mon prix,Ouakam,Mermoz / Ouakam / Mamelles,350000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 Haut Standing à Louer – Point E,Point-e,Point E / Fann / Centre,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Lumineux F3 en Face King Fahad,Almadies,Almadies / Ngor,650000,,,F3,4,600 000-1 M
+Expat-Dakar,Studio,Spacieux studio F2 sacré cœur 3 VDN,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement moderne au mamelle,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartements de type F4 à louer aux Almadies,Almadies,Almadies / Ngor,1010000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 Haut Standing à Louer – Point E,Point-e,Point E / Fann / Centre,1250000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer à Liberté 6,Liberte 6,Sicap / Liberté / Sacré-Cœur,300000,,,,3,300-600 000
+Expat-Dakar,Studio,STUDIO PENTHOUSE F2 A LOUER YOFF BIAGUI,Yoff,Yoff / Virage / Foire,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F3 à louer à Yoff près de la route,Yoff,Yoff / Virage / Foire,250000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,"A LOUER 3 CH , SALON , A SACRE COEUR",Sacré-cœur,Sicap / Liberté / Sacré-Cœur,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Penthouse F5 et terrasse à louer Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1250000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Appartement spacieux lumineux avec balcon privé,Point-e,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Salon spacieux parquet clair avec balcon lumineux,Almadies,Almadies / Ngor,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement 2 chambres salons,Zac Mbao,Banlieue,180000,,,,2,150-300 000
+Expat-Dakar,Appartement,Location appartement F4 neuf Plateau Collège Cathédrale,Plateau,Point E / Fann / Centre,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Duplex entrée privée F5 à louer Almadie derrièr Philippe,Almadies,Almadies / Ngor,1000000,,,F5,5,1-2 M
+Expat-Dakar,Studio,Studio à louer à la cité Alioune sow,Golf,Banlieue,170000,,,,2,150-300 000
+Expat-Dakar,Studio,Studio à louer au Mariste,Hann maristes,Point E / Fann / Centre,180000,,,,2,150-300 000
+Expat-Dakar,Appartement,Location Appartement F3 lumineux spacieux Centre ville,Plateau,Point E / Fann / Centre,850000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2961_GL — APPARTEMENT F4 À LOUER À MERMOZ,Mermoz,Mermoz / Ouakam / Mamelles,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Duplex vue mer à fann mermoz,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement keur Gorgui,Cité keur gorgui,Keur Gorgui,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,"À LOUER – MARISTE, VERS MPS",Hann maristes,Point E / Fann / Centre,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Location 3 chambres + Salon - Sacré-Cœur 3,Sicap Sacré-cœur,Sicap / Liberté / Sacré-Cœur,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Très beau F3 meublé au Point E,Point-e,Point E / Fann / Centre,1100000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Très beau penthouse F6 au Virage,Virage,Yoff / Virage / Foire,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,APPART F4 A LOUER YOFF,Yoff,Yoff / Virage / Foire,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Studio,Luxueux et lumineux studio Hann Marinas,Hann marinas,Point E / Fann / Centre,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 à l'immeuble KALYA Zone de Captage,Zone de captage,Autres / non précisé,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 au 5e étage à Sacré Cœur 2,Sicap Sacré-cœur,Sicap / Liberté / Sacré-Cœur,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Sipres 2 VDN - Appt lumineux - RDC - 3 chambres et 1 salon,Sud foire,Yoff / Virage / Foire,392000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 de standing – Résidence Galène – 3e étage,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 de standing – Résidence Galène – 4e étage,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,F4 MEUBLÉ À LOUER – SACRÉ-CŒUR 1,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Corniche Mermouz Ouakam,Ouakam,Mermoz / Ouakam / Mamelles,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Ref_2771_GL À Louer – Appartement F3 – Amitié 2,Amitié,Sicap / Liberté / Sacré-Cœur,550000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Bel appartement de chambres à louer Almadie,Almadies,Almadies / Ngor,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Penthouss à louer aux Almadie King fat,Almadies,Almadies / Ngor,3500000,,,,6,> 2 M
+Expat-Dakar,Studio,ALMADIES STUDIO A LOUER,Almadies,Almadies / Ngor,375000,,,,3,300-600 000
+Expat-Dakar,Appartement,"À louer, appartement neuf derrière boulangerie jaune",Sacré-cœur,Sicap / Liberté / Sacré-Cœur,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F2 meublé situé à louer,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement spacieux à Tivaouane peulh,Tivaouane peulh,Banlieue,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,Bel appartement à la Sicap foie (cité magistrat),Sicap foire,Yoff / Virage / Foire,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Bel appartement aux Mamelles (Cité Cheikh Amar),Mamelles,Mermoz / Ouakam / Mamelles,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Bel appartement vue mer au Plateau,Plateau,Point E / Fann / Centre,3300000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 à louer à Liberté 6 extension,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT 2 CHAMBRES À LOUER,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT F3 À LOUER – CITÉ MBACKIOU FAYE,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,"À louer, appartement, 2e étage",Liberte 6,Sicap / Liberté / Sacré-Cœur,300000,,,,3,300-600 000
+Expat-Dakar,Studio,Studio Avec Cour Privée,Cité assemblée,Autres / non précisé,270000,,,,2,150-300 000
+Expat-Dakar,Appartement,Zone de recasement grand appartement à louer,Almadies,Almadies / Ngor,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement lumineux spacieux  F3 à louer à liberté 6,Liberte 6,Sicap / Liberté / Sacré-Cœur,300000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement de type F4 à louer à Mermoz batrain,Mermoz,Mermoz / Ouakam / Mamelles,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement à louer Keur Ndiaye Lo,Keur ndiaye lô,Banlieue,130000,,,,1,< 150 000
+Expat-Dakar,Appartement,Belle Résidence Liberté 6,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement Vue Mer,Mermoz,Mermoz / Ouakam / Mamelles,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement 3 chambres au 1er étage  - Liberté 6,Liberte 6,Sicap / Liberté / Sacré-Cœur,325000,,,,3,300-600 000
+Expat-Dakar,Studio,LUXUEUX STUDIO F2 SÉPARÉ À LOUER À DAKAR PLATEAU,Plateau,Point E / Fann / Centre,280000,,,,2,150-300 000
+Expat-Dakar,Appartement,À LOUER – Appartement | Virage | Direct propriétaire,Virage,Yoff / Virage / Foire,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,A louer au mariste 2 des appartements F3 F2 jamais habiter,Hann maristes,Point E / Fann / Centre,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Dakar plateau appartement F5,Dakar,Point E / Fann / Centre,2500000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,magnifique Appartement F3 spacieux lumineux à liberté 6,Liberte 6,Sicap / Liberté / Sacré-Cœur,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Fann résidence,Fann,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer à fan résidence 3 chambres,Fann,Point E / Fann / Centre,800000,,,,4,600 000-1 M
+Expat-Dakar,Studio,"Mini studio haut standing à louer à Fass(BRT, POINT E)",Fass,Point E / Fann / Centre,180000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F3 à Zac Mbao,Zac Mbao,Banlieue,175000,,,F3,2,150-300 000
+Expat-Dakar,Studio,location studio zone de captage,Zone de captage,Autres / non précisé,190000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement neuf F4 à louer,Almadies,Almadies / Ngor,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartements neufs a louer vdn,VDN,Autres / non précisé,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,À LOUER Yoff ocèan Un appartement de type F4 RDC,Hann maristes,Point E / Fann / Centre,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Ref_2960_PL Beau duplex à louer aux Almadies,Almadies,Almadies / Ngor,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Penthouse à louer à mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,Bel appartement à louer point E,Point-e,Point E / Fann / Centre,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F3a Dakar plateau,Plateau,Point E / Fann / Centre,360000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F3 à louer ouest foire,Ouest foire,Yoff / Virage / Foire,250000,,,F3,2,150-300 000
+Expat-Dakar,Appartement,Appartement rez de chaussée a louer a sicap foire,Sicap foire,Yoff / Virage / Foire,240000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F3 à louer Sacré Coeur 3,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,À LOUER – Apprtement MODERNE À MERMOZ,Mermoz,Mermoz / Ouakam / Mamelles,350000,,,,3,300-600 000
+Expat-Dakar,Studio,"STUDIO SÉPARÉ F2 TOUT NEUF À LOUER À FASS (POINT, BRT)",Fass,Point E / Fann / Centre,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F4 haut standing à louer à Dakar Plateau,Plateau,Point E / Fann / Centre,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,À louer –  appartement F4 au sur la corniche des Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Corniche plateau 4 chambres à louer vue mer,Plateau,Point E / Fann / Centre,4500000,,,,6,> 2 M
+Expat-Dakar,Appartement,F5 en duplex aux almadies rte du meridien,Almadies,Almadies / Ngor,1400000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Très bel appartement meublé aux almadies,Almadies,Almadies / Ngor,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,A loué un jolis apartuman a cite batrain mermouz,Mermoz,Mermoz / Ouakam / Mamelles,320000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 Mamelles à louer,Mamelles,Mermoz / Ouakam / Mamelles,330000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Magnifique Appartement  à louer  au ponit E,Mamelles,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à louer aux Almadies sur la route du meridien,Almadies,Almadies / Ngor,1100000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer  à la foire,Sicap foire,Yoff / Virage / Foire,230000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement a louer foire 3eme etage,Sicap foire,Yoff / Virage / Foire,240000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement a louer a Mermoz Batrain,Mermoz,Mermoz / Ouakam / Mamelles,375000,,,,3,300-600 000
+Expat-Dakar,Appartement,appartement f4 rez de jardin,Mermoz,Mermoz / Ouakam / Mamelles,2000000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 à louer sur la Petite Corniche des Almadies,Almadies,Almadies / Ngor,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Très grand  appt F4 à louer,Almadies,Almadies / Ngor,800000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement Neuf F4 mamelles,Mamelles,Mermoz / Ouakam / Mamelles,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Mermoz Comico F4 a louer côte ONG 3D,Mermoz,Mermoz / Ouakam / Mamelles,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Fann  hock Appartement à louer vue sur mer 3 chambre,Fann Hock,Point E / Fann / Centre,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer dans le haut plateau corniche,Plateau,Point E / Fann / Centre,2300000,,,,6,> 2 M
+Expat-Dakar,Appartement,F4 keur guorgui,Cité keur gorgui,Keur Gorgui,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,"Bel appartement F5 vue sur mer, Almadies, route King Fadh",Almadies,Almadies / Ngor,2100000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,A LOUER Appt 2ch/salon en face EAB/Ngor - Dispo de suite,Almadies,Almadies / Ngor,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT F4 A LOUER A NGOR  EN FACE DU STADE,Ngor,Almadies / Ngor,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Grand Appartement F4 aux mamelles,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement à la cité DJILY MBAYE,Djily mbaye,Point E / Fann / Centre,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,À LOUER Au mariste 2 Apparemments F3 et F4,Hann maristes,Point E / Fann / Centre,430000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Bel appartement sur Corniche Plateau,Plateau,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENT F4 SEMI MEUBLE  A LOUER A NGOR EN FACE DU STADE,Ngor,Almadies / Ngor,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement de haut standing à louer à Sotrac Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,1900000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement liberté 6,Liberte 6,Sicap / Liberté / Sacré-Cœur,250000,,,,2,150-300 000
+Expat-Dakar,Studio,"STUDIO À LOUER – CITÉ ATAYA, DAKAR",Mermoz,Mermoz / Ouakam / Mamelles,225000,,,,2,150-300 000
+Expat-Dakar,Appartement,STUIO A LOUER,Cité biagui,Yoff / Virage / Foire,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Ref_2958_GL Appartement F4 à Louer – Almadies,Almadies,Almadies / Ngor,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,TRES BELLE APPARTEMENT À LOUÉ AMITIE 3,Amitié,Sicap / Liberté / Sacré-Cœur,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement meublé ouakam cité affrica,Ouakam,Mermoz / Ouakam / Mamelles,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F2 meublé a la SV City Bulding,Virage,Yoff / Virage / Foire,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Aquanique F4 au Virage,Virage,Yoff / Virage / Foire,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F3 neuf à louer à la cité Mbackiyoufaye,Mamelles,Mermoz / Ouakam / Mamelles,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,F4 standing à louer Point E,Dakar,Point E / Fann / Centre,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,"Appartement à louer aux Mamelles, Terminus P7",Mamelles,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,2 Ch + Salon à louer à Nord Foire,Nord foire,Yoff / Virage / Foire,280000,,,,2,150-300 000
+Expat-Dakar,Studio,Studio meublé - Ngor Almadies,Almadies,Almadies / Ngor,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,À a louer une très grande studi mamelle,Mamelles,Mermoz / Ouakam / Mamelles,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement a loué a la sicap foire,Sicap foire,Yoff / Virage / Foire,350000,,,,3,300-600 000
+Expat-Dakar,Studio,Magnifique studio a louer a la sicap baobab,Sicap baobab,Sicap / Liberté / Sacré-Cœur,325000,,,,3,300-600 000
+Expat-Dakar,Appartement,Plateau appartement 3 chambres à louer sur le haut plateau,Plateau,Point E / Fann / Centre,2300000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F3 à louer au centre ville,Plateau,Point E / Fann / Centre,1000000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartement meublé vue sur mer corniche mermoz,Mermoz,Mermoz / Ouakam / Mamelles,2700000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement neuf à Louer,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F2 meublé à louer au Point E,Dakar,Point E / Fann / Centre,850000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F5 à louer à Yoff Virage,Virage,Yoff / Virage / Foire,1200000,,,F5,5,1-2 M
+Expat-Dakar,Studio,Mini Studio à Liberté 4,Liberte 4,Sicap / Liberté / Sacré-Cœur,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement de haut standing Almadies en résidence,Almadies,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à la sipres Al Ahzar de Mbao,Zac Mbao,Banlieue,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,À louer un duplex F5/ Yoff virage,Yoff,Yoff / Virage / Foire,1350000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Duplex à louer avenue Djily mbaye vue sur port,Plateau,Point E / Fann / Centre,4000000,,,,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENTS F2 & F3 – LE PLATEAU,Plateau,Point E / Fann / Centre,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,A louer F4 lumineux et luxe vue mer Virage Dakar,Virage,Yoff / Virage / Foire,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement avec Terrasse privée 2 chambres salon Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2957_GL Appartement à louer aux  Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,310000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F5 – Almadies (derrière Free Mobile),Almadies,Almadies / Ngor,900000,,,F5,4,600 000-1 M
+Expat-Dakar,Appartement,À LOUER – GUÉDIAWAY CITÉ DOUANE,Hann maristes,Point E / Fann / Centre,175000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement F3 aux almadies,Almadies,Almadies / Ngor,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Magnifique f5 à louer au point E,Point-e,Point E / Fann / Centre,1100000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Duplex,Cité keur gorgui,Keur Gorgui,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer à Fann Hock Dakar avec vue mer,Fann,Point E / Fann / Centre,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement  avec vue mer a louer aux mamelle,Mamelles,Mermoz / Ouakam / Mamelles,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Penthouse de 5 chambres à louer au point e,Point-e,Point E / Fann / Centre,1800000,,,,5,1-2 M
+Expat-Dakar,Studio,STUDIO A LOUER SCAT URBAM ARAFAT,scat urbam,Autres / non précisé,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,APPARTEMENT F3 0 LOUER A NGOR  ALMADIES,Almadies,Almadies / Ngor,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,"Appartement F4 non meublé Point E parking, ascenseur",Point-e,Point E / Fann / Centre,725200,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,UN JOLI APPARTEMENT A LOUER A MERMOZ,Mermoz,Mermoz / Ouakam / Mamelles,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à louer Ngor Almadies,Almadies,Almadies / Ngor,600000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPAT F4 A LOUER MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement de prestige à louer,Mermoz,Mermoz / Ouakam / Mamelles,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Tres bel Appartement à louer à Ngor,Ngor,Almadies / Ngor,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMEMENT A LOUER  MAMELLES/CITE CHEIKH AMAR,Mamelles,Mermoz / Ouakam / Mamelles,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement deux chambres salon à louer à zac mbao,Zac Mbao,Banlieue,140000,,,,1,< 150 000
+Expat-Dakar,Appartement,Appartement deux chambres salon à louer à zac mbao,Zac Mbao,Banlieue,225000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement 2 chambres à louer sacré cœur derrière Pape Diop,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPART F3 A LOUER ALMADIES,Almadies,Almadies / Ngor,700000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 Haut standing au Point E,Point-e,Point E / Fann / Centre,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 haut standing aux almadies,Almadies,Almadies / Ngor,1100000,,,F4,5,1-2 M
+Expat-Dakar,Studio,Studio à loue sur la route  de Ouakam,Ouakam,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement 3ch à louer Mermoz,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à louer à Dakar Plateau,Plateau,Point E / Fann / Centre,1000000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,"Appartement F3 à louer à Hann Marinas, pieds dans l’eau",Hann marinas,Point E / Fann / Centre,750000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F4 à louer dans le haut plateau côté assemblée,Plateau,Point E / Fann / Centre,2100000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENT A LOUER SUR LA VDN/CITE MOURTALLA 2,VDN,Autres / non précisé,427000,,,,3,300-600 000
+Expat-Dakar,Studio,STUDIO A LOUER A MAMELLES CITE CHEIKH AMAR,Mamelles,Mermoz / Ouakam / Mamelles,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,APPT HAUT STANDING A LOUER AUX ALMADIES,Almadies,Almadies / Ngor,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement F3 à louer Sacré cœur,Hann maristes,Point E / Fann / Centre,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Duplex à louer corniche ouakam,Ouakam,Mermoz / Ouakam / Mamelles,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Duplex à louer à Fann résidence,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Magnifique duplex à louer aux Almadies avec vue sur mer,Almadies,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer à keur massar,Keur Massar,Banlieue,130000,,,,1,< 150 000
+Expat-Dakar,Appartement,Appartement à louer Plateau Ville,Plateau,Point E / Fann / Centre,1250000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 non meublé proche Corniche  lycée J.Mermoz,Ouakam,Mermoz / Ouakam / Mamelles,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement F3 à louer à ouest foire,Ouest foire,Yoff / Virage / Foire,300000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement vide à louer à fan résidence derrière Auchan,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Duplex F 5 à louer sur corniche de Ouakan,Ouakam,Mermoz / Ouakam / Mamelles,1400000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Appartement F2 meublé,Almadies,Almadies / Ngor,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Atlantic Tower– Appartements Meublés avec Vue sur mer,Virage,Yoff / Virage / Foire,750000,,,,4,600 000-1 M
+Expat-Dakar,Studio,Studio en location,Point-e,Point E / Fann / Centre,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,F3 Haut standing,Point-e,Point E / Fann / Centre,1200000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 à Mermoz : Très lumineux,Mermoz,Mermoz / Ouakam / Mamelles,770000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,joli Appartement neuf sur la route à Keur Massar,Keur Massar,Banlieue,160000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement à louer almadies F3,Almadies,Almadies / Ngor,800000,,,F3,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2955_ND Appartement à louer en centre-ville,Dakar,Autres / non précisé,1150000,,,,5,1-2 M
+Expat-Dakar,Appartement,UN APPARTEMENT A LOUER A MERMOZ,Mermoz,Mermoz / Ouakam / Mamelles,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENT F4 AUX ALMADIES-RECASEMENT,Almadies,Almadies / Ngor,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENT A LOUER - TIVAOUNE PEULH - NIAKOUL RAB,Niakoul rap,Banlieue,100000,,,,1,< 150 000
+Expat-Dakar,Appartement,Plateau corniche vue mer 4 chambres à louer neuf,Plateau,Point E / Fann / Centre,4500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Loue Magasin bien placé face VDN,Liberte 6 extension,Sicap / Liberté / Sacré-Cœur,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement POINT E,Point-e,Point E / Fann / Centre,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Jolie appartement au almadies,Almadies,Almadies / Ngor,525000,,,,3,300-600 000
+Expat-Dakar,Appartement,Très grand Penthouse F5 avec terrasse privée,Almadies,Almadies / Ngor,1400000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Appartement haut standing au 7 e étage vue mer,Ngor,Almadies / Ngor,2800000,,,,6,> 2 M
+Expat-Dakar,Appartement,Duplex picine privé F5 à louer aux Almadie route Almadie,Almadies,Almadies / Ngor,3000000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Appartement deja meuble à louer par mois,Ouakam,Mermoz / Ouakam / Mamelles,550000,,,,3,300-600 000
+Expat-Dakar,Studio,Sacré cœur immeuble neuf studio et F3 à louer,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,350000,,,,3,300-600 000
+Expat-Dakar,Studio,Studio à louer à Sicap Amitié 2,Amitié,Sicap / Liberté / Sacré-Cœur,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,Penthouse à louer Almadies route de méridienne,Almadies,Almadies / Ngor,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 spacieux lumineux,Almadies,Almadies / Ngor,1500000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENTS À LOUER MERMOZ,Mermoz,Mermoz / Ouakam / Mamelles,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement de 3 chambres salon à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,511000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement penthouse aux almadies,Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer à Sacré cœur 3 derrière Good Rade,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,275000,,,,2,150-300 000
+Expat-Dakar,Appartement,Duplex Penthouss F5 à louer dans haut plateau,Plateau,Point E / Fann / Centre,2000000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Loue bel Appartement sécurisé aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,485000,,,,3,300-600 000
+Expat-Dakar,Appartement,Loue Un bel appartement aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,500000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement 300m2 aux  Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Grand et bel appartement F4 à ouest foire,Ouest foire,Yoff / Virage / Foire,350000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement louer parcelles unité 15 vdn,Parcelles Assainies,Banlieue,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,À louer un appartement F3 neuf,Amitié,Sicap / Liberté / Sacré-Cœur,350000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,À louer – Appartement aux Almadies,Almadies,Almadies / Ngor,950000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,"APPARTERMENT A LOUER, SICAP MBAO",Sicap mbao,Sicap / Liberté / Sacré-Cœur,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement à louer à la cité Mourtada VDN,VDN,Autres / non précisé,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Très beau F2 meublé à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Grands appartements à louer à Mermoz à 3 mn de la corniche,Mermoz,Mermoz / Ouakam / Mamelles,1200000,,,,5,1-2 M
+Expat-Dakar,Studio,Studio à louer minimum 1 an (12 mois),Ouest foire,Yoff / Virage / Foire,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Penthouss à louer aux plateau 3 chambres,Plateau,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement Maristes en face plazza pool,Hann maristes,Point E / Fann / Centre,300000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2956_GL  Appartement à louer à Fann Résidence,Fann,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement f3 à louer au point e,Point-e,Point E / Fann / Centre,1300000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 Yoff (Aquanique),Virage,Yoff / Virage / Foire,1400000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Ngor,Hlm,Almadies / Ngor,350000,,,,3,300-600 000
+Expat-Dakar,Appartement,Un appartement f4 à louer à Ouakam,Ouakam,Mermoz / Ouakam / Mamelles,500000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement f3 à louer aux almadie,Almadies,Almadies / Ngor,1400000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer à Amitié 1,Amitié,Sicap / Liberté / Sacré-Cœur,1100000,,,,5,1-2 M
+Expat-Dakar,Appartement,F4 neuf à louer au point e 204 m²,Point-e,Point E / Fann / Centre,1500000,,,F4,5,1-2 M
+Expat-Dakar,Studio,Studio à louer à Amitié 1,Amitié,Sicap / Liberté / Sacré-Cœur,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Une très belle appartement a louer a ndiakhirate,Ndiakhirate,Banlieue,115000,,,,1,< 150 000
+Expat-Dakar,Appartement,Penthouse F5 neuf,Plateau,Point E / Fann / Centre,5000000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Duplex F3 a louer,Plateau,Point E / Fann / Centre,3000000,,,F3,6,> 2 M
+Expat-Dakar,Appartement,F3 vue sur Mer a louer,Plateau,Point E / Fann / Centre,1500000,,,F3,5,1-2 M
+Expat-Dakar,Appartement,Appartement F4 185 m2 haut standing au POINT E,Point-e,Point E / Fann / Centre,1150000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Bel appartement à Yoff Onomo,Yoff,Yoff / Virage / Foire,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,GRAND DUPLEX F6 NEUF A LOUER AU MAMELLES,Mamelles,Mermoz / Ouakam / Mamelles,1100000,,,,5,1-2 M
+Expat-Dakar,Appartement,Ref_2781_PL Virage /Appartement à louer au 2ème étage,Virage,Yoff / Virage / Foire,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Ref_2550_GL Appartement à louer au Virage,Virage,Yoff / Virage / Foire,800000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appart F3– Corniche des Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,RÉSIDENCE EDELWEISS GUÉDIAWAYE WAKHINANE,Guediawaye,Banlieue,150000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartements neufs a louer centre ville,Plateau,Point E / Fann / Centre,950000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Ref_2243 Appartement à louer aux Almadies,Almadies,Almadies / Ngor,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement f4 à louer dans le haut plateau,Plateau,Point E / Fann / Centre,2000000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,UN APPARTEMENT F4 A LOUER A LA CITE KEUR GORGUI,Cité keur gorgui,Keur Gorgui,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Superbe F4 aux Almadies zone de recasement,Almadies,Almadies / Ngor,650000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,appartement f4 neuf au plateau,Plateau,Point E / Fann / Centre,2000000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENT F4 NGOR ALMADIES,Almadies,Almadies / Ngor,700000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer Mermoz pyrotechnique,Cité keur gorgui,Keur Gorgui,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 Cité Mourtada Exclusive à louer,Mermoz,Mermoz / Ouakam / Mamelles,427000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement neuf lumineux avec grande baie vitrée,Plateau,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,F4 avec vue sur mer,Mermoz,Mermoz / Ouakam / Mamelles,1700000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,locationappartement F3 Liberté 6,Liberte 6,Sicap / Liberté / Sacré-Cœur,300000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4  lumineux,Cité keur gorgui,Keur Gorgui,950000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,APPARTEMENT OUAKAM,Ouakam,Mermoz / Ouakam / Mamelles,270000,,,,2,150-300 000
+Expat-Dakar,Appartement,F4 à louer Boa Almadies,Almadies,Almadies / Ngor,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Ref_2542_PL  Appartement à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,1900000,,,,5,1-2 M
+Expat-Dakar,Appartement,Ref_2542_GL Duplex  à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Ravissant F2 à Fann Mermoz,Fann,Point E / Fann / Centre,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Aux Almadies à deux pas de la Banque Mondiale F4 neuf,Almadies,Almadies / Ngor,900000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Bel appartement aux Almadies proche Casino Dakar City,Almadies,Almadies / Ngor,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartements à louer - Cité APIX,Sangalkam,Banlieue,250000,,,,2,150-300 000
+Expat-Dakar,Appartement,Spacieux appartement sur corniche de Fann,Fann,Point E / Fann / Centre,2750000,,,,6,> 2 M
+Expat-Dakar,Appartement,Superbe duplex a Fann Hock,Fann Hock,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartment  a Fann résidence,Fann,Point E / Fann / Centre,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENT A LOUER SUR LA VDN,VDN,Autres / non précisé,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Apparemment f4 à louer sur la corniche,Corniche,Autres / non précisé,1300000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer a la corniche de fan résidence,Fann,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F5 en duplex Ngor Almadies,Ngor,Almadies / Ngor,1250000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,APPARTEMENT F5 HAUT STANDING AUX ALMADIES,Almadies,Almadies / Ngor,900000,,,F5,4,600 000-1 M
+Expat-Dakar,Studio,"Studios meublés de prestige à louer – Résidence NAFAÏA, Fann",Fann Hock,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 à louer aux Almadies route King fahd,Almadies,Almadies / Ngor,1700000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement F5 à louer aux Almadie route de méridienne,Almadies,Almadies / Ngor,1500000,,,F5,5,1-2 M
+Expat-Dakar,Appartement,Apparemment vue mer à louer à Mermoz El Tonn,Mermoz,Mermoz / Ouakam / Mamelles,750000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Penthouss duplex F4 à louer aux Almadie route méridienne,Almadies,Almadies / Ngor,3000000,,,F4,6,> 2 M
+Expat-Dakar,Appartement,Appartement 4 chambres 2 salon corniche Ouakan,Ouakam,Mermoz / Ouakam / Mamelles,2300000,,,,6,> 2 M
+Expat-Dakar,Appartement,Location appartement F3 Almadies cité Socabeg,Almadies,Almadies / Ngor,330000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,APPARTEMENTS F3  NGOR ALMADIES,Almadies,Almadies / Ngor,500000,,,F3,3,300-600 000
+Expat-Dakar,Appartement,Vue sur mer - 3Ch  Ngor Casino,Almadies,Almadies / Ngor,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement moderne à la Sicap Foire,Sicap foire,Yoff / Virage / Foire,400000,,,,3,300-600 000
+Expat-Dakar,Appartement,Appartement F4 spacieux,Point-e,Point E / Fann / Centre,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement  à louer au Almadie 4 chambres vue mer,Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Duplex avec grand terrasse à louer aux Almadie corniche,Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement 4 chambres à louer aux Almadie King watts,Almadies,Almadies / Ngor,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,F5 à louer vue mer aux plateau acoté de Embassade Canada,Plateau,Point E / Fann / Centre,2900000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Penthouss à louer dans le haut plateau F5 vue mer,Plateau,Point E / Fann / Centre,3000000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Apparemment à louer au Plateau,Ngor,Almadies / Ngor,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Almadie Magnifiques à appartement vue sur mer,Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Apparemment à louer corniche fan résidence 4 chambres,Fann,Point E / Fann / Centre,3250000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement corniche plateau 3 chambres,Plateau,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Apparemment 3 chambres à louer fan à côté l’école américaine,Fann,Point E / Fann / Centre,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,Duplex entrée privée à louer Mermoz derrière El Tonn,Mermoz,Mermoz / Ouakam / Mamelles,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer à Sipres Mermoz 3 chambres,Mermoz,Mermoz / Ouakam / Mamelles,700000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer au Almadies sur la corniche,Ngor,Almadies / Ngor,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENT DE LUXE F4 au  Point E (DAKAR),Point-e,Point E / Fann / Centre,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement 3 chambes salon derrière Onomo (150m2),Yoff,Yoff / Virage / Foire,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Corniche fan résidence 3 chambres salon vue mer,Fann,Point E / Fann / Centre,3250000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4  à louer CITE KEUR GORGUI,Hann maristes,Point E / Fann / Centre,450000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Apparemment à louer dans le haut plateau,Plateau,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 Dieuppeul,Dieuppeul,Sicap / Liberté / Sacré-Cœur,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement f3,Mamelles,Mermoz / Ouakam / Mamelles,400000,,,F3,3,300-600 000
+Expat-Dakar,Studio,Studio à louer à Ouakam batrain,Ouakam,Mermoz / Ouakam / Mamelles,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement Neuf de 2 Chambres à Louer au Sud Foire,Sicap foire,Yoff / Virage / Foire,300000,,,,3,300-600 000
+Expat-Dakar,Studio,Studio américain à louer aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,207200,,,,2,150-300 000
+Expat-Dakar,Appartement,Dakar plateau centre ville,Plateau,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement lumineux à Fenêtre Mermoz,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,1400000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer à fan résidence sur corniche,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Plateau loft à louer vue sur mer partout 4 chambres,Plateau,Point E / Fann / Centre,2800000,,,,6,> 2 M
+Expat-Dakar,Appartement,F5 au plateau avec une vue panoramique sur la mer,Plateau,Point E / Fann / Centre,2500000,,,F5,6,> 2 M
+Expat-Dakar,Appartement,Appartement corniche fan résidence vue sur mer,Fann,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,APPARTEMENT F4 À LOUER À SACRÉ CŒUR 3 VDN,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,400000,,,F4,3,300-600 000
+Expat-Dakar,Appartement,Appartement 3 chambres à louer aux Almadie Ngor,Almadies,Almadies / Ngor,1000000,,,,5,1-2 M
+Expat-Dakar,Appartement,Penthouss à louer aux Almadie derrière Philippe Moris,Almadies,Almadies / Ngor,1700000,,,,5,1-2 M
+Expat-Dakar,Studio,Studio à louer grand yoff,Grand-Yoff,Yoff / Virage / Foire,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement  F4 à louer Mermoz vue sur mer,Mermoz,Mermoz / Ouakam / Mamelles,1400000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Corniche dakar plateau côte assemblée vue mer,Dakar,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Corniche plateau 4 chambres à louer vue sur mer,Plateau,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Plateau corniche appartement à louer 4 chambres,Plateau,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement HAUT STANDING à Mermoz 1ère porte,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 03 chambres + salon à fenêtre Mermoz,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,650000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement 03 chambres + salon à Mermoz,Mermoz,Mermoz / Ouakam / Mamelles,600000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement Rdc corniche Ouakan piscine privée jardin,Ouakam,Mermoz / Ouakam / Mamelles,3300000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement 2 chambres à louer sur la corniche fan résidence,Fann,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement vue mer fann Residence,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Corniche Almadie appartement à louer aux 2 Eme étage,Almadies,Almadies / Ngor,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 3 chambres vide Ouakan cité africa école Mermoz,Ouakam,Mermoz / Ouakam / Mamelles,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer à Mermoz de 3 chambres,Mermoz,Mermoz / Ouakam / Mamelles,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,Corniche Ouakan cité africa duplex à louer jean Mermoz,Ouakam,Mermoz / Ouakam / Mamelles,3500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer corniche ouakam vue mer,Ouakam,Mermoz / Ouakam / Mamelles,3300000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement F4 Vue sur Mer à la Corniche Almadies,Almadies,Almadies / Ngor,1000000,,,F4,5,1-2 M
+Expat-Dakar,Studio,Studio à louer aux parcelles,Parcelles Assainies,Banlieue,170000,,,,2,150-300 000
+Expat-Dakar,Appartement,Appartement 4 chambres salon aux Almadie,Almadies,Almadies / Ngor,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Fan résidence appartement à louer vue sur mer,Fann,Point E / Fann / Centre,2100000,,,,6,> 2 M
+Expat-Dakar,Appartement,Point E 4 chambres à louer tous neufs 300 mètres,Point-e,Point E / Fann / Centre,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 2 chambres salon à grand yoff,Grand-Yoff,Yoff / Virage / Foire,200000,,,,2,150-300 000
+Expat-Dakar,Appartement,Duplex fan pied dans l’eau 3 chambre à  louer vue mer,Fann,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Corniche appartement vide à louer 3 chambres,Fann,Point E / Fann / Centre,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,4 chambres salon à louer aux plateau corniche,Plateau,Point E / Fann / Centre,2700000,,,,6,> 2 M
+Expat-Dakar,Appartement,Duplex vu sur mer louer à fan résidence 3 chambre,Fann,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,appartement vue mer à louer aux plateau,Plateau,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer 4 chambres aux Almadies,Almadies,Almadies / Ngor,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement 3 chambres à louer à Mermoz El Tonn,Mermoz,Mermoz / Ouakam / Mamelles,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Penthouss à louer aux Almadie de 3 chambres,Almadies,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement neuf à louer à Mermoz El Tonn 3 chambres,Mermoz,Mermoz / Ouakam / Mamelles,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Corniche fan résidence 4 chambres 2 em étage,Fann,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Penthouss 5 chambres louer à fan hock vue mer,Fann Hock,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement 03 chambres + salon à Sacré Cœur 3,Sacré-cœur,Sicap / Liberté / Sacré-Cœur,450000,,,,3,300-600 000
+Expat-Dakar,Appartement,Corniche appartement à louer a fan résidence,Fann,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer à Mermoz derrière Elton,Mermoz,Mermoz / Ouakam / Mamelles,900000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Moderne 2 chambres Mermoz 1ere porte,Mermoz,Mermoz / Ouakam / Mamelles,550000,,,,3,300-600 000
+Expat-Dakar,Appartement,Ref_2887_SEY Appartements à louer au Point E,Point-e,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement a louer corniche plateau,Plateau,Point E / Fann / Centre,2300000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement duplex 5 chambre louer Mermoz El Tonn,Mermoz,Mermoz / Ouakam / Mamelles,2300000,,,,6,> 2 M
+Expat-Dakar,Appartement,Penthous 4 chambre à  louer à fan residence vu mer,Fann,Point E / Fann / Centre,6000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Roof tof à louer vide au Almadi à côté de la banque mondiale,Almadies,Almadies / Ngor,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Apparemment vide à louer à fan résidence vue mer,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Penthouss 4 chambres à louer à côté de la manque mondiale,Almadies,Almadies / Ngor,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Plateau appartement ( vide) vue mer 4 chambres corniche,Plateau,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,2 chambres salon Petit Mbao,Mbao,Banlieue,180000,,,,2,150-300 000
+Expat-Dakar,Appartement,Penthouss à louer corniche plateau clinique madeleine,Plateau,Point E / Fann / Centre,2800000,,,,6,> 2 M
+Expat-Dakar,Appartement,Apparemment (vide ) louer dans haut plateau cote assemblée,Plateau,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer au Almadie 4 chambre King watts,Almadies,Almadies / Ngor,1900000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer aux cœur de fan résidence,Fann,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Corniche plateau 4 chambres à louer très moderne,Plateau,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Penthouss à louer au Almadie 4 chambres côte Sonatel,Almadies,Almadies / Ngor,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement au plateau à louer 3 chambres Poulmane,Plateau,Point E / Fann / Centre,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement vide à louer à fan résidence l’école américain,Fann,Point E / Fann / Centre,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Penthouss a loué corniche fann Residences,Fann,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartements F4 neufs au Point E,Point-e,Point E / Fann / Centre,1200000,,,F4,5,1-2 M
+Expat-Dakar,Appartement,Appartement neuf F4 aux Mamelles,Mamelles,Mermoz / Ouakam / Mamelles,750000,,,F4,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement à louer à fan résidence,Fann,Point E / Fann / Centre,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Duplex à louer point 5 chambres,Point-e,Point E / Fann / Centre,3500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Corniche Ouakan appartement à louer 3 chambres,Ouakam,Mermoz / Ouakam / Mamelles,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer point E picine olympique,Point-e,Point E / Fann / Centre,1300000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer aux Almadie route méridienne,Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer aux almadies sur corniche,Almadies,Almadies / Ngor,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement  4 chambres à louer aux Almadie route méridienne,Almadies,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Apartement corniches fan résidence 3 chambres,Fann,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement vue sur mer à louer  fan résidence,Fann,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Apparemment à louer corniche fan résidence,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Apartement vue mer à louer aux Almadie route King watts,Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Plateau appartement 4 chambres à louer vue sur mer,Plateau,Point E / Fann / Centre,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Penthouss vue sur mer à louer a fan résidence,Fann,Point E / Fann / Centre,3500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer a fenêtre Mermoz à côté école américaine,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Apparemment à louer à fan résidence vue sur mer,Fenêtre mermoz,Mermoz / Ouakam / Mamelles,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer aux points e très moderne,Point-e,Point E / Fann / Centre,1100000,,,,5,1-2 M
+Expat-Dakar,Appartement,Apparemment à louer à Mermoz  derrière Elton,Mermoz,Mermoz / Ouakam / Mamelles,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Corniche fan résidence appartement à louer,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Lofts à louer vue mer à louer à fan résidence,Fann,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Apparemment  vue sur mer à louer aux Almadie,Almadies,Almadies / Ngor,1700000,,,,5,1-2 M
+Expat-Dakar,Appartement,Duplex 4 chambres à louer aux mamelles,Mamelles,Mermoz / Ouakam / Mamelles,1400000,,,,5,1-2 M
+Expat-Dakar,Appartement,Plateau appartement vide 3 chambres grand terrasse vue mer,Plateau,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Fan résidence Loft Penthouse à louer vue mer,Fann,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement neuf 4 chambres à louer aux Almadie,Almadies,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement ( vide) à louer aux Almadies derrière là gondole,Almadies,Almadies / Ngor,850000,,,,4,600 000-1 M
+Expat-Dakar,Appartement,Appartement plateau à louer vue sur,Plateau,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer sur la corniche fan résidence,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement 4 chambres dans le haut plateau vue mer,Plateau,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Penthous à louer sur corniche fan résidence,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement vue mer à louer a Ngor  hôtel Diarraman,Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Point E  Apartement moderne a louer 3 chambres,Point-e,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement jardin à louer aux Almadie King watts,Almadies,Almadies / Ngor,1400000,,,,5,1-2 M
+Expat-Dakar,Appartement,Almadies 4 chambres route méridienne à louer,Almadies,Almadies / Ngor,1500000,,,,5,1-2 M
+Expat-Dakar,Appartement,Lofts à louer sur la corniche des Almadie,Almadies,Almadies / Ngor,3500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Corniche Almadies appartement à louer,Almadies,Almadies / Ngor,2300000,,,,6,> 2 M
+Expat-Dakar,Appartement,Apparemment à louer à Mermoz Sotrac,Mermoz,Mermoz / Ouakam / Mamelles,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement water from meublé corniche fan résidence,Fann,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement 4 chambres à louer aux Almadies,Almadies,Almadies / Ngor,2800000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer 3 chambres à la cité keur gorgui,Cité keur gorgui,Keur Gorgui,1100000,,,,5,1-2 M
+Expat-Dakar,Appartement,Appartement à louer 4 chambres aux plateaux,Plateau,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement triples à louer à côté Pullman,Plateau,Point E / Fann / Centre,2300000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer sur la corniche de fan résidence,Fann,Point E / Fann / Centre,3000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Appartement à louer sur la corniche fan hock,Fann Hock,Point E / Fann / Centre,1200000,,,,5,1-2 M
+Expat-Dakar,Appartement,Penthous à louer aux Poin e,Point-e,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Apparemment à louer à fan résidence derrière Auchan,Fann,Point E / Fann / Centre,1800000,,,,5,1-2 M
+Expat-Dakar,Appartement,Corniche fan résidence,Fann,Point E / Fann / Centre,2000000,,,,6,> 2 M
+Expat-Dakar,Appartement,Duplex vide 4 chambres à louer au point E,Point-e,Point E / Fann / Centre,2500000,,,,6,> 2 M
+Expat-Dakar,Appartement,Apparemment almadies 3 chambre,Almadies,Almadies / Ngor,2000000,,,,6,> 2 M
